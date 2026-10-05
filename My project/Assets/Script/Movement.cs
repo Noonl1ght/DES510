@@ -6,18 +6,45 @@ using UnityEngine.InputSystem;
 public class Movement : MonoBehaviour
 {
     Rigidbody2D rb;
-    Animator anim;
+    Vector2 moveInput;
+    [SerializeField]Animator animator;
     [SerializeField] float movSpeed;
+    Vector2 velocity = Vector2.zero;
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        anim = GetComponent<Animator>();
+        animator.SetFloat("velocityY", -5);
     }
 
     private void Update()
     {
-        rb.linearVelocityX = Input.GetAxisRaw("Horizontal");
-        rb.linearVelocityY = Input.GetAxisRaw("Vertical");
+        velocity = movSpeed * moveInput;
+        rb.linearVelocity = velocity;
+        UpdateAnimation();
+    }
+
+    public void Move(InputAction.CallbackContext inputContext)
+    {
+        moveInput = inputContext.ReadValue<Vector2>();
+    }
+
+    private void UpdateAnimation()
+    {
+        float speed = Vector3.Magnitude(rb.linearVelocity);
+
+        if (velocity.x != 0 || velocity.y != 0)
+        {
+
+            animator.SetFloat("velocityX", velocity.x);
+            animator.SetFloat("velocityY", velocity.y);
+            animator.SetFloat("speed", speed);
+
+            Debug.Log(velocity.x + ", " + velocity.y + ", " + speed);
+        }
+        else
+        {
+            animator.SetFloat("speed", 0);
+        }
     }
 }
