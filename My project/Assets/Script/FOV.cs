@@ -14,7 +14,7 @@ public class FOV : MonoBehaviour
     public bool CanSeePlayer { get; private set; }
     void Start()
     {
-        playerRef = GameObject.FindGameObjectWithTag("Heath");
+        playerRef = GameObject.FindGameObjectWithTag("Player");
         StartCoroutine(FOVCheck());
     }
 
