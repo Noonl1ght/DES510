@@ -401,6 +401,21 @@ LineRenderer:
   m_UseWorldSpace: 1
   m_Loop: 0
   m_ApplyActiveColorSpace: 1
+--- !u!114 &202835692
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 202835681}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 350aa6e74d1292947ae1ac3ee0490c63, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::scr_EnemyMove_1
+  route: {fileID: 0}
+  speed: 2
+  arriveThreshold: 0.1
 --- !u!1 &335876701
 GameObject:
   m_ObjectHideFlags: 0
@@ -412,7 +427,7 @@ GameObject:
   - component: {fileID: 335876702}
   - component: {fileID: 335876704}
   - component: {fileID: 335876703}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: Particle System
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -5404,6 +5419,37 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &839145185
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 839145186}
+  m_Layer: 0
+  m_Name: Route_Enemy_2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &839145186
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 839145185}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.54338, y: 0.59133, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &860892676
 GameObject:
   m_ObjectHideFlags: 0
@@ -5584,9 +5630,9 @@ GameObject:
   - component: {fileID: 1148500852}
   - component: {fileID: 1148500851}
   - component: {fileID: 1148500850}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: Heath
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6028,7 +6074,7 @@ GameObject:
   - component: {fileID: 1636524482}
   - component: {fileID: 1636524481}
   - component: {fileID: 1636524480}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -6280,7 +6326,7 @@ GameObject:
   - component: {fileID: 1827647118}
   - component: {fileID: 1827647120}
   - component: {fileID: 1827647119}
-  m_Layer: 8
+  m_Layer: 3
   m_Name: Particle System (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -11115,7 +11161,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1273405941829569219, guid: 26a01c81f99e56c4986f4c91e2e01451, type: 3}
       propertyPath: m_Name
-      value: Enemy_1
+      value: Enemy_2
       objectReference: {fileID: 0}
     - target: {fileID: 2905068743280244014, guid: 26a01c81f99e56c4986f4c91e2e01451, type: 3}
       propertyPath: angle
@@ -11143,7 +11189,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2905068743280244014, guid: 26a01c81f99e56c4986f4c91e2e01451, type: 3}
       propertyPath: viewDirection
-      value: 270
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2905068743280244014, guid: 26a01c81f99e56c4986f4c91e2e01451, type: 3}
+      propertyPath: wallLayers.m_Bits
+      value: 64
+      objectReference: {fileID: 0}
+    - target: {fileID: 2905068743280244014, guid: 26a01c81f99e56c4986f4c91e2e01451, type: 3}
+      propertyPath: targetlayer.m_Bits
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 3748989974100927657, guid: 26a01c81f99e56c4986f4c91e2e01451, type: 3}
       propertyPath: m_LocalPosition.x
@@ -11216,6 +11270,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1273405941829569219, guid: 26a01c81f99e56c4986f4c91e2e01451, type: 3}
       insertIndex: -1
       addedObject: {fileID: 202835686}
+    - targetCorrespondingSourceObject: {fileID: 1273405941829569219, guid: 26a01c81f99e56c4986f4c91e2e01451, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 202835692}
   m_SourcePrefab: {fileID: 100100000, guid: 26a01c81f99e56c4986f4c91e2e01451, type: 3}
 --- !u!1 &1904089120
 GameObject:
@@ -11392,3 +11449,4 @@ SceneRoots:
   - {fileID: 1148500854}
   - {fileID: 1531113586}
   - {fileID: 1854209879}
+  - {fileID: 839145186}
