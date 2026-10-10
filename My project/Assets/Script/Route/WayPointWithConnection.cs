@@ -3,16 +3,21 @@ using UnityEngine;
 [RequireComponent(typeof(Collider2D))]
 public class WayPointWithConnections : MonoBehaviour
 {
-    public float waitTime = 1f;
+    public float waitTime = 1f;// set enemy wait time at this waypoint
+    [Range(1,75)]public float rotateSpeed = 0f;
+    [Range(0, 360)] public float ViewDirection1 = 0f; // changes enemy view direction
+    [Range(0, 360)] public float ViewDirection2 = 0f;
     private EnemyRoute route;
 
-    public void Init(EnemyRoute r) => route = r;
-
+    public void Init(EnemyRoute rt) // when init, set the route that this waypoint belongs to
+    {
+        route = rt;
+    }
     void OnTriggerEnter2D(Collider2D other)
     {
-        var e = other.GetComponentInParent<EnemyPatrol>();
-        if (e == null) return;
-        if (e != route.enemy) return;
-        route?.OnReach(this);
+        var ep = other.GetComponentInParent<EnemyPatrol>();
+        if (ep == null) return;
+        if (ep != route.enemy) return;
+        route?.OnReach(this); // report to the parent route this wp has been reached
     }
 }
