@@ -6,7 +6,10 @@ public class EnemyPatrol : MonoBehaviour
     public float speed = 2f;
     [Header("Used By Waypoints")]
     public Vector2 NextWaypoint;
+    public float ViewDirection = 0f;
     public float WaitTime = 0f;
+    public float RotateSpeed = 0f;
+    public FOV_2 fov;
 
 
 
@@ -25,6 +28,8 @@ public class EnemyPatrol : MonoBehaviour
             WaitTime -= Time.deltaTime;
             return;
         }
+        fov.ViewDirection = ViewDirection;
+        fov.RotateSpeed = RotateSpeed;
         transform.position = Vector2.MoveTowards(
             transform.position, NextWaypoint, speed * Time.deltaTime);
     }
