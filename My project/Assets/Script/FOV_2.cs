@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class FOV_2 : MonoBehaviour
 {
-    public float radius = 5f;
+
 
     [Header("Layers")]
     public LayerMask targetlayer;
@@ -14,17 +14,24 @@ public class FOV_2 : MonoBehaviour
 
 
     [Header("FOV Vars")]
+    public float radius = 5f;
     [Range(1, 360)] public float angle = 45f;          // sight angle
-    [Range(0, 360)] public float viewDirection = 0f;   // sight direction（0 = upward）
+    [Range(0, 360)] public float ViewDirection = 0f;   // sight direction（0 = upward）
+    public float RotateSpeed = 0f;                            // rotation speed
+    [Range(0, 360)] public float ViewDirectionCurrent = 0f;
 
     [Header("Renderer")]
     public int segments = 30;                          // curve segments
     public Color fovColor = new Color(1f, 1f, 0f, 0.6f);
     public float lineWidth = 0.05f;
-    public bool CanSeePlayer; //{ get; private set; } //should be private but for debug purpose, make it public
+    public bool CanSeePlayer{ get; private set; }  //should be private but for debug purpose, make it public
 
     private LineRenderer lr;
 
+    private void Awake()
+    {
+        ViewDirectionCurrent = ViewDirection;
+    }
 
     void Start()
     {
@@ -46,19 +53,30 @@ public class FOV_2 : MonoBehaviour
 
     private Vector2 GetViewDirection()
     {
-        float rad = viewDirection * Mathf.Deg2Rad;
+        float rad = ViewDirectionCurrent * Mathf.Deg2Rad;
         return new Vector2(Mathf.Sin(rad), Mathf.Cos(rad));
     }
     //=====================================
     // refresh sihlouette every frame
     private void Update()
     {
+        UpdateViewDirection();
         DrawFOV();
+    }
+
+    private void UpdateViewDirection()
+    {
+        // Smoothly rotate the view direction towards the target angle
+        ViewDirectionCurrent = Mathf.MoveTowardsAngle(
+            ViewDirectionCurrent,
+            ViewDirection,
+            RotateSpeed * Time.deltaTime
+        );
     }
 
     private void DrawFOV()
     {
-        // corners
+        // corner points count = segments + 2 (origin + segments + back to origin)
         int pointCount = segments + 2;
         lr.positionCount = pointCount;
 
@@ -94,7 +112,7 @@ public class FOV_2 : MonoBehaviour
 
     private void fieldOfView()
     {
-        Collider2D[] rangeCheck = Physics2D.OverlapCircleAll(transform.position, radius, targetlayer);//check if player is in range
+        /*Collider2D[] rangeCheck = Physics2D.OverlapCircleAll(transform.position, radius, targetlayer);//check if player is in range
         
         //++++
         Debug.Log($"detected {rangeCheck.Length} targets");
@@ -129,10 +147,16 @@ public class FOV_2 : MonoBehaviour
                     else
                         Debug.Log("ray not blocked");
                     //++++
-                    
+
 
                 if (!Physics2D.Raycast(transform.position, directionToTarget, distanceToTarget, wallLayers))
-                        CanSeePlayer = true;
+                {
+                    CanSeePlayer = true;
+                    //++++
+                    Debug.Log($"CanSeePlayer = true");
+                    //++++
+                }
+
                     else
                         CanSeePlayer = false;
                 }
@@ -144,7 +168,44 @@ public class FOV_2 : MonoBehaviour
         else
         {
             CanSeePlayer = false;
+        }*/
+        CanSeePlayer = false;//reset to false, if all checks pass, it will be set to true
+
+        if (playerRef == null)
+        {
+            playerRef = GameObject.FindGameObjectWithTag("Player");
+            if (playerRef == null) return;
         }
+
+        Vector2 origin = transform.position;
+        Vector2 toPlayer = (Vector2)playerRef.transform.position - origin;
+        float sqrDist = toPlayer.sqrMagnitude;      // use sqrMagnitude to avoid sqrt calculation
+
+        if (sqrDist > radius * radius) return;     //dist > radius
+        float dist = Mathf.Sqrt(sqrDist);
+        // 1. distance
+        if (dist > radius)
+        {
+            Debug.Log($"player is too far away, dist = {dist}, radius = {radius}");
+            return;
+        }
+
+        // 2. angle
+        Vector2 viewDir = GetViewDirection();
+        float angleToTarget = Vector2.Angle(viewDir, toPlayer.normalized);
+        if (angleToTarget > angle / 2f) return;
+
+        // 3. block
+        RaycastHit2D hit = Physics2D.Raycast(origin, toPlayer.normalized, dist, wallLayers);
+        if (hit.collider != null)
+        {
+            // blocked
+            Debug.Log($"ray hit: {hit.collider.name}, Layer: {LayerMask.LayerToName(hit.collider.gameObject.layer)}");
+            return;
+        }
+
+        CanSeePlayer = true; // all checks passed, can see player
+        Debug.Log("CAN SEE PLAYER");
     }
     // draw field
     private void OnDrawGizmosSelected()
