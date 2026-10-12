@@ -26,8 +26,13 @@ public class FOV_2 : MonoBehaviour
     public float lineWidth = 0.05f;
     public bool CanSeePlayer{ get; private set; }  //should be private but for debug purpose, make it public
 
-    private LineRenderer lr;
+    [Header("Sprite")]
+    [SerializeField] private Sprite upSprite;
+    [SerializeField] private Sprite downSprite;
+    [SerializeField] private Sprite rightSprite;
+    [SerializeField] private Sprite leftSprite;
 
+    private LineRenderer lr;
     private void Awake()
     {
         ViewDirectionCurrent = ViewDirection;
@@ -48,6 +53,9 @@ public class FOV_2 : MonoBehaviour
         lr.material = new Material(Shader.Find("Sprites/Default"));
         lr.sortingOrder = 99;
 
+        var s = Resources.Load<Sprite>("Sprites/enemy1_sprite_1_up");
+        Debug.Log(s == null ? "❌ unable to load" : "✅ loaded: " + s.name);
+
         StartCoroutine(FOVCheck());
     }
 
@@ -57,11 +65,11 @@ public class FOV_2 : MonoBehaviour
         return new Vector2(Mathf.Sin(rad), Mathf.Cos(rad));
     }
     //=====================================
-    // refresh sihlouette every frame
     private void Update()
     {
         UpdateViewDirection();
         DrawFOV();
+        UpdateSprite();
     }
 
     private void UpdateViewDirection()
@@ -97,6 +105,19 @@ public class FOV_2 : MonoBehaviour
 
         // back to origin
         lr.SetPosition(pointCount - 1, Vector2.zero);
+    }
+
+    private void UpdateSprite()
+    {
+        SpriteRenderer sr = GetComponent<SpriteRenderer>();
+        Sprite sprite = ViewDirectionCurrent switch //switch sprite based on current view direction
+        {
+            < 45f or >= 315f => upSprite,
+            >= 45f and < 135f => rightSprite,
+            >= 135f and < 225f => downSprite,
+            _ => leftSprite,
+        };
+        sr.sprite = sprite;
     }
     //=====================================
     private IEnumerator FOVCheck()

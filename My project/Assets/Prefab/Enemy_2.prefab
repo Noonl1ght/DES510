@@ -83,12 +83,12 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1496818177
+  m_SortingLayer: 2
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 8004118ba4145a74e823fedaa37acf3a, type: 3}
-  m_Color: {r: 1, g: 0, b: 0.03174591, a: 1}
+  m_Sprite: {fileID: 4297021068285538412, guid: c6a474421d274b94cbfe7af83f139b53, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -235,6 +235,10 @@ MonoBehaviour:
   segments: 30
   fovColor: {r: 1, g: 0, b: 0, a: 0.6}
   lineWidth: 0.1
+  upSprite: {fileID: 4395554397962544554, guid: 3368e0871b2460b49a964741de06722e, type: 3}
+  downSprite: {fileID: 4297021068285538412, guid: 3368e0871b2460b49a964741de06722e, type: 3}
+  rightSprite: {fileID: -4822100387520896182, guid: 3368e0871b2460b49a964741de06722e, type: 3}
+  leftSprite: {fileID: -3686595338050563978, guid: 3368e0871b2460b49a964741de06722e, type: 3}
 --- !u!61 &1656261474654078442
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -273,7 +277,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.48, y: 0.48}
+    oldSize: {x: 9.620001, y: 24.307444}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
