@@ -38,8 +38,17 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Floor
+    uniqueID: 937642653
+    locked: 0
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Decorations
+    uniqueID: 1095246281
+    locked: 0
+  - name: Player
+    uniqueID: 1496818177
     locked: 0
   m_RenderingLayers:
   - Default

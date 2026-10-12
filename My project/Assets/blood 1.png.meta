@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 32bf2bb8317cb3c46ab6faa888195168
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3992689352758860466
+    second: blood 1_0
+  - first:
+      213: 7787598013935504275
+    second: blood 1_1
+  - first:
+      213: -4194268449092927408
+    second: blood 1_2
+  - first:
+      213: 413328416949922591
+    second: blood 1_3
+  - first:
+      213: -1426811651296207123
+    second: blood 1_4
+  - first:
+      213: 2122695335664395655
+    second: blood 1_5
+  - first:
+      213: -2830951380461953561
+    second: blood 1_6
+  - first:
+      213: 6664629251147194630
+    second: blood 1_7
+  - first:
+      213: -6685261174088920807
+    second: blood 1_8
+  - first:
+      213: -5926070233049543850
+    second: blood 1_9
+  - first:
+      213: -794335428456614123
+    second: blood 1_10
+  - first:
+      213: -8175307364149519533
+    second: blood 1_11
+  - first:
+      213: -6506581543998995593
+    second: blood 1_12
+  - first:
+      213: 539733807282579563
+    second: blood 1_13
+  - first:
+      213: 1890041715845566884
+    second: blood 1_14
+  - first:
+      213: 1213395972510142227
+    second: blood 1_15
+  - first:
+      213: 8687872408818663269
+    second: blood 1_16
+  - first:
+      213: 7911264127888900007
+    second: blood 1_17
+  - first:
+      213: 2768187674359221885
+    second: blood 1_18
+  - first:
+      213: 8037787666946704354
+    second: blood 1_19
+  - first:
+      213: -7945010829466673247
+    second: blood 1_20
+  - first:
+      213: -7676929175769036286
+    second: blood 1_21
+  - first:
+      213: 2906853203312433056
+    second: blood 1_22
+  - first:
+      213: 2029366242684880621
+    second: blood 1_23
+  - first:
+      213: 7420248750461433081
+    second: blood 1_24
+  - first:
+      213: -1638124746531930051
+    second: blood 1_25
+  - first:
+      213: 1697638675803156480
+    second: blood 1_26
+  - first:
+      213: 762047290764555740
+    second: blood 1_27
+  - first:
+      213: 1279360741094125249
+    second: blood 1_28
+  - first:
+      213: -4808302022186651438
+    second: blood 1_29
+  - first:
+      213: -2883194657098590039
+    second: blood 1_30
+  - first:
+      213: 1492489450971410870
+    second: blood 1_31
+  - first:
+      213: -7049978163038145334
+    second: blood 1_32
+  - first:
+      213: -6060778920006301059
+    second: blood 1_33
+  - first:
+      213: 5281123121654014657
+    second: blood 1_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blood 1_0
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 427
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba1da9efc1e86730800000000000000
+      internalID: 3992689352758860466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_1
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 426
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39bc92a122b131c60800000000000000
+      internalID: 7787598013935504275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 431
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05000375117fac5c0800000000000000
+      internalID: -4194268449092927408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_3
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 423
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1befdb51007cb500800000000000000
+      internalID: 413328416949922591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_4
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 430
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deed91bdc52f23ce0800000000000000
+      internalID: -1426811651296207123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_5
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 415
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 785a7a84924557d10800000000000000
+      internalID: 2122695335664395655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_6
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 410
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edd92fe7b076b8d0800000000000000
+      internalID: -2830951380461953561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_7
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 391
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6016e424ef48d7c50800000000000000
+      internalID: 6664629251147194630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_8
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 403
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91118b7d16e2933a0800000000000000
+      internalID: -6685261174088920807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_9
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 398
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bc01d458e52cda0800000000000000
+      internalID: -5926070233049543850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_10
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 382
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517f55ae224f9f4f0800000000000000
+      internalID: -794335428456614123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_11
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 386
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b9b3654497b8e80800000000000000
+      internalID: -8175307364149519533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_12
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 361
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773c3df1f8af3b5a0800000000000000
+      internalID: -6506581543998995593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_13
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 373
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68e850c9058d7700800000000000000
+      internalID: 539733807282579563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_14
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 376
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a115ab3de6ca3a10800000000000000
+      internalID: 1890041715845566884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_15
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 356
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f4b594539d6d010800000000000000
+      internalID: 1213395972510142227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_16
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 362
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fbd8dece5819870800000000000000
+      internalID: 8687872408818663269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_17
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 358
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afbb130fc47acd60800000000000000
+      internalID: 7911264127888900007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_18
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 363
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ecbc9f5049a6620800000000000000
+      internalID: 2768187674359221885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_19
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 342
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3cf5c0c45fb8f60800000000000000
+      internalID: 8037787666946704354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_20
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 100
+        width: 162
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afd10dbeb6adb190800000000000000
+      internalID: -7945010829466673247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_21
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 335
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a4478b691167590800000000000000
+      internalID: -7676929175769036286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_22
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 314
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7d4a55697375820800000000000000
+      internalID: 2906853203312433056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_23
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 252
+        width: 22
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6c66e78d1c92c10800000000000000
+      internalID: 2029366242684880621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_24
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 299
+        width: 32
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f43a44ace40af660800000000000000
+      internalID: 7420248750461433081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_25
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 281
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d300031e8363449e0800000000000000
+      internalID: -1638124746531930051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 243
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000363491693f8710800000000000000
+      internalID: 1697638675803156480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_27
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 234
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5f11439f5539a00800000000000000
+      internalID: 762047290764555740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_28
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 211
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ceee70d0d331c110800000000000000
+      internalID: 1279360741094125249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_29
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 228
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d0b5ca49ca754db0800000000000000
+      internalID: -4808302022186651438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_30
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 217
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a895553cb5dcf7d0800000000000000
+      internalID: -2883194657098590039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_31
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 205
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b13b248f3366b410800000000000000
+      internalID: 1492489450971410870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_32
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 197
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac4b9dd8632792e90800000000000000
+      internalID: -7049978163038145334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_33
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 194
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a49d20fa9c3eba0800000000000000
+      internalID: -6060778920006301059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blood 1_34
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 193
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c22a41af715a4940800000000000000
+      internalID: 5281123121654014657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blood 1_0: 3992689352758860466
+      blood 1_1: 7787598013935504275
+      blood 1_10: -794335428456614123
+      blood 1_11: -8175307364149519533
+      blood 1_12: -6506581543998995593
+      blood 1_13: 539733807282579563
+      blood 1_14: 1890041715845566884
+      blood 1_15: 1213395972510142227
+      blood 1_16: 8687872408818663269
+      blood 1_17: 7911264127888900007
+      blood 1_18: 2768187674359221885
+      blood 1_19: 8037787666946704354
+      blood 1_2: -4194268449092927408
+      blood 1_20: -7945010829466673247
+      blood 1_21: -7676929175769036286
+      blood 1_22: 2906853203312433056
+      blood 1_23: 2029366242684880621
+      blood 1_24: 7420248750461433081
+      blood 1_25: -1638124746531930051
+      blood 1_26: 1697638675803156480
+      blood 1_27: 762047290764555740
+      blood 1_28: 1279360741094125249
+      blood 1_29: -4808302022186651438
+      blood 1_3: 413328416949922591
+      blood 1_30: -2883194657098590039
+      blood 1_31: 1492489450971410870
+      blood 1_32: -7049978163038145334
+      blood 1_33: -6060778920006301059
+      blood 1_34: 5281123121654014657
+      blood 1_4: -1426811651296207123
+      blood 1_5: 2122695335664395655
+      blood 1_6: -2830951380461953561
+      blood 1_7: 6664629251147194630
+      blood 1_8: -6685261174088920807
+      blood 1_9: -5926070233049543850
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
