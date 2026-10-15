@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class EnemyResetPlayer : MonoBehaviour
@@ -8,6 +9,10 @@ public class EnemyResetPlayer : MonoBehaviour
     private Collider2D enemyCollider;
     private Collider2D playerCollider;
 
+    [Header("Line Settings")]
+    public LineRenderer linePrefab;
+    public float lineDuration = 0.6f; // Duration for which the line will be visible
+    private LineRenderer currentLine;
     void Start()
     {
         // get 2 colliders
@@ -18,13 +23,45 @@ public class EnemyResetPlayer : MonoBehaviour
 
     void Update()
     {
-    if (FOV.CanSeePlayer || Physics2D.IsTouching(enemyCollider, playerCollider)) // if spoted or toching player, player is dead
+        if (FOV.CanSeePlayer || Physics2D.IsTouching(enemyCollider, playerCollider)) // if spotted or touching player, player is dead
         {
+            ShowLineAndFade();//for design purpose, show line from enemy to player and fade it out
             ResetPlayer();
         }
     }
     void ResetPlayer()
     {
         Player.transform.position = RespawnPoint.transform.position;
+    }
+
+    void ShowLineAndFade()
+    {
+        if (currentLine != null) return;
+
+        LineRenderer line = Instantiate(linePrefab);
+        line.positionCount = 2;
+        line.SetPosition(0, transform.position);
+        line.SetPosition(1, Player.transform.position);
+        currentLine = line; // store reference to the current line
+        StartCoroutine(FadeLine(line));
+    }
+
+    IEnumerator FadeLine(LineRenderer line)
+    {
+        float elapsedTime = 0f;
+        Color startColor = line.startColor;
+        Color endColor = line.endColor;
+        line.startWidth = 0.1f;
+        line.endWidth = 0.1f;
+        while (elapsedTime < lineDuration)
+        {
+            float alpha = Mathf.Lerp(1f, 0f, elapsedTime / lineDuration);
+            line.startColor = new Color(startColor.r, startColor.g, startColor.b, alpha);
+            line.endColor = new Color(endColor.r, endColor.g, endColor.b, alpha);
+            elapsedTime += Time.deltaTime;
+            yield return null;
+        }
+        Destroy(line.gameObject);
+        currentLine = null;
     }
 }
