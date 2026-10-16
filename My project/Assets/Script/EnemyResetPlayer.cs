@@ -48,11 +48,14 @@ public class EnemyResetPlayer : MonoBehaviour
 
     IEnumerator FadeLine(LineRenderer line)
     {
+        line.startColor = Color.white;
+        line.endColor = Color.red;
+
         float elapsedTime = 0f;
         Color startColor = line.startColor;
         Color endColor = line.endColor;
-        line.startWidth = 0.1f;
-        line.endWidth = 0.1f;
+        line.startWidth = 0.05f;
+        line.endWidth = 0.01f;
         while (elapsedTime < lineDuration)
         {
             float alpha = Mathf.Lerp(1f, 0f, elapsedTime / lineDuration);
