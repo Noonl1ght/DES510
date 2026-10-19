@@ -53,8 +53,8 @@ public class FOV_2 : MonoBehaviour
         lr.material = new Material(Shader.Find("Sprites/Default"));
         lr.sortingOrder = 99;
 
-        var s = Resources.Load<Sprite>("Sprites/enemy1_sprite_1_up");
-        Debug.Log(s == null ? "❌ unable to load" : "✅ loaded: " + s.name);
+        //var s = Resources.Load<Sprite>("Sprites/enemy1_sprite_1_up");
+        //Debug.Log(s == null ? "❌ unable to load" : "✅ loaded: " + s.name);
 
         StartCoroutine(FOVCheck());
     }
