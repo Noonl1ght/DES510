@@ -6,6 +6,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
 using UnityEngine.UIElements;
+using System.Collections.Generic;
 
 public class Movement : MonoBehaviour
 {
@@ -111,13 +112,11 @@ public class Movement : MonoBehaviour
             {
                 Debug.Log("key was pressed");
             }
-            
-        }
-        if (collision.gameObject.tag != "items")
-        {
-            outOfRange();
-        }
-        
+        }        
 
+    }
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        
     }
 }
