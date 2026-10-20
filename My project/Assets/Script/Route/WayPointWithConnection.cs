@@ -4,7 +4,7 @@ using UnityEngine;
 public class WayPointWithConnections : MonoBehaviour
 {
     public float waitTime = 1f;// set enemy wait time at this waypoint
-    [Range(1,75)]public float rotateSpeed = 0f;
+    [Range(1,200)]public float rotateSpeed = 0f;
     [Range(0, 360)] public float ViewDirection1 = 0f; // changes enemy view direction
     [Range(0, 360)] public float ViewDirection2 = 0f;
     private EnemyRoute route;
