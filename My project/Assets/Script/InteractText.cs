@@ -1,10 +1,15 @@
 using UnityEngine;
 using TMPro;
+using Unity.VisualScripting;
 
-public class InteractText : MonoBehaviour, IInteractable
+public class InteractText : MonoBehaviour
 {
-    public string InteractionText => throw new System.NotImplementedException();
+    public string itemName = "Corpse";
 
+    public void Pickup()
+    {
+    
+    }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -15,10 +20,5 @@ public class InteractText : MonoBehaviour, IInteractable
     void Update()
     {
 
-    }
-
-    public void Interact()
-    {
-        throw new System.NotImplementedException();
     }
 }
