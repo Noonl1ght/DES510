@@ -42,14 +42,14 @@ TagManager:
   - name: Floor
     uniqueID: 937642653
     locked: 0
-  - name: 'WalkInFront '
-    uniqueID: 772192151
-    locked: 0
   - name: Default
     uniqueID: 0
     locked: 0
   - name: Collision
     uniqueID: 1238696953
+    locked: 0
+  - name: 'WalkInFront '
+    uniqueID: 772192151
     locked: 0
   - name: Player
     uniqueID: 1496818177
