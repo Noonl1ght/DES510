@@ -114,22 +114,19 @@ public class Movement : MonoBehaviour
     }*/
 
 
-    void OnCollisionEnter2D(Collision2D collision)
+    void OnCollisionEnter2D(Collision2D other)
     {
-        if (collision.gameObject.TryGetComponent(out InteractText interactible))
+        if (other.gameObject.TryGetComponent(out InteractText interactible))
         {
             SettoInteract();
-            if (_IAPickup.IsPressed())
-            {
-                Debug.Log("key was pressed");
-            }
             
         }
-        if (collision.gameObject.tag != "items")
+    }
+    void OnCollisionExit2D(Collision2D other)
+    {
+        if (other.gameObject.TryGetComponent(out InteractText interacitble))
         {
             outOfRange();
         }
-        
-
     }
 }
