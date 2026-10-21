@@ -1,5 +1,6 @@
 ﻿using System.Collections;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 [RequireComponent(typeof(LineRenderer))]
 
 public class FOV_2 : MonoBehaviour
@@ -17,14 +18,17 @@ public class FOV_2 : MonoBehaviour
     public float radius = 5f;
     [Range(1, 360)] public float angle = 45f;          // sight angle
     [Range(0, 360)] public float ViewDirection = 0f;   // sight direction（0 = upward）
-    public float RotateSpeed = 0f;                            // rotation speed
+    public float RotateSpeed = 0f;// rotation speed
     [Range(0, 360)] public float ViewDirectionCurrent = 0f;
+    public float edgeSoftness = 0.1f;// 0 = hard edge, 1 = soft edge
 
     [Header("Renderer")]
     public int segments = 30;                          // curve segments
     public Color fovColor = new Color(1f, 1f, 0f, 0.6f);
     public float lineWidth = 0.05f;
-    public bool CanSeePlayer{ get; private set; }  //should be private but for debug purpose, make it public
+    public bool CanSeePlayer{ get; private set; }
+    private LineRenderer lr;
+    [SerializeField] private Light2D viewLight;   //2D light for the FOV
 
     [Header("Sprite")]
     [SerializeField] private Sprite upSprite;
@@ -32,7 +36,7 @@ public class FOV_2 : MonoBehaviour
     [SerializeField] private Sprite rightSprite;
     [SerializeField] private Sprite leftSprite;
 
-    private LineRenderer lr;
+
     private void Awake()
     {
         ViewDirectionCurrent = ViewDirection;
@@ -105,6 +109,19 @@ public class FOV_2 : MonoBehaviour
 
         // back to origin
         lr.SetPosition(pointCount - 1, Vector2.zero);
+
+        if (viewLight == null) return;
+
+        // light radius
+        viewLight.pointLightOuterRadius = radius * (1f + edgeSoftness);
+        viewLight.pointLightInnerRadius = radius;
+
+        // light angle
+        viewLight.pointLightOuterAngle = angle;
+        viewLight.pointLightInnerAngle = angle * (1f - edgeSoftness);
+
+        // light rotation
+        viewLight.transform.localRotation = Quaternion.Euler(0f, 0f, -ViewDirectionCurrent);
     }
 
     private void UpdateSprite()
