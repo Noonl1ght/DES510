@@ -6,7 +6,6 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
 using UnityEngine.UIElements;
-using System.Collections.Generic;
 
 public class Movement : MonoBehaviour
 {
@@ -14,6 +13,7 @@ public class Movement : MonoBehaviour
     public static Movement Instance { get; private set; }
     public TextMeshProUGUI toInteract;
     private InputAction _IAPickup;
+    private bool itemsInteract = false;
 
     
     Rigidbody2D rb;
@@ -48,6 +48,15 @@ public class Movement : MonoBehaviour
         velocity = movSpeed * moveInput;
         rb.linearVelocity = velocity;
         UpdateAnimation();
+
+        if (itemsInteract)
+        {
+            if (_IAPickup.IsPressed())
+            {
+                Debug.Log("key was pressed");
+                itemsInteract = false;
+            }
+        }
     }
 
     public void Move(InputAction.CallbackContext inputContext)
@@ -77,11 +86,13 @@ public class Movement : MonoBehaviour
     void SettoInteract()
     {
         toInteract.text = "Press E to interact";
+        itemsInteract = true;
     }
 
     void outOfRange()
     {
         toInteract.text = "";
+        itemsInteract = false;
     }
 
     /*public class SaveObject
@@ -103,20 +114,19 @@ public class Movement : MonoBehaviour
     }*/
 
 
-    void OnCollisionEnter2D(Collision2D collision)
+    void OnCollisionEnter2D(Collision2D other)
     {
-        if (collision.gameObject.tag == "items")
+        if (other.gameObject.TryGetComponent(out InteractText interactible))
         {
             SettoInteract();
-            if (_IAPickup.IsPressed())
-            {
-                Debug.Log("key was pressed");
-            }
-        }        
-
+            
+        }
     }
-    private void OnCollisionExit2D(Collision2D collision)
+    void OnCollisionExit2D(Collision2D other)
     {
-        
+        if (other.gameObject.TryGetComponent(out InteractText interacitble))
+        {
+            outOfRange();
+        }
     }
 }
