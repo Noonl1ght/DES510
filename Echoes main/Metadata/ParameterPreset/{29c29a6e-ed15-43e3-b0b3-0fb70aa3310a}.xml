@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{29c29a6e-ed15-43e3-b0b3-0fb70aa3310a}">
+		<property name="name">
+			<value>Scanning1</value>
+		</property>
+		<relationship name="folder">
+			<destination>{89c5c983-e8a6-4fd0-9a2f-0d30acc910db}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{feac2c37-9473-405e-99be-5d7ee79b9b44}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{feac2c37-9473-405e-99be-5d7ee79b9b44}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>Go</value>
+			<value>Stop</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
