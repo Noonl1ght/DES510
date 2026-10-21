@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{6992d78f-31b2-4599-95c6-7d10032852e4}">
+		<property name="name">
+			<value>Scanning</value>
+		</property>
+		<relationship name="folder">
+			<destination>{89c5c983-e8a6-4fd0-9a2f-0d30acc910db}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{b8d5c8b9-346a-4e4f-913f-d95a2c6c62a5}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{b8d5c8b9-346a-4e4f-913f-d95a2c6c62a5}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
