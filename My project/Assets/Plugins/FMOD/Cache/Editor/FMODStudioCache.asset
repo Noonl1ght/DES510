@@ -74,6 +74,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-6555338451796609905
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Seen
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Seen
+  Guid:
+    Data1: 910657669
+    Data2: 1208251572
+    Data3: -832255354
+    Data4: 86567380
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-5856015754189144188
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -89,11 +116,39 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639280967674489598
+  lastModified: 639281882585767032
   FileSizes:
   - Name: Desktop
-    Value: 447008
+    Value: 620384
   Exists: 1
+--- !u!114 &-5677214698877261462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/EnemyScan
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/EnemyScan
+  Guid:
+    Data1: -1195513982
+    Data2: 1261005856
+    Data3: 991424384
+    Data4: -277450886
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 7471186972507367015}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 6118
 --- !u!114 &-5335029414151808623
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -195,6 +250,33 @@ MonoBehaviour:
   - Name: Desktop
     Value: 882
   Exists: 1
+--- !u!114 &-2686148937836131838
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Respawn
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Respawn
+  Guid:
+    Data1: 1732376250
+    Data2: 1215404477
+    Data3: 1670527145
+    Data4: 1168751234
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-2606950455288125528
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -210,10 +292,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639280967674628033
+  lastModified: 639281882585797080
   FileSizes:
   - Name: Desktop
-    Value: 966
+    Value: 1280
   Exists: 1
 --- !u!114 &-1298724631121513599
 MonoBehaviour:
@@ -242,6 +324,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 22000
+--- !u!114 &-994624109960341493
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/PaperPickup
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/PaperPickup
+  Guid:
+    Data1: 217568991
+    Data2: 1286894079
+    Data3: -186313028
+    Data4: -298378725
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -263,13 +372,19 @@ MonoBehaviour:
   - {fileID: -4565272559979799741}
   - {fileID: -5241539523841573072}
   - {fileID: -1298724631121513599}
+  - {fileID: 1858405772578602950}
+  - {fileID: -5677214698877261462}
+  - {fileID: -6555338451796609905}
+  - {fileID: 7113732527684594328}
+  - {fileID: -2686148937836131838}
+  - {fileID: -994624109960341493}
   EditorParameters: []
   MasterBanks:
   - {fileID: -5856015754189144188}
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639280967674628033
+  cacheTime: 639281882585797080
   SerializableEventsDict:
   - key: event:/SFX_test_beep3D
     index: 0
@@ -281,6 +396,45 @@ MonoBehaviour:
     index: 3
   - key: event:/NO_Emitter
     index: 4
+  - key: event:/UI_Close
+    index: 5
+  - key: event:/EnemyScan
+    index: 6
+  - key: event:/Seen
+    index: 7
+  - key: event:/UI_Open
+    index: 8
+  - key: event:/Respawn
+    index: 9
+  - key: event:/PaperPickup
+    index: 10
+--- !u!114 &1858405772578602950
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI_Close
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/UI_Close
+  Guid:
+    Data1: -1623711888
+    Data2: 1079228294
+    Data3: 1492895634
+    Data4: 751578540
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 349
 --- !u!114 &3910584098496001952
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -308,6 +462,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 38000
+--- !u!114 &7113732527684594328
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI_Open
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/UI_Open
+  Guid:
+    Data1: 1239580824
+    Data2: 1235534985
+    Data3: 1029122977
+    Data4: -361425237
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 406
 --- !u!114 &7272332840924593310
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -335,3 +516,29 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &7471186972507367015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/EnemyScan/Scanning1
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: Scanning1
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1832697179
+    data2: 2781213107
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Go
+  - Stop
+  Exists: 1

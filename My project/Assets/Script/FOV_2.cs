@@ -217,16 +217,15 @@ public class FOV_2 : MonoBehaviour
 
         Vector2 origin = transform.position;
         Vector2 toPlayer = (Vector2)playerRef.transform.position - origin;
-        float sqrDist = toPlayer.sqrMagnitude;      // use sqrMagnitude to avoid sqrt calculation
 
-        if (sqrDist > radius * radius) return;     //dist > radius
-        float dist = Mathf.Sqrt(sqrDist);
         // 1. distance
-        if (dist > radius)
-        {
-            Debug.Log($"player is too far away, dist = {dist}, radius = {radius}");
-            return;
-        }
+        float sqrDist = toPlayer.sqrMagnitude;      // use sqrMagnitude to avoid sqrt calculation
+        if (sqrDist > radius * radius) 
+            {
+            //Debug.Log($"player is too far away, sqrdist = {sqrDist}, radius = {radius}");
+            return; 
+            }     //dist > radius
+        float dist = Mathf.Sqrt(sqrDist);
 
         // 2. angle
         Vector2 viewDir = GetViewDirection();
