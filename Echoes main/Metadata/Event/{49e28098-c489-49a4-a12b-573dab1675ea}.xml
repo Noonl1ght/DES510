@@ -134,7 +134,7 @@
 			<value>pitch</value>
 		</property>
 		<property name="amount">
-			<value>3.5</value>
+			<value>2</value>
 		</property>
 	</object>
 	<object class="FadeCurve" id="{982ee29c-1e3c-4bb7-bbb1-9319aba969df}">

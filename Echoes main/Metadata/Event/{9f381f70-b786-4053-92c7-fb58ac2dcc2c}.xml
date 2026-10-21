@@ -151,7 +151,7 @@
 	<object class="MixerBusFader" id="{99584db4-b236-4a83-8b98-372e850d05db}" />
 	<object class="AutomationPoint" id="{41f7f831-2451-4697-9ea0-ebfd432072be}">
 		<property name="position">
-			<value>0.33000000000000002</value>
+			<value>0.32000000000000001</value>
 		</property>
 		<property name="value">
 			<value>1</value>
