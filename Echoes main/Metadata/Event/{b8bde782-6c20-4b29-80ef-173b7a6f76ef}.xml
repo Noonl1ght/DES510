@@ -2,10 +2,10 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{b8bde782-6c20-4b29-80ef-173b7a6f76ef}">
 		<property name="name">
-			<value>EnemyScan</value>
+			<value>EnemyScan_Proto</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{1862a0d4-a259-4b81-becc-c6db388047b1}</destination>
@@ -91,7 +91,6 @@
 			<destination>{34aa6edd-3d32-4216-a17f-dc86e784162d}</destination>
 			<destination>{ad4b46dc-5fc7-4f3f-878d-52e4f258a73c}</destination>
 			<destination>{43c4ce80-9dec-4aa8-89d6-c9480244acd0}</destination>
-			<destination>{3a3f7d74-b2e7-4bb1-a573-4de17a1ff6c0}</destination>
 			<destination>{d3391e15-3b88-4980-931e-0c3bef1a1b52}</destination>
 			<destination>{9e2202d3-0453-43f0-b464-bd3175102b06}</destination>
 		</relationship>
@@ -216,20 +215,6 @@
 			<destination>{6e936571-0c9f-4385-b9c4-6b1285f4585f}</destination>
 		</relationship>
 	</object>
-	<object class="LoopRegion" id="{3a3f7d74-b2e7-4bb1-a573-4de17a1ff6c0}">
-		<property name="position">
-			<value>4.377936507936508</value>
-		</property>
-		<property name="length">
-			<value>1.7408958333333331</value>
-		</property>
-		<relationship name="timeline">
-			<destination>{53006b3c-4d88-44ec-88e4-196ce318f5d5}</destination>
-		</relationship>
-		<relationship name="markerTrack">
-			<destination>{1ff37d94-70a0-4f10-81c6-4303a6a89438}</destination>
-		</relationship>
-	</object>
 	<object class="NamedMarker" id="{d3391e15-3b88-4980-931e-0c3bef1a1b52}">
 		<property name="position">
 			<value>0</value>
@@ -267,6 +252,7 @@
 	<object class="MixerBusEffectChain" id="{992d0abe-3e50-4b08-a0a4-9934bac0753d}">
 		<relationship name="effects">
 			<destination>{cf0043ee-e5e1-45fe-9c22-1cb20eac2a3a}</destination>
+			<destination>{3055face-2bd0-40b4-8b34-d3413a294ffd}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{9a17083a-3ab9-49fd-b1bb-1cc52d9b4c64}" />
@@ -314,6 +300,7 @@
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{cf0043ee-e5e1-45fe-9c22-1cb20eac2a3a}" />
+	<object class="SpatialiserEffect" id="{3055face-2bd0-40b4-8b34-d3413a294ffd}" />
 	<object class="MixerBusFader" id="{59233263-0b80-46b5-a511-b7451ee5259b}" />
 	<object class="MixerBusFader" id="{2c9f3619-9620-4ea5-8dd4-61d60ffaec94}" />
 </objects>
