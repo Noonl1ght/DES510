@@ -8,11 +8,12 @@ public class EnemyResetPlayer : MonoBehaviour
     public GameObject RespawnPoint;
     private Collider2D enemyCollider;
     private Collider2D playerCollider;
-
+    public FMODUnity.StudioEventEmitter EnemyResetSound;
     [Header("Line Settings")]
     public LineRenderer linePrefab;
     public float lineDuration = 0.6f; // Duration for which the line will be visible
     private LineRenderer currentLine;
+    private int ResetTimer = 0; // Timer to prevent immediate respawn
     void Start()
     {
         // get 2 colliders
@@ -23,7 +24,8 @@ public class EnemyResetPlayer : MonoBehaviour
 
     void Update()
     {
-        if (FOV.CanSeePlayer || Physics2D.IsTouching(enemyCollider, playerCollider)) // if spotted or touching player, player is dead
+        ResetTimer -=1;
+        if (ResetTimer <= 0 && (FOV.CanSeePlayer || Physics2D.IsTouching(enemyCollider, playerCollider))) // if spotted or touching player, player is dead
         {
             ShowLineAndFade();//for design purpose, show line from enemy to player and fade it out
             ResetPlayer();
@@ -32,6 +34,8 @@ public class EnemyResetPlayer : MonoBehaviour
     void ResetPlayer()
     {
         Player.transform.position = RespawnPoint.transform.position;
+        EnemyResetSound.Play();
+        ResetTimer = 1000;
     }
 
     void ShowLineAndFade()
