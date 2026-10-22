@@ -487,11 +487,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: 1732376250
-      Data2: 1215404477
-      Data3: 1670527145
-      Data4: 1168751234
-    Path: event:/Respawn
+      Data1: 910657669
+      Data2: 1208251572
+      Data3: -832255354
+      Data4: 86567380
+    Path: event:/Seen
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0
@@ -569,11 +569,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -1268256562
-      Data2: 1133125386
-      Data3: -800257145
-      Data4: 587060783
-    Path: event:/SFX_test_beep2D
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0

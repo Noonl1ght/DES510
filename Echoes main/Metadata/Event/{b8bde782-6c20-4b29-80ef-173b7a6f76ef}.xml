@@ -5,7 +5,7 @@
 			<value>EnemyScan_Proto</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{1862a0d4-a259-4b81-becc-c6db388047b1}</destination>
@@ -252,6 +252,7 @@
 	<object class="MixerBusEffectChain" id="{992d0abe-3e50-4b08-a0a4-9934bac0753d}">
 		<relationship name="effects">
 			<destination>{cf0043ee-e5e1-45fe-9c22-1cb20eac2a3a}</destination>
+			<destination>{3055face-2bd0-40b4-8b34-d3413a294ffd}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{9a17083a-3ab9-49fd-b1bb-1cc52d9b4c64}" />
@@ -299,6 +300,7 @@
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{cf0043ee-e5e1-45fe-9c22-1cb20eac2a3a}" />
+	<object class="SpatialiserEffect" id="{3055face-2bd0-40b4-8b34-d3413a294ffd}" />
 	<object class="MixerBusFader" id="{59233263-0b80-46b5-a511-b7451ee5259b}" />
 	<object class="MixerBusFader" id="{2c9f3619-9620-4ea5-8dd4-61d60ffaec94}" />
 </objects>
