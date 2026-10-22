@@ -210,7 +210,7 @@
 			<value>-80</value>
 		</property>
 		<property name="attackTime">
-			<value>1600</value>
+			<value>0</value>
 		</property>
 		<property name="releaseTime">
 			<value>2000</value>
@@ -245,7 +245,13 @@
 			<value>volume</value>
 		</property>
 		<property name="speedAscending">
-			<value>0.75</value>
+			<value>0.57999998331069946</value>
+		</property>
+		<property name="speedDescending">
+			<value>0.95999997854232788</value>
+		</property>
+		<property name="asymmetric">
+			<value>true</value>
 		</property>
 	</object>
 	<object class="MixerBusEffectChain" id="{64782671-96a1-47ca-b5f0-4d1159410d36}">
