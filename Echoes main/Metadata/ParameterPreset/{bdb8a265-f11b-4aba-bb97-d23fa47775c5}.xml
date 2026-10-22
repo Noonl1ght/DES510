@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{bdb8a265-f11b-4aba-bb97-d23fa47775c5}">
+		<property name="name">
+			<value>TenseFlag</value>
+		</property>
+		<relationship name="folder">
+			<destination>{89c5c983-e8a6-4fd0-9a2f-0d30acc910db}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{e762dcc5-7c8a-4db8-9101-818af951e1fd}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{e762dcc5-7c8a-4db8-9101-818af951e1fd}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
