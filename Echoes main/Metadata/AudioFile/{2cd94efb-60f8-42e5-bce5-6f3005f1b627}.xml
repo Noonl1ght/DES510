@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{2cd94efb-60f8-42e5-bce5-6f3005f1b627}">
+		<property name="assetPath">
+			<value>Chop Time Re-2(extra).wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>60</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{87ecd992-22d3-49d6-afb0-8fb1fefb57b3}</destination>
+		</relationship>
+	</object>
+</objects>
