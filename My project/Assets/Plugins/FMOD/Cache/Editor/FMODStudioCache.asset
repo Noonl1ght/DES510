@@ -27,6 +27,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-7857889268806492378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/MUS_ChopTime/TenseFlag
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: TenseFlag
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1429876997
+    data2: 1661701175
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
 --- !u!114 &-7186090252936134248
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -116,10 +140,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639281989712389126
+  lastModified: 639282802769690991
   FileSizes:
   - Name: Desktop
-    Value: 620384
+    Value: 4132576
   Exists: 1
 --- !u!114 &-5677214698877261462
 MonoBehaviour:
@@ -142,7 +166,7 @@ MonoBehaviour:
   Banks:
   - {fileID: -5856015754189144188}
   IsStream: 0
-  Is3D: 0
+  Is3D: 1
   IsOneShot: 0
   Parameters:
   - {fileID: 7471186972507367015}
@@ -292,10 +316,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639281989712414079
+  lastModified: 639282802769710992
   FileSizes:
   - Name: Desktop
-    Value: 1280
+    Value: 1526
   Exists: 1
 --- !u!114 &-1298724631121513599
 MonoBehaviour:
@@ -378,13 +402,17 @@ MonoBehaviour:
   - {fileID: 7113732527684594328}
   - {fileID: -2686148937836131838}
   - {fileID: -994624109960341493}
+  - {fileID: 9094209619577903751}
+  - {fileID: 2117188089057169037}
+  - {fileID: 5498641021472840807}
+  - {fileID: 2159840001695000255}
   EditorParameters: []
   MasterBanks:
   - {fileID: -5856015754189144188}
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639281989712414079
+  cacheTime: 639282802769710992
   SerializableEventsDict:
   - key: event:/SFX_test_beep3D
     index: 0
@@ -408,6 +436,14 @@ MonoBehaviour:
     index: 9
   - key: event:/PaperPickup
     index: 10
+  - key: event:/MUS_The Bandana-3
+    index: 11
+  - key: event:/MUS_ChopTime
+    index: 12
+  - key: event:/MUS_Title-2
+    index: 13
+  - key: event:/MUS_Haunting Past-2
+    index: 14
 --- !u!114 &1858405772578602950
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -435,6 +471,61 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 349
+--- !u!114 &2117188089057169037
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/MUS_ChopTime
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/MUS_ChopTime
+  Guid:
+    Data1: 1214510115
+    Data2: 1107504241
+    Data3: 1996233888
+    Data4: -470476112
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -7857889268806492378}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 60000
+--- !u!114 &2159840001695000255
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/MUS_Haunting Past-2
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/MUS_Haunting Past-2
+  Guid:
+    Data1: 1325474709
+    Data2: 1165631921
+    Data3: -1662281554
+    Data4: -1388795848
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 70928
 --- !u!114 &3910584098496001952
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -462,6 +553,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 38000
+--- !u!114 &5498641021472840807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/MUS_Title-2
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/MUS_Title-2
+  Guid:
+    Data1: 452024705
+    Data2: 1290102551
+    Data3: -208309074
+    Data4: -338349178
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 72222
 --- !u!114 &7113732527684594328
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -542,3 +660,30 @@ MonoBehaviour:
   - Go
   - Stop
   Exists: 1
+--- !u!114 &9094209619577903751
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/MUS_The Bandana-3
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/MUS_The Bandana-3
+  Guid:
+    Data1: -1082060015
+    Data2: 1207008405
+    Data3: -1895330682
+    Data4: 566655280
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 54419

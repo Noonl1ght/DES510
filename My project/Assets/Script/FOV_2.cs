@@ -117,8 +117,8 @@ public class FOV_2 : MonoBehaviour
         viewLight.pointLightInnerRadius = radius;
 
         // light angle
-        viewLight.pointLightOuterAngle = angle;
-        viewLight.pointLightInnerAngle = angle * (1f - edgeSoftness);
+        viewLight.pointLightOuterAngle = angle * (1f + edgeSoftness);
+        viewLight.pointLightInnerAngle = angle;
 
         // light rotation
         viewLight.transform.localRotation = Quaternion.Euler(0f, 0f, -ViewDirectionCurrent);
