@@ -116,12 +116,12 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639282835981304752
+  lastModified: 639283099552252364
   FileSizes:
   - Name: Desktop
-    Value: 4132384
+    Value: 4132576
   Exists: 1
---- !u!114 &-5677214698877261462
+--- !u!114 &-5709709770297686103
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -130,25 +130,23 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/EnemyScan
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/EnemyScan
-  Guid:
-    Data1: -1195513982
-    Data2: 1261005856
-    Data3: 991424384
-    Data4: -277450886
-  Banks:
-  - {fileID: -5856015754189144188}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 0
-  Parameters:
-  - {fileID: 7471186972507367015}
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 6118
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/EnemyScan_Proto/Scanning1
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: Scanning1
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1832697179
+    data2: 2781213107
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - Go
+  - Stop
+  Exists: 1
 --- !u!114 &-5335029414151808623
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -319,10 +317,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639282802769710992
+  lastModified: 639283099552262336
   FileSizes:
   - Name: Desktop
-    Value: 1526
+    Value: 1532
   Exists: 1
 --- !u!114 &-1298724631121513599
 MonoBehaviour:
@@ -400,7 +398,6 @@ MonoBehaviour:
   - {fileID: -5241539523841573072}
   - {fileID: -1298724631121513599}
   - {fileID: 1858405772578602950}
-  - {fileID: -5677214698877261462}
   - {fileID: -6555338451796609905}
   - {fileID: 7113732527684594328}
   - {fileID: -2686148937836131838}
@@ -409,13 +406,14 @@ MonoBehaviour:
   - {fileID: 4614995395706329867}
   - {fileID: 4697003645453341480}
   - {fileID: 7069788396139089811}
+  - {fileID: 529229844679493757}
   EditorParameters: []
   MasterBanks:
   - {fileID: -5856015754189144188}
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639282835981304752
+  cacheTime: 639283099552262336
   SerializableEventsDict:
   - key: event:/SFX_test_beep3D
     index: 0
@@ -429,23 +427,23 @@ MonoBehaviour:
     index: 4
   - key: event:/UI_Close
     index: 5
-  - key: event:/EnemyScan
-    index: 6
   - key: event:/Seen
-    index: 7
+    index: 6
   - key: event:/UI_Open
-    index: 8
+    index: 7
   - key: event:/Respawn
-    index: 9
+    index: 8
   - key: event:/PaperPickup
-    index: 10
+    index: 9
   - key: event:/MUS_The Bandana-3
-    index: 11
+    index: 10
   - key: event:/MUS_ChopTime
-    index: 12
+    index: 11
   - key: event:/MUS_Title-2
-    index: 13
+    index: 12
   - key: event:/MUS_Haunting Past-2
+    index: 13
+  - key: event:/EnemyScan_Proto
     index: 14
 --- !u!114 &61034663556406040
 MonoBehaviour:
@@ -471,6 +469,34 @@ MonoBehaviour:
   IsGlobal: 0
   Labels: []
   Exists: 1
+--- !u!114 &529229844679493757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/EnemyScan_Proto
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/EnemyScan_Proto
+  Guid:
+    Data1: -1195513982
+    Data2: 1261005856
+    Data3: 991424384
+    Data4: -277450886
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -5709709770297686103}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 6118
 --- !u!114 &1858405772578602950
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -661,29 +687,3 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &7471186972507367015
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/EnemyScan/Scanning1
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
-  Name: Scanning1
-  StudioPath: 
-  Min: 0
-  Max: 1
-  Default: 0
-  ID:
-    data1: 1832697179
-    data2: 2781213107
-  Type: 2
-  IsGlobal: 0
-  Labels:
-  - Go
-  - Stop
-  Exists: 1
