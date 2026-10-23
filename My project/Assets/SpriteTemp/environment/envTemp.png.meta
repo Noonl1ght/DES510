@@ -1728,6 +1728,490 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: envTemp_21
+      rect:
+        serializedVersion: 2
+        x: 3007
+        y: 1264
+        width: 4
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1dd63f9e7569074ab388e3933cd5ab9
+      internalID: 1840932094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_42
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 147
+        width: 100
+        height: 197
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2aca9abec9f7774397a5254baa26cd3
+      internalID: 1286968500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_58
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 233
+        width: 80
+        height: 72
+      alignment: 9
+      pivot: {x: 0.46099243, y: 0.33746338}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f15dc9d3fc165744a2b5b30e02437d2
+      internalID: 433804689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_61
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 257
+        width: 197
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0676c1deaba9a7249b275cef107e9ce9
+      internalID: 1058304760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_62
+      rect:
+        serializedVersion: 2
+        x: 2595
+        y: 291
+        width: 324
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46c606cd2e571274e929339e3ca9cab0
+      internalID: -172823067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_64
+      rect:
+        serializedVersion: 2
+        x: 3040
+        y: 265
+        width: 54
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66dbf61357d83ec409374e96f36385bf
+      internalID: 2108150302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_65
+      rect:
+        serializedVersion: 2
+        x: 2231
+        y: 231
+        width: 65
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a4442785ee95854dbe78cc72cbd8493
+      internalID: 1515301562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_67
+      rect:
+        serializedVersion: 2
+        x: 2722
+        y: 173
+        width: 135
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c1510aa3b2d1af843a680f531207e913
+      internalID: 787341284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_69
+      rect:
+        serializedVersion: 2
+        x: 2913
+        y: 82
+        width: 62
+        height: 207
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33f005eaa3f22c1409f736e128d0ab02
+      internalID: 1205261680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_70
+      rect:
+        serializedVersion: 2
+        x: 3042
+        y: 211
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f0f9ee4fc56ff448834f19358b2815d
+      internalID: 77100445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_71
+      rect:
+        serializedVersion: 2
+        x: 2292
+        y: 109
+        width: 86
+        height: 96
+      alignment: 9
+      pivot: {x: 0.5104668, y: 0.32183376}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cabd110e4f8f35b46b95418a95347d3e
+      internalID: 1477470214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_79
+      rect:
+        serializedVersion: 2
+        x: 2459
+        y: 52
+        width: 140
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89171a5aca30eb14a8b6178744d512e5
+      internalID: 583013819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_92
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 56
+        width: 224
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5022387, y: 0.2107583}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73f23acef2bc77048a4524029017a3c4
+      internalID: 1094897919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_95
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 115
+        width: 92
+        height: 66
+      alignment: 9
+      pivot: {x: 0.5, y: 0.29116637}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 152589e124a66534a95bab37a4eb32f3
+      internalID: 1639891583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_96
+      rect:
+        serializedVersion: 2
+        x: 2645
+        y: 133
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d711f023815336a429e11ac8d4a37a2f
+      internalID: 1655535518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_97
+      rect:
+        serializedVersion: 2
+        x: 3040
+        y: 70
+        width: 88
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 303a0ad7fabb22f4a9d4771549f1dedb
+      internalID: 1512451038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_98
+      rect:
+        serializedVersion: 2
+        x: 3142
+        y: 121
+        width: 78
+        height: 72
+      alignment: 9
+      pivot: {x: 0.46912247, y: 0.2909334}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9bd26e6b891d93447b6f25866e0585b0
+      internalID: 1805668208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_99
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 62
+        width: 100
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0646861}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746984e745bc6954ebcb3ff98533fcc9
+      internalID: -775798591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_100
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 56
+        width: 82
+        height: 290
+      alignment: 9
+      pivot: {x: 0.43271098, y: 0.084886014}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a22a6b25df305054385c99746f07c01d
+      internalID: 902942950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_101
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 62
+        width: 88
+        height: 275
+      alignment: 9
+      pivot: {x: 0.3746005, y: 0.08595509}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d9911e50a4575841a1eab6089390557
+      internalID: 339310424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_102
+      rect:
+        serializedVersion: 2
+        x: 2107
+        y: 20
+        width: 56
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5428292, y: 0.44818512}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8164548e9e5d2564b97b8cc51cedacea
+      internalID: 500076047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envTemp_103
+      rect:
+        serializedVersion: 2
+        x: 2756
+        y: 40
+        width: 111
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ad5b5ef3fd51694d905b30565b8b0b4
+      internalID: -75642504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -1742,11 +2226,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":2,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       envTemp_0: 618192228
       envTemp_1: -2073815996
       envTemp_10: 1433243791
+      envTemp_100: 902942950
+      envTemp_101: 339310424
+      envTemp_102: 500076047
+      envTemp_103: -75642504
       envTemp_11: -102327360
       envTemp_12: 1043936815
       envTemp_13: -729633725
@@ -1839,6 +2327,11 @@ TextureImporter:
       envTemp_92: 1094897919
       envTemp_93: -1145577071
       envTemp_94: 683688453
+      envTemp_95: 1639891583
+      envTemp_96: 1655535518
+      envTemp_97: 1512451038
+      envTemp_98: 1805668208
+      envTemp_99: -775798591
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
