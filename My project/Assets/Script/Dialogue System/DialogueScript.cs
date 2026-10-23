@@ -1,12 +1,19 @@
-using UnityEngine;
-using TMPro;
-using UnityEngine.InputSystem;
 using System.Collections;
+using TMPro;
+using UnityEngine;
+using UnityEngine.InputSystem;
+using static TypeWriterEffect;
 
 public class DialogueScript : MonoBehaviour
 {
 
-    public TextMeshProUGUI textComponent;
+    //public TextMeshProUGUI textComponent;
+    public TMP_Text textLabel;
+    [SerializeField] private DialogueObject testDialogue;
+    [SerializeField] private GameObject dialogueBox;
+
+    private TypeWriterEffect typeWriterEffect;
+
     public string[] lines;
     public float textSpeed;
     private int index;
@@ -19,17 +26,43 @@ public class DialogueScript : MonoBehaviour
         _IAPickup = InputSystem.actions.FindAction("Interact");
 
         //Emptying String on Startup
-        textComponent.text = string.Empty;
-        StartDialogue();
+        textLabel.text = string.Empty;
+        typeWriterEffect = GetComponent<TypeWriterEffect>();
+        CloseDialogueBox();
+        ShowDialogue(testDialogue);
+        //StartDialogue();
     }
 
-    // Update is called once per frame
-    void Update()
+    public void ShowDialogue(DialogueObject dialogueObject)
+    {
+        dialogueBox.SetActive(true);
+        StartCoroutine(routine: StepThroughDialogue(dialogueObject));
+
+    }
+
+    private IEnumerator StepThroughDialogue(DialogueObject dialogueObject)
+    {
+        foreach (string dialogue in dialogueObject.Dialogue)
+        {
+            yield return typeWriterEffect.Run(dialogue, textLabel);
+            yield return new WaitUntil(() => _IAPickup.IsPressed());
+        }
+        CloseDialogueBox();
+    }
+
+    private void CloseDialogueBox()
+    {
+        dialogueBox.SetActive(false);
+        textLabel.text = string.Empty;
+    }
+
+// Update is called once per frame
+void Update()
     {
         //On button press go to next line or close the dialogue box
-        if (_IAPickup.IsPressed())
+        /*if (_IAPickup.IsPressed())
         {
-            if(textComponent.text == lines[index])
+            if (textComponent.text == lines[index])
             {
                 NextLine();
             }
@@ -38,11 +71,11 @@ public class DialogueScript : MonoBehaviour
         {
             StopAllCoroutines();
             textComponent.text = lines[index];
-        }
+        }*/
     }
 
     //Initiate Dialogue box
-    void StartDialogue()
+    /*void StartDialogue()
     {
         index = 0;
         StartCoroutine(TypeLine());
@@ -71,5 +104,5 @@ public class DialogueScript : MonoBehaviour
         {
             gameObject.SetActive(false);
         }
-    }
+    }*/
 }
