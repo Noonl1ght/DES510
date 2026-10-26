@@ -5,14 +5,16 @@ using System.Runtime.CompilerServices;
 
 public class TypeWriterEffect : MonoBehaviour
 {
+    //Text print speed.
     [SerializeField] private float typeWriterSpeed = 50f;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    //returning Text data.
     public Coroutine Run(string textToType, TMP_Text textLabel)
     {
         return StartCoroutine(routine: TypeText(textToType, textLabel));
     }
 
+    //Length of sentences ar calculated for gradual type speed.
     private IEnumerator TypeText(string textToType, TMP_Text textLabel)
     {
 

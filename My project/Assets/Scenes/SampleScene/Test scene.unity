@@ -33101,6 +33101,7 @@ MonoBehaviour:
   dialogueBox: {fileID: 518243119}
   lines: []
   textSpeed: 0
+  cooldown: 2
 --- !u!1 &2123609308
 GameObject:
   m_ObjectHideFlags: 0

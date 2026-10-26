@@ -9,10 +9,13 @@ using UnityEngine.UIElements;
 
 public class Movement : MonoBehaviour
 {
+    //referencing UI dialogue box
     [SerializeField] private DialogueScript dialogueScript;
 
+    //getter
     public DialogueScript DialogueScript => dialogueScript;
 
+    //using IInteractable to relay interaction data.
     public IInteractable Interactable { get; set; } 
 
     public static Movement Instance { get; private set; }
@@ -51,12 +54,11 @@ public class Movement : MonoBehaviour
         velocity = movSpeed * moveInput;
         rb.linearVelocity = velocity;
         UpdateAnimation();
+
+        //On interact button pressed start dialogue
         if (_IAPickup.IsPressed())
         {
-            if (dialogueScript != null)
-            {
-                Interactable.Interact(movement: this);
-            }
+            Interactable?.Interact(movement: this);
         }
     }
 
