@@ -9,11 +9,14 @@ using UnityEngine.UIElements;
 
 public class Movement : MonoBehaviour
 {
+    [SerializeField] private DialogueScript dialogueScript;
+
+    public DialogueScript DialogueScript => dialogueScript;
+
+    public IInteractable Interactable { get; set; } 
 
     public static Movement Instance { get; private set; }
-    public TextMeshProUGUI toInteract;
     private InputAction _IAPickup;
-    private bool itemsInteract = false;
 
     
     Rigidbody2D rb;
@@ -48,13 +51,11 @@ public class Movement : MonoBehaviour
         velocity = movSpeed * moveInput;
         rb.linearVelocity = velocity;
         UpdateAnimation();
-
-        if (itemsInteract)
+        if (_IAPickup.IsPressed())
         {
-            if (_IAPickup.IsPressed())
+            if (dialogueScript != null)
             {
-                Debug.Log("key was pressed");
-                itemsInteract = false;
+                Interactable.Interact(movement: this);
             }
         }
     }
@@ -83,18 +84,6 @@ public class Movement : MonoBehaviour
         }
     }
 
-    void SettoInteract()
-    {
-        toInteract.text = "Press E to interact";
-        itemsInteract = true;
-    }
-
-    void outOfRange()
-    {
-        toInteract.text = "";
-        itemsInteract = false;
-    }
-
     /*public class SaveObject
     {
         public Vector2 position;
@@ -112,21 +101,4 @@ public class Movement : MonoBehaviour
     {
         transform.position = saveObject.position;
     }*/
-
-
-    void OnCollisionEnter2D(Collision2D other)
-    {
-        if (other.gameObject.TryGetComponent(out InteractText interactible))
-        {
-            SettoInteract();
-            
-        }
-    }
-    void OnCollisionExit2D(Collision2D other)
-    {
-        if (other.gameObject.TryGetComponent(out InteractText interacitble))
-        {
-            outOfRange();
-        }
-    }
 }

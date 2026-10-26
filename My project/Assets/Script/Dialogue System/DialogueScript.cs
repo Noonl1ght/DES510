@@ -9,8 +9,9 @@ public class DialogueScript : MonoBehaviour
 
     //public TextMeshProUGUI textComponent;
     public TMP_Text textLabel;
-    [SerializeField] private DialogueObject testDialogue;
     [SerializeField] private GameObject dialogueBox;
+
+    public bool IsOpen { get; private set; }
 
     private TypeWriterEffect typeWriterEffect;
 
@@ -29,12 +30,11 @@ public class DialogueScript : MonoBehaviour
         textLabel.text = string.Empty;
         typeWriterEffect = GetComponent<TypeWriterEffect>();
         CloseDialogueBox();
-        ShowDialogue(testDialogue);
-        //StartDialogue();
     }
 
     public void ShowDialogue(DialogueObject dialogueObject)
     {
+        IsOpen = true;
         dialogueBox.SetActive(true);
         StartCoroutine(routine: StepThroughDialogue(dialogueObject));
 
@@ -52,6 +52,7 @@ public class DialogueScript : MonoBehaviour
 
     private void CloseDialogueBox()
     {
+        IsOpen = false;
         dialogueBox.SetActive(false);
         textLabel.text = string.Empty;
     }
