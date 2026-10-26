@@ -1,8 +1,4 @@
-using UnityEngine;
-
 public interface IInteractable
 {
-    public void Interact();
-
-    public string InteractionText { get; }
+    void Interact(Movement movement);
 }
