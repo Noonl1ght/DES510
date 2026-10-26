@@ -150,6 +150,9 @@
 		<property name="length">
 			<value>5.506124999999999</value>
 		</property>
+		<property name="startOffset">
+			<value>59</value>
+		</property>
 		<relationship name="audioFile">
 			<destination>{5f936371-13f0-4d0b-8d26-a17595b74327}</destination>
 		</relationship>
