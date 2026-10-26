@@ -76,7 +76,7 @@ public class Movement : MonoBehaviour
             animator.SetFloat("velocityY", velocity.y);
             animator.SetFloat("speed", speed);
 
-            Debug.Log(velocity.x + ", " + velocity.y + ", " + speed);
+            //Debug.Log(velocity.x + ", " + velocity.y + ", " + speed);
         }
         else
         {

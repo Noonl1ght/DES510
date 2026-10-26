@@ -69,8 +69,8 @@ public class EnemyFOVRangeEmitter : MonoBehaviour
             if (OutOfRangeTimer >= ToleranceTime && TriggeredTenseMusic)
             {
                 TriggeredTenseMusic = false;
-                LoopEmitter.GetComponent<FMODUnity.StudioEventEmitter>().SetParameter("Scanning1", 1); //replace with stop tense music parameter
-                Debug.Log("Player in of loop emitter range, stop tense music");
+                LoopEmitter.GetComponent<FMODUnity.StudioEventEmitter>().SetParameter("TenseFlag", 0); //replace with stop tense music parameter
+                Debug.Log("Player out of tense loop emitter range, stop tense music");
             }
         }
         else
@@ -78,9 +78,9 @@ public class EnemyFOVRangeEmitter : MonoBehaviour
             if (TriggeredTenseMusic == false)
             {
                 TriggeredTenseMusic = true;
-                LoopEmitter.GetComponent<FMODUnity.StudioEventEmitter>().Play();
-                LoopEmitter.GetComponent<FMODUnity.StudioEventEmitter>().SetParameter("Scanning1", 0);//replace with start tense music parameter
-                Debug.Log("Player out of loop emitter range, start tense music");
+                //LoopEmitter.GetComponent<FMODUnity.StudioEventEmitter>().Play();
+                LoopEmitter.GetComponent<FMODUnity.StudioEventEmitter>().SetParameter("TenseFlag", 1);//replace with start tense music parameter
+                Debug.Log("Player in loop emitter range, start tense music");
             }
         }
 
