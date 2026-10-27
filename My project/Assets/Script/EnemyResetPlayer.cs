@@ -6,36 +6,51 @@ public class EnemyResetPlayer : MonoBehaviour
     public FOV_2 FOV;
     public GameObject Player;
     public GameObject RespawnPoint;
-    private Collider2D enemyCollider;
+    public float RespawnTime = 2f;
+    public CameraMovement Camera;
+    public Collider2D enemyCollider;
     private Collider2D playerCollider;
     public FMODUnity.StudioEventEmitter EnemyResetSound;
     [Header("Line Settings")]
     public LineRenderer linePrefab;
     public float lineDuration = 0.6f; // Duration for which the line will be visible
     private LineRenderer currentLine;
-    private int ResetTimer = 0; // Timer to prevent immediate respawn
+    private float ResetTimer = 0f; // Timer to prevent immediate re-reset
+    private float RespawnTimer = 0f; //Timer to count down to respawn
     void Start()
     {
-        // get 2 colliders
-        enemyCollider = GetComponent<Collider2D>();
+
         playerCollider = Player.GetComponent<Collider2D>();
     }
 
 
     void Update()
     {
-        ResetTimer -=1;
-        if (ResetTimer <= 0 && (FOV.CanSeePlayer || Physics2D.IsTouching(enemyCollider, playerCollider))) // if spotted or touching player, player is dead
+        if (ResetTimer > 0) ResetTimer -= Time.deltaTime;
+        if (RespawnTimer <= 0 && ResetTimer <= 0 && (FOV.CanSeePlayer || Physics2D.IsTouching(enemyCollider, playerCollider))) // if spotted or touching player, player is dead
         {
             ShowLineAndFade();//for design purpose, show line from enemy to player and fade it out
             ResetPlayer();
         }
+        if (RespawnTimer > 0)
+        {
+            RespawnTimer -= Time.deltaTime;
+            if (RespawnTimer <= 0)
+            {
+                Player.transform.position = RespawnPoint.transform.position;
+                EnemyResetSound.Play();
+                Camera.target = Player.transform;
+                RespawnTimer = 0;
+            }
+        }
+
     }
     void ResetPlayer()
     {
-        Player.transform.position = RespawnPoint.transform.position;
-        EnemyResetSound.Play();
-        ResetTimer = 1000;
+        ResetTimer = (float)(RespawnTime + 0.2);
+        RespawnTimer = RespawnTime;
+        Camera.target = enemyCollider.transform;
+
     }
 
     void ShowLineAndFade()

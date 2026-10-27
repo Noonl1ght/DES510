@@ -72,6 +72,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{d0064078-6cf1-49f7-abb3-17fb55f96647}">
+		<property name="volume">
+			<value>-3</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{4f6a5799-0f3a-48fb-a419-00f642b2e9cf}</destination>
 		</relationship>
@@ -101,7 +104,6 @@
 	</object>
 	<object class="MixerBusPanner" id="{f937d9f0-8b24-45bd-9539-2f6c36d8f668}" />
 	<object class="MultiSound" id="{eae3059e-6833-4aa7-b95d-d9bd9ef8e47b}">
-		<property name="name" />
 		<property name="pitch">
 			<value>1.20000005</value>
 		</property>
