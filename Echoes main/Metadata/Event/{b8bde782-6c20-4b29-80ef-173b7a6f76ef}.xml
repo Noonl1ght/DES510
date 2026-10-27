@@ -61,7 +61,7 @@
 			<destination>{84ec3ac6-b5c8-42f8-a705-791ec06f31fc}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{b217f454-69f7-44eb-be82-a358683fd92a}</destination>
+			<destination>{5edabe70-350a-4086-8e18-47d771371d3a}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{5ac0bfdc-774f-4d57-8b89-cf442bdec18f}" />
@@ -149,6 +149,9 @@
 		</property>
 		<property name="length">
 			<value>5.506124999999999</value>
+		</property>
+		<property name="startOffset">
+			<value>59</value>
 		</property>
 		<relationship name="audioFile">
 			<destination>{5f936371-13f0-4d0b-8d26-a17595b74327}</destination>

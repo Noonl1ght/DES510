@@ -10,7 +10,8 @@ public class SoundtrackLoopEmitter : MonoBehaviour
     {
         if (Player != null)
         {
-            if (collider.bounds.Contains(Player.transform.position))
+            
+            if (collider.OverlapPoint(Player.transform.position))
             {
                 if (!LoopEmitter.IsPlaying())
                 {
