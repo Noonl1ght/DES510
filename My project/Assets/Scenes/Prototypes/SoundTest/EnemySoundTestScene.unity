@@ -8064,7 +8064,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa7afbc978d65e74e8f990aba18fe593, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movement
-  toInteract: {fileID: 0}
+  dialogueScript: {fileID: 0}
   animator: {fileID: 2064920701}
   movSpeed: 3
 --- !u!4 &1053913118
@@ -13211,6 +13211,7 @@ GameObject:
   - component: {fileID: 2064920703}
   - component: {fileID: 2064920702}
   - component: {fileID: 2064920701}
+  - component: {fileID: 2064920704}
   m_Layer: 0
   m_Name: sprite
   m_TagString: Untagged
@@ -13317,6 +13318,18 @@ Transform:
   - {fileID: 1614598730}
   m_Father: {fileID: 1053913118}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2064920704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2064920700}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e52ae3e12fd3bc14aa93c76080665fe3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &2100165783
 GameObject:
   m_ObjectHideFlags: 0
