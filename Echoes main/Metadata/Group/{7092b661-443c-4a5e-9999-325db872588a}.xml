@@ -50,6 +50,7 @@
 			<destination>{0005712a-99c8-47d2-8eb1-fe4222d38634}</destination>
 			<destination>{559c6c18-f583-4fbd-984d-0899bb698384}</destination>
 			<destination>{2d9aaf7b-52e5-4faf-9c9c-6854cf446ad5}</destination>
+			<destination>{c5737d03-58e0-4f10-a9ac-5260c56ba4dc}</destination>
 		</relationship>
 	</object>
 	<object class="Sidechain" id="{d4d65232-b404-4f8d-8262-0bd96ef8ba3a}" />
@@ -83,6 +84,14 @@
 		</property>
 		<relationship name="automationCurves">
 			<destination>{10563c75-a98f-4953-8258-fb58f1449a69}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{c5737d03-58e0-4f10-a9ac-5260c56ba4dc}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>wetLevel</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{28d4b669-eebd-4432-b067-0569e4df1920}</destination>
 		</relationship>
 	</object>
 	<object class="AutomationCurve" id="{2e98e378-238c-414d-ba37-23272355d4fd}">
@@ -119,6 +128,15 @@
 		<relationship name="automationPoints">
 			<destination>{c5cec4a4-bfd4-4d33-a8e7-ae12450069d9}</destination>
 			<destination>{06adf913-9393-4407-9d61-f30b9330e4bf}</destination>
+		</relationship>
+	</object>
+	<object class="AutomationCurve" id="{28d4b669-eebd-4432-b067-0569e4df1920}">
+		<relationship name="parameter">
+			<destination>{0db7bd05-c294-4842-8c16-14dddf6d4f0d}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{535a21fc-be3a-4dce-9c31-ce731e98f6d6}</destination>
+			<destination>{8393303f-1956-4861-9287-87619034b22f}</destination>
 		</relationship>
 	</object>
 	<object class="AutomationPoint" id="{44234fc0-0d49-4fab-9b9e-74c8dcfe8e25}">
@@ -183,6 +201,22 @@
 		</property>
 		<property name="value">
 			<value>140</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{535a21fc-be3a-4dce-9c31-ce731e98f6d6}">
+		<property name="position">
+			<value>0.0070621468926553672</value>
+		</property>
+		<property name="value">
+			<value>-7</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{8393303f-1956-4861-9287-87619034b22f}">
+		<property name="position">
+			<value>0.99576271186440679</value>
+		</property>
+		<property name="value">
+			<value>-2</value>
 		</property>
 	</object>
 </objects>
