@@ -51,6 +51,12 @@ public class Movement : MonoBehaviour
 
     private void Update()
     {
+        if (dialogueScript.IsOpen)
+        {
+            return;
+
+        }
+
         velocity = movSpeed * moveInput;
         rb.linearVelocity = velocity;
         UpdateAnimation();

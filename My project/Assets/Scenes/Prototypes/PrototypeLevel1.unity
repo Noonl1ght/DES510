@@ -7132,6 +7132,143 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
+--- !u!1 &208265141
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 208265142}
+  - component: {fileID: 208265144}
+  - component: {fileID: 208265143}
+  m_Layer: 5
+  m_Name: Interaction Text
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &208265142
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 208265141}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1749344730}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: 0, y: 127.48312}
+  m_SizeDelta: {x: 0, y: -77.483}
+  m_Pivot: {x: 0.5, y: 0}
+--- !u!114 &208265143
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 208265141}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Press E to interact
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 1024
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: -140.23137, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &208265144
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 208265141}
+  m_CullTransparentMesh: 1
 --- !u!1 &213670506
 GameObject:
   m_ObjectHideFlags: 0
@@ -15793,6 +15930,52 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1685598595}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &776076120
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 776076122}
+  - component: {fileID: 776076121}
+  m_Layer: 5
+  m_Name: DialogueBox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!222 &776076121
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 776076120}
+  m_CullTransparentMesh: 1
+--- !u!224 &776076122
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 776076120}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1131203662}
+  - {fileID: 1074158747}
+  m_Father: {fileID: 1749344730}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 0}
+  m_AnchoredPosition: {x: 0, y: 120}
+  m_SizeDelta: {x: -240, y: 190}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &786996909
 GameObject:
   m_ObjectHideFlags: 0
@@ -22081,6 +22264,143 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3865383592929897954, guid: d6ddd861eeee84048b77ab3c42a6a506, type: 3}
   m_PrefabInstance: {fileID: 1597712740}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1074158746
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1074158747}
+  - component: {fileID: 1074158748}
+  - component: {fileID: 1074158749}
+  m_Layer: 5
+  m_Name: Dialogue
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1074158747
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1074158746}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 776076122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: -6, y: 82}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0}
+--- !u!222 &1074158748
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1074158746}
+  m_CullTransparentMesh: 1
+--- !u!114 &1074158749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1074158746}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 36
+  m_fontSizeBase: 36
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 1
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: -266.23254, y: -26.282299, z: -343.05463, w: -57.917915}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &1089212720
 GameObject:
   m_ObjectHideFlags: 0
@@ -23239,6 +23559,81 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!1 &1131203661
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1131203662}
+  - component: {fileID: 1131203664}
+  - component: {fileID: 1131203663}
+  m_Layer: 5
+  m_Name: GlitchBox
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1131203662
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1131203661}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 776076122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1131203663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1131203661}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -1583032310, guid: d2b8906f94e5f19478877d251b99558e, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1131203664
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1131203661}
+  m_CullTransparentMesh: 1
 --- !u!1001 &1134209010
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23888,109 +24283,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 1
   m_BlendShapeWeights: []
---- !u!1 &1195395217
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1195395221}
-  - component: {fileID: 1195395220}
-  - component: {fileID: 1195395219}
-  - component: {fileID: 1195395218}
-  m_Layer: 5
-  m_Name: Canvas
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1195395218
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1195395217}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GraphicRaycaster
-  m_IgnoreReversedGraphics: 1
-  m_BlockingObjects: 0
-  m_BlockingMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
---- !u!114 &1195395219
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1195395217}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 1
-  m_ReferencePixelsPerUnit: 100
-  m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 1600, y: 900}
-  m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
-  m_PhysicalUnit: 3
-  m_FallbackScreenDPI: 96
-  m_DefaultSpriteDPI: 96
-  m_DynamicPixelsPerUnit: 1
-  m_PresetInfoIsWorld: 0
---- !u!223 &1195395220
-Canvas:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1195395217}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_RenderMode: 0
-  m_Camera: {fileID: 0}
-  m_PlaneDistance: 100
-  m_PixelPerfect: 0
-  m_ReceivesEvents: 1
-  m_OverrideSorting: 0
-  m_OverridePixelPerfect: 0
-  m_SortingBucketNormalizedSize: 0
-  m_VertexColorAlwaysGammaSpace: 0
-  m_UseReflectionProbes: 0
-  m_AdditionalShaderChannelsFlag: 25
-  m_UpdateRectTransformForStandalone: 0
-  m_SortingLayerID: 0
-  m_SortingOrder: 0
-  m_TargetDisplay: 0
---- !u!224 &1195395221
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1195395217}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0, y: 0, z: 0}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1707430267}
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
-  m_Pivot: {x: 0, y: 0}
 --- !u!1 &1202735965
 GameObject:
   m_ObjectHideFlags: 0
@@ -28205,32 +28497,6 @@ MonoBehaviour:
           tangent: {x: -1, y: 0, z: 18.907776, w: -3.892105}
         - position: {x: 18.907776, y: -3.892105, z: 0}
           tangent: {x: -1, y: 0, z: 18.907776, w: -1.0921173}
-        - position: {x: 29.979065, y: -9.880569, z: 0}
-          tangent: {x: -1, y: 0, z: 30.907806, w: -9.880539}
-        - position: {x: 30.907806, y: -9.880539, z: 0}
-          tangent: {x: -1, y: 0, z: 30.907791, w: -7.0921173}
-        - position: {x: 30.907791, y: -7.0921173, z: 0}
-          tangent: {x: -1, y: 0, z: 23.96202, w: -7.092087}
-        - position: {x: 23.96202, y: -7.092087, z: 0}
-          tangent: {x: -1, y: 0, z: 23.903442, w: -7.0335083}
-        - position: {x: 23.903442, y: -7.0335083, z: 0}
-          tangent: {x: -1, y: 0, z: 23.903473, w: -1.9550934}
-        - position: {x: 23.903473, y: -1.9550934, z: 0}
-          tangent: {x: -1, y: 0, z: 23.962051, w: -1.8965149}
-        - position: {x: 23.962051, y: -1.8965149, z: 0}
-          tangent: {x: -1, y: 0, z: 33.903442, w: -1.8964844}
-        - position: {x: 33.903442, y: -1.8964844, z: 0}
-          tangent: {x: -1, y: 0, z: 33.90341, w: -1.0965271}
-        - position: {x: 33.90341, y: -1.0965271, z: 0}
-          tangent: {x: -1, y: 0, z: 23.103455, w: -1.0965576}
-        - position: {x: 23.103455, y: -1.0965576, z: 0}
-          tangent: {x: -1, y: 0, z: 23.103485, w: -6.9963684}
-        - position: {x: 23.103485, y: -6.9963684, z: 0}
-          tangent: {x: -1, y: 0, z: 23.107697, w: -9.892105}
-        - position: {x: 23.107697, y: -9.892105, z: 0}
-          tangent: {x: -1, y: 0, z: 29.967468, w: -9.892105}
-        - position: {x: 29.967468, y: -9.892105, z: 0}
-          tangent: {x: -1, y: 0, z: 29.979065, w: -9.880569}
         - position: {x: 3.9077759, y: -3.0921173, z: 0}
           tangent: {x: -1, y: 0, z: -8.033615, w: -3.0920868}
         - position: {x: -8.033615, y: -3.0920868, z: 0}
@@ -28279,98 +28545,6 @@ MonoBehaviour:
           tangent: {x: -1, y: 0, z: 18.907776, w: -13.892105}
         - position: {x: 18.907776, y: -13.892105, z: 0}
           tangent: {x: -1, y: 0, z: 18.907776, w: -10.992218}
-        - position: {x: 30.911346, y: -10.092117, z: 0}
-          tangent: {x: -1, y: 0, z: 30.120316, w: -10.092148}
-        - position: {x: 30.120316, y: -10.092148, z: 0}
-          tangent: {x: -1, y: 0, z: 30.120346, w: -17.896515}
-        - position: {x: 30.120346, y: -17.896515, z: 0}
-          tangent: {x: -1, y: 0, z: 30.911346, w: -17.896545}
-        - position: {x: 30.911346, y: -17.896545, z: 0}
-          tangent: {x: -1, y: 0, z: 30.911346, w: -10.092117}
-        - position: {x: 30.903442, y: -19.896484, z: 0}
-          tangent: {x: -1, y: 0, z: 30.903412, w: -18.101639}
-        - position: {x: 30.903412, y: -18.101639, z: 0}
-          tangent: {x: -1, y: 0, z: 30.103455, w: -18.101608}
-        - position: {x: 30.103455, y: -18.101608, z: 0}
-          tangent: {x: -1, y: 0, z: 30.103424, w: -19.037949}
-        - position: {x: 30.103424, y: -19.037949, z: 0}
-          tangent: {x: -1, y: 0, z: 30.044846, w: -19.096527}
-        - position: {x: 30.044846, y: -19.096527, z: 0}
-          tangent: {x: -1, y: 0, z: 17.116257, w: -19.096558}
-        - position: {x: 17.116257, y: -19.096558, z: 0}
-          tangent: {x: -1, y: 0, z: 17.116226, w: -19.896515}
-        - position: {x: 17.116226, y: -19.896515, z: 0}
-          tangent: {x: -1, y: 0, z: 30.903442, w: -19.896484}
-        - position: {x: -3.100235, y: -19.096527, z: 0}
-          tangent: {x: -1, y: 0, z: -10.037979, w: -19.096497}
-        - position: {x: -10.037979, y: -19.096497, z: 0}
-          tangent: {x: -1, y: 0, z: -10.096558, w: -19.037918}
-        - position: {x: -10.096558, y: -19.037918, z: 0}
-          tangent: {x: -1, y: 0, z: -10.096588, w: -18.101639}
-        - position: {x: -10.096588, y: -18.101639, z: 0}
-          tangent: {x: -1, y: 0, z: -10.896545, w: -18.101654}
-        - position: {x: -10.896545, y: -18.101654, z: 0}
-          tangent: {x: -1, y: 0, z: -10.89653, w: -19.896515}
-        - position: {x: -10.89653, y: -19.896515, z: 0}
-          tangent: {x: -1, y: 0, z: -3.0968933, w: -19.896545}
-        - position: {x: -3.0968933, y: -19.896545, z: 0}
-          tangent: {x: -1, y: 0, z: -3.100235, w: -19.096527}
-        - position: {x: -2.1134338, y: -24.896484, z: 0}
-          tangent: {x: -1, y: 0, z: -2.1134033, w: -20.955826}
-        - position: {x: -2.1134033, y: -20.955826, z: 0}
-          tangent: {x: -1, y: 0, z: -2.09169, w: -20.934082}
-        - position: {x: -2.09169, y: -20.934082, z: 0}
-          tangent: {x: -1, y: 0, z: -2.09169, w: -20.30751}
-        - position: {x: -2.09169, y: -20.30751, z: 0}
-          tangent: {x: -1, y: 0, z: -2.1358795, w: -19.980484}
-        - position: {x: -2.1358795, y: -19.980484, z: 0}
-          tangent: {x: -1, y: 0, z: -2.1363373, w: -19.97377}
-        - position: {x: -2.1363373, y: -19.97377, z: 0}
-          tangent: {x: -1, y: 0, z: -2.1363373, w: -19.556396}
-        - position: {x: -2.1363373, y: -19.556396, z: 0}
-          tangent: {x: -1, y: 0, z: -2.173584, w: -19.072342}
-        - position: {x: -2.173584, y: -19.072342, z: 0}
-          tangent: {x: -1, y: 0, z: -2.9002686, w: -19.072372}
-        - position: {x: -2.9002686, y: -19.072372, z: 0}
-          tangent: {x: -1, y: 0, z: -2.8961792, w: -20.069992}
-        - position: {x: -2.8961792, y: -20.069992, z: 0}
-          tangent: {x: -1, y: 0, z: -2.9006042, w: -20.070007}
-        - position: {x: -2.9006042, y: -20.070007, z: 0}
-          tangent: {x: -1, y: 0, z: -2.9006348, w: -20.980606}
-        - position: {x: -2.9006348, y: -20.980606, z: 0}
-          tangent: {x: -1, y: 0, z: -2.9006348, w: -20.980652}
-        - position: {x: -2.9006348, y: -20.980652, z: 0}
-          tangent: {x: -1, y: 0, z: -2.904358, w: -24.896515}
-        - position: {x: -2.904358, y: -24.896515, z: 0}
-          tangent: {x: -1, y: 0, z: -2.1134338, w: -24.896484}
-        - position: {x: 16.911407, y: -20.997086, z: 0}
-          tangent: {x: -1, y: 0, z: 16.911407, w: -20.996841}
-        - position: {x: 16.911407, y: -20.996841, z: 0}
-          tangent: {x: -1, y: 0, z: 16.916153, w: -20.024506}
-        - position: {x: 16.916153, y: -20.024506, z: 0}
-          tangent: {x: -1, y: 0, z: 16.903442, w: -20.01178}
-        - position: {x: 16.903442, y: -20.01178, z: 0}
-          tangent: {x: -1, y: 0, z: 16.903473, w: -19.072342}
-        - position: {x: 16.903473, y: -19.072342, z: 0}
-          tangent: {x: -1, y: 0, z: 16.189209, w: -19.072372}
-        - position: {x: 16.189209, y: -19.072372, z: 0}
-          tangent: {x: -1, y: 0, z: 16.151978, w: -19.556396}
-        - position: {x: 16.151978, y: -19.556396, z: 0}
-          tangent: {x: -1, y: 0, z: 16.151978, w: -19.973785}
-        - position: {x: 16.151978, y: -19.973785, z: 0}
-          tangent: {x: -1, y: 0, z: 16.15152, w: -19.9805}
-        - position: {x: 16.15152, y: -19.9805, z: 0}
-          tangent: {x: -1, y: 0, z: 16.10733, w: -20.30751}
-        - position: {x: 16.10733, y: -20.30751, z: 0}
-          tangent: {x: -1, y: 0, z: 16.10736, w: -20.942902}
-        - position: {x: 16.10736, y: -20.942902, z: 0}
-          tangent: {x: -1, y: 0, z: 16.120316, w: -20.955887}
-        - position: {x: 16.120316, y: -20.955887, z: 0}
-          tangent: {x: -1, y: 0, z: 16.120346, w: -24.896515}
-        - position: {x: 16.120346, y: -24.896515, z: 0}
-          tangent: {x: -1, y: 0, z: 16.911346, w: -24.896545}
-        - position: {x: 16.911346, y: -24.896545, z: 0}
-          tangent: {x: -1, y: 0, z: 16.911407, w: -20.997086}
         - position: {x: 33.90779, y: 5.9078827, z: 0}
           tangent: {x: 0, y: 0, z: 9.107819, w: 5.9078674}
         - position: {x: 9.107819, y: 5.9078674, z: 0}
@@ -28667,110 +28841,6 @@ MonoBehaviour:
           tangent: {x: 1, y: 0, z: 18.907776, w: -1.0921173}
         - position: {x: 18.907776, y: -3.892105, z: 0}
           tangent: {x: 3, y: 0, z: 18.907776, w: -1.0921173}
-        - position: {x: 29.979065, y: -9.880569, z: 0}
-          tangent: {x: 0, y: 0, z: 30.907806, w: -9.880539}
-        - position: {x: 30.907806, y: -9.880539, z: 0}
-          tangent: {x: 0, y: 0, z: 29.979065, w: -9.880569}
-        - position: {x: 29.979065, y: -9.880569, z: 0}
-          tangent: {x: 1, y: 0, z: 30.907806, w: -9.880539}
-        - position: {x: 29.979065, y: -9.880569, z: 0}
-          tangent: {x: 3, y: 0, z: 30.907806, w: -9.880539}
-        - position: {x: 30.907806, y: -9.880539, z: 0}
-          tangent: {x: 0, y: 0, z: 30.907791, w: -7.0921173}
-        - position: {x: 30.907791, y: -7.0921173, z: 0}
-          tangent: {x: 0, y: 0, z: 30.907806, w: -9.880539}
-        - position: {x: 30.907806, y: -9.880539, z: 0}
-          tangent: {x: 1, y: 0, z: 30.907791, w: -7.0921173}
-        - position: {x: 30.907806, y: -9.880539, z: 0}
-          tangent: {x: 3, y: 0, z: 30.907791, w: -7.0921173}
-        - position: {x: 30.907791, y: -7.0921173, z: 0}
-          tangent: {x: 0, y: 0, z: 23.96202, w: -7.092087}
-        - position: {x: 23.96202, y: -7.092087, z: 0}
-          tangent: {x: 0, y: 0, z: 30.907791, w: -7.0921173}
-        - position: {x: 30.907791, y: -7.0921173, z: 0}
-          tangent: {x: 1, y: 0, z: 23.96202, w: -7.092087}
-        - position: {x: 30.907791, y: -7.0921173, z: 0}
-          tangent: {x: 3, y: 0, z: 23.96202, w: -7.092087}
-        - position: {x: 23.96202, y: -7.092087, z: 0}
-          tangent: {x: 0, y: 0, z: 23.903442, w: -7.0335083}
-        - position: {x: 23.903442, y: -7.0335083, z: 0}
-          tangent: {x: 0, y: 0, z: 23.96202, w: -7.092087}
-        - position: {x: 23.96202, y: -7.092087, z: 0}
-          tangent: {x: 1, y: 0, z: 23.903442, w: -7.0335083}
-        - position: {x: 23.96202, y: -7.092087, z: 0}
-          tangent: {x: 3, y: 0, z: 23.903442, w: -7.0335083}
-        - position: {x: 23.903442, y: -7.0335083, z: 0}
-          tangent: {x: 0, y: 0, z: 23.903473, w: -1.9550934}
-        - position: {x: 23.903473, y: -1.9550934, z: 0}
-          tangent: {x: 0, y: 0, z: 23.903442, w: -7.0335083}
-        - position: {x: 23.903442, y: -7.0335083, z: 0}
-          tangent: {x: 1, y: 0, z: 23.903473, w: -1.9550934}
-        - position: {x: 23.903442, y: -7.0335083, z: 0}
-          tangent: {x: 3, y: 0, z: 23.903473, w: -1.9550934}
-        - position: {x: 23.903473, y: -1.9550934, z: 0}
-          tangent: {x: 0, y: 0, z: 23.962051, w: -1.8965149}
-        - position: {x: 23.962051, y: -1.8965149, z: 0}
-          tangent: {x: 0, y: 0, z: 23.903473, w: -1.9550934}
-        - position: {x: 23.903473, y: -1.9550934, z: 0}
-          tangent: {x: 1, y: 0, z: 23.962051, w: -1.8965149}
-        - position: {x: 23.903473, y: -1.9550934, z: 0}
-          tangent: {x: 3, y: 0, z: 23.962051, w: -1.8965149}
-        - position: {x: 23.962051, y: -1.8965149, z: 0}
-          tangent: {x: 0, y: 0, z: 33.903442, w: -1.8964844}
-        - position: {x: 33.903442, y: -1.8964844, z: 0}
-          tangent: {x: 0, y: 0, z: 23.962051, w: -1.8965149}
-        - position: {x: 23.962051, y: -1.8965149, z: 0}
-          tangent: {x: 1, y: 0, z: 33.903442, w: -1.8964844}
-        - position: {x: 23.962051, y: -1.8965149, z: 0}
-          tangent: {x: 3, y: 0, z: 33.903442, w: -1.8964844}
-        - position: {x: 33.903442, y: -1.8964844, z: 0}
-          tangent: {x: 0, y: 0, z: 33.90341, w: -1.0965271}
-        - position: {x: 33.90341, y: -1.0965271, z: 0}
-          tangent: {x: 0, y: 0, z: 33.903442, w: -1.8964844}
-        - position: {x: 33.903442, y: -1.8964844, z: 0}
-          tangent: {x: 1, y: 0, z: 33.90341, w: -1.0965271}
-        - position: {x: 33.903442, y: -1.8964844, z: 0}
-          tangent: {x: 3, y: 0, z: 33.90341, w: -1.0965271}
-        - position: {x: 33.90341, y: -1.0965271, z: 0}
-          tangent: {x: 0, y: 0, z: 23.103455, w: -1.0965576}
-        - position: {x: 23.103455, y: -1.0965576, z: 0}
-          tangent: {x: 0, y: 0, z: 33.90341, w: -1.0965271}
-        - position: {x: 33.90341, y: -1.0965271, z: 0}
-          tangent: {x: 1, y: 0, z: 23.103455, w: -1.0965576}
-        - position: {x: 33.90341, y: -1.0965271, z: 0}
-          tangent: {x: 3, y: 0, z: 23.103455, w: -1.0965576}
-        - position: {x: 23.103455, y: -1.0965576, z: 0}
-          tangent: {x: 0, y: 0, z: 23.103485, w: -6.9963684}
-        - position: {x: 23.103485, y: -6.9963684, z: 0}
-          tangent: {x: 0, y: 0, z: 23.103455, w: -1.0965576}
-        - position: {x: 23.103455, y: -1.0965576, z: 0}
-          tangent: {x: 1, y: 0, z: 23.103485, w: -6.9963684}
-        - position: {x: 23.103455, y: -1.0965576, z: 0}
-          tangent: {x: 3, y: 0, z: 23.103485, w: -6.9963684}
-        - position: {x: 23.103485, y: -6.9963684, z: 0}
-          tangent: {x: 0, y: 0, z: 23.107697, w: -9.892105}
-        - position: {x: 23.107697, y: -9.892105, z: 0}
-          tangent: {x: 0, y: 0, z: 23.103485, w: -6.9963684}
-        - position: {x: 23.103485, y: -6.9963684, z: 0}
-          tangent: {x: 1, y: 0, z: 23.107697, w: -9.892105}
-        - position: {x: 23.103485, y: -6.9963684, z: 0}
-          tangent: {x: 3, y: 0, z: 23.107697, w: -9.892105}
-        - position: {x: 23.107697, y: -9.892105, z: 0}
-          tangent: {x: 0, y: 0, z: 29.967468, w: -9.892105}
-        - position: {x: 29.967468, y: -9.892105, z: 0}
-          tangent: {x: 0, y: 0, z: 23.107697, w: -9.892105}
-        - position: {x: 23.107697, y: -9.892105, z: 0}
-          tangent: {x: 1, y: 0, z: 29.967468, w: -9.892105}
-        - position: {x: 23.107697, y: -9.892105, z: 0}
-          tangent: {x: 3, y: 0, z: 29.967468, w: -9.892105}
-        - position: {x: 29.967468, y: -9.892105, z: 0}
-          tangent: {x: 0, y: 0, z: 29.979065, w: -9.880569}
-        - position: {x: 29.979065, y: -9.880569, z: 0}
-          tangent: {x: 0, y: 0, z: 29.967468, w: -9.892105}
-        - position: {x: 29.967468, y: -9.892105, z: 0}
-          tangent: {x: 1, y: 0, z: 29.979065, w: -9.880569}
-        - position: {x: 29.967468, y: -9.892105, z: 0}
-          tangent: {x: 3, y: 0, z: 29.979065, w: -9.880569}
         - position: {x: 3.9077759, y: -3.0921173, z: 0}
           tangent: {x: 0, y: 0, z: -8.033615, w: -3.0920868}
         - position: {x: -8.033615, y: -3.0920868, z: 0}
@@ -28963,378 +29033,10 @@ MonoBehaviour:
           tangent: {x: 1, y: 0, z: 18.907776, w: -10.992218}
         - position: {x: 18.907776, y: -13.892105, z: 0}
           tangent: {x: 3, y: 0, z: 18.907776, w: -10.992218}
-        - position: {x: 30.911346, y: -10.092117, z: 0}
-          tangent: {x: 0, y: 0, z: 30.120316, w: -10.092148}
-        - position: {x: 30.120316, y: -10.092148, z: 0}
-          tangent: {x: 0, y: 0, z: 30.911346, w: -10.092117}
-        - position: {x: 30.911346, y: -10.092117, z: 0}
-          tangent: {x: 1, y: 0, z: 30.120316, w: -10.092148}
-        - position: {x: 30.911346, y: -10.092117, z: 0}
-          tangent: {x: 3, y: 0, z: 30.120316, w: -10.092148}
-        - position: {x: 30.120316, y: -10.092148, z: 0}
-          tangent: {x: 0, y: 0, z: 30.120346, w: -17.896515}
-        - position: {x: 30.120346, y: -17.896515, z: 0}
-          tangent: {x: 0, y: 0, z: 30.120316, w: -10.092148}
-        - position: {x: 30.120316, y: -10.092148, z: 0}
-          tangent: {x: 1, y: 0, z: 30.120346, w: -17.896515}
-        - position: {x: 30.120316, y: -10.092148, z: 0}
-          tangent: {x: 3, y: 0, z: 30.120346, w: -17.896515}
-        - position: {x: 30.120346, y: -17.896515, z: 0}
-          tangent: {x: 0, y: 0, z: 30.911346, w: -17.896545}
-        - position: {x: 30.911346, y: -17.896545, z: 0}
-          tangent: {x: 0, y: 0, z: 30.120346, w: -17.896515}
-        - position: {x: 30.120346, y: -17.896515, z: 0}
-          tangent: {x: 1, y: 0, z: 30.911346, w: -17.896545}
-        - position: {x: 30.120346, y: -17.896515, z: 0}
-          tangent: {x: 3, y: 0, z: 30.911346, w: -17.896545}
-        - position: {x: 30.911346, y: -17.896545, z: 0}
-          tangent: {x: 0, y: 0, z: 30.911346, w: -10.092117}
-        - position: {x: 30.911346, y: -10.092117, z: 0}
-          tangent: {x: 0, y: 0, z: 30.911346, w: -17.896545}
-        - position: {x: 30.911346, y: -17.896545, z: 0}
-          tangent: {x: 1, y: 0, z: 30.911346, w: -10.092117}
-        - position: {x: 30.911346, y: -17.896545, z: 0}
-          tangent: {x: 3, y: 0, z: 30.911346, w: -10.092117}
-        - position: {x: 30.903442, y: -19.896484, z: 0}
-          tangent: {x: 0, y: 0, z: 30.903412, w: -18.101639}
-        - position: {x: 30.903412, y: -18.101639, z: 0}
-          tangent: {x: 0, y: 0, z: 30.903442, w: -19.896484}
-        - position: {x: 30.903442, y: -19.896484, z: 0}
-          tangent: {x: 1, y: 0, z: 30.903412, w: -18.101639}
-        - position: {x: 30.903442, y: -19.896484, z: 0}
-          tangent: {x: 3, y: 0, z: 30.903412, w: -18.101639}
-        - position: {x: 30.903412, y: -18.101639, z: 0}
-          tangent: {x: 0, y: 0, z: 30.103455, w: -18.101608}
-        - position: {x: 30.103455, y: -18.101608, z: 0}
-          tangent: {x: 0, y: 0, z: 30.903412, w: -18.101639}
-        - position: {x: 30.903412, y: -18.101639, z: 0}
-          tangent: {x: 1, y: 0, z: 30.103455, w: -18.101608}
-        - position: {x: 30.903412, y: -18.101639, z: 0}
-          tangent: {x: 3, y: 0, z: 30.103455, w: -18.101608}
-        - position: {x: 30.103455, y: -18.101608, z: 0}
-          tangent: {x: 0, y: 0, z: 30.103424, w: -19.037949}
-        - position: {x: 30.103424, y: -19.037949, z: 0}
-          tangent: {x: 0, y: 0, z: 30.103455, w: -18.101608}
-        - position: {x: 30.103455, y: -18.101608, z: 0}
-          tangent: {x: 1, y: 0, z: 30.103424, w: -19.037949}
-        - position: {x: 30.103455, y: -18.101608, z: 0}
-          tangent: {x: 3, y: 0, z: 30.103424, w: -19.037949}
-        - position: {x: 30.103424, y: -19.037949, z: 0}
-          tangent: {x: 0, y: 0, z: 30.044846, w: -19.096527}
-        - position: {x: 30.044846, y: -19.096527, z: 0}
-          tangent: {x: 0, y: 0, z: 30.103424, w: -19.037949}
-        - position: {x: 30.103424, y: -19.037949, z: 0}
-          tangent: {x: 1, y: 0, z: 30.044846, w: -19.096527}
-        - position: {x: 30.103424, y: -19.037949, z: 0}
-          tangent: {x: 3, y: 0, z: 30.044846, w: -19.096527}
-        - position: {x: 30.044846, y: -19.096527, z: 0}
-          tangent: {x: 0, y: 0, z: 17.116257, w: -19.096558}
-        - position: {x: 17.116257, y: -19.096558, z: 0}
-          tangent: {x: 0, y: 0, z: 30.044846, w: -19.096527}
-        - position: {x: 30.044846, y: -19.096527, z: 0}
-          tangent: {x: 1, y: 0, z: 17.116257, w: -19.096558}
-        - position: {x: 30.044846, y: -19.096527, z: 0}
-          tangent: {x: 3, y: 0, z: 17.116257, w: -19.096558}
-        - position: {x: 17.116257, y: -19.096558, z: 0}
-          tangent: {x: 0, y: 0, z: 17.116226, w: -19.896515}
-        - position: {x: 17.116226, y: -19.896515, z: 0}
-          tangent: {x: 0, y: 0, z: 17.116257, w: -19.096558}
-        - position: {x: 17.116257, y: -19.096558, z: 0}
-          tangent: {x: 1, y: 0, z: 17.116226, w: -19.896515}
-        - position: {x: 17.116257, y: -19.096558, z: 0}
-          tangent: {x: 3, y: 0, z: 17.116226, w: -19.896515}
-        - position: {x: 17.116226, y: -19.896515, z: 0}
-          tangent: {x: 0, y: 0, z: 30.903442, w: -19.896484}
-        - position: {x: 30.903442, y: -19.896484, z: 0}
-          tangent: {x: 0, y: 0, z: 17.116226, w: -19.896515}
-        - position: {x: 17.116226, y: -19.896515, z: 0}
-          tangent: {x: 1, y: 0, z: 30.903442, w: -19.896484}
-        - position: {x: 17.116226, y: -19.896515, z: 0}
-          tangent: {x: 3, y: 0, z: 30.903442, w: -19.896484}
-        - position: {x: -3.100235, y: -19.096527, z: 0}
-          tangent: {x: 0, y: 0, z: -10.037979, w: -19.096497}
-        - position: {x: -10.037979, y: -19.096497, z: 0}
-          tangent: {x: 0, y: 0, z: -3.100235, w: -19.096527}
-        - position: {x: -3.100235, y: -19.096527, z: 0}
-          tangent: {x: 1, y: 0, z: -10.037979, w: -19.096497}
-        - position: {x: -3.100235, y: -19.096527, z: 0}
-          tangent: {x: 3, y: 0, z: -10.037979, w: -19.096497}
-        - position: {x: -10.037979, y: -19.096497, z: 0}
-          tangent: {x: 0, y: 0, z: -10.096558, w: -19.037918}
-        - position: {x: -10.096558, y: -19.037918, z: 0}
-          tangent: {x: 0, y: 0, z: -10.037979, w: -19.096497}
-        - position: {x: -10.037979, y: -19.096497, z: 0}
-          tangent: {x: 1, y: 0, z: -10.096558, w: -19.037918}
-        - position: {x: -10.037979, y: -19.096497, z: 0}
-          tangent: {x: 3, y: 0, z: -10.096558, w: -19.037918}
-        - position: {x: -10.096558, y: -19.037918, z: 0}
-          tangent: {x: 0, y: 0, z: -10.096588, w: -18.101639}
-        - position: {x: -10.096588, y: -18.101639, z: 0}
-          tangent: {x: 0, y: 0, z: -10.096558, w: -19.037918}
-        - position: {x: -10.096558, y: -19.037918, z: 0}
-          tangent: {x: 1, y: 0, z: -10.096588, w: -18.101639}
-        - position: {x: -10.096558, y: -19.037918, z: 0}
-          tangent: {x: 3, y: 0, z: -10.096588, w: -18.101639}
-        - position: {x: -10.096588, y: -18.101639, z: 0}
-          tangent: {x: 0, y: 0, z: -10.896545, w: -18.101654}
-        - position: {x: -10.896545, y: -18.101654, z: 0}
-          tangent: {x: 0, y: 0, z: -10.096588, w: -18.101639}
-        - position: {x: -10.096588, y: -18.101639, z: 0}
-          tangent: {x: 1, y: 0, z: -10.896545, w: -18.101654}
-        - position: {x: -10.096588, y: -18.101639, z: 0}
-          tangent: {x: 3, y: 0, z: -10.896545, w: -18.101654}
-        - position: {x: -10.896545, y: -18.101654, z: 0}
-          tangent: {x: 0, y: 0, z: -10.89653, w: -19.896515}
-        - position: {x: -10.89653, y: -19.896515, z: 0}
-          tangent: {x: 0, y: 0, z: -10.896545, w: -18.101654}
-        - position: {x: -10.896545, y: -18.101654, z: 0}
-          tangent: {x: 1, y: 0, z: -10.89653, w: -19.896515}
-        - position: {x: -10.896545, y: -18.101654, z: 0}
-          tangent: {x: 3, y: 0, z: -10.89653, w: -19.896515}
-        - position: {x: -10.89653, y: -19.896515, z: 0}
-          tangent: {x: 0, y: 0, z: -3.0968933, w: -19.896545}
-        - position: {x: -3.0968933, y: -19.896545, z: 0}
-          tangent: {x: 0, y: 0, z: -10.89653, w: -19.896515}
-        - position: {x: -10.89653, y: -19.896515, z: 0}
-          tangent: {x: 1, y: 0, z: -3.0968933, w: -19.896545}
-        - position: {x: -10.89653, y: -19.896515, z: 0}
-          tangent: {x: 3, y: 0, z: -3.0968933, w: -19.896545}
-        - position: {x: -3.0968933, y: -19.896545, z: 0}
-          tangent: {x: 0, y: 0, z: -3.100235, w: -19.096527}
-        - position: {x: -3.100235, y: -19.096527, z: 0}
-          tangent: {x: 0, y: 0, z: -3.0968933, w: -19.896545}
-        - position: {x: -3.0968933, y: -19.896545, z: 0}
-          tangent: {x: 1, y: 0, z: -3.100235, w: -19.096527}
-        - position: {x: -3.0968933, y: -19.896545, z: 0}
-          tangent: {x: 3, y: 0, z: -3.100235, w: -19.096527}
-        - position: {x: -2.1134338, y: -24.896484, z: 0}
-          tangent: {x: 0, y: 0, z: -2.1134033, w: -20.955826}
-        - position: {x: -2.1134033, y: -20.955826, z: 0}
-          tangent: {x: 0, y: 0, z: -2.1134338, w: -24.896484}
-        - position: {x: -2.1134338, y: -24.896484, z: 0}
-          tangent: {x: 1, y: 0, z: -2.1134033, w: -20.955826}
-        - position: {x: -2.1134338, y: -24.896484, z: 0}
-          tangent: {x: 3, y: 0, z: -2.1134033, w: -20.955826}
-        - position: {x: -2.1134033, y: -20.955826, z: 0}
-          tangent: {x: 0, y: 0, z: -2.09169, w: -20.934082}
-        - position: {x: -2.09169, y: -20.934082, z: 0}
-          tangent: {x: 0, y: 0, z: -2.1134033, w: -20.955826}
-        - position: {x: -2.1134033, y: -20.955826, z: 0}
-          tangent: {x: 1, y: 0, z: -2.09169, w: -20.934082}
-        - position: {x: -2.1134033, y: -20.955826, z: 0}
-          tangent: {x: 3, y: 0, z: -2.09169, w: -20.934082}
-        - position: {x: -2.09169, y: -20.934082, z: 0}
-          tangent: {x: 0, y: 0, z: -2.09169, w: -20.30751}
-        - position: {x: -2.09169, y: -20.30751, z: 0}
-          tangent: {x: 0, y: 0, z: -2.09169, w: -20.934082}
-        - position: {x: -2.09169, y: -20.934082, z: 0}
-          tangent: {x: 1, y: 0, z: -2.09169, w: -20.30751}
-        - position: {x: -2.09169, y: -20.934082, z: 0}
-          tangent: {x: 3, y: 0, z: -2.09169, w: -20.30751}
-        - position: {x: -2.09169, y: -20.30751, z: 0}
-          tangent: {x: 0, y: 0, z: -2.1358795, w: -19.980484}
-        - position: {x: -2.1358795, y: -19.980484, z: 0}
-          tangent: {x: 0, y: 0, z: -2.09169, w: -20.30751}
-        - position: {x: -2.09169, y: -20.30751, z: 0}
-          tangent: {x: 1, y: 0, z: -2.1358795, w: -19.980484}
-        - position: {x: -2.09169, y: -20.30751, z: 0}
-          tangent: {x: 3, y: 0, z: -2.1358795, w: -19.980484}
-        - position: {x: -2.1358795, y: -19.980484, z: 0}
-          tangent: {x: 0, y: 0, z: -2.1363373, w: -19.97377}
-        - position: {x: -2.1363373, y: -19.97377, z: 0}
-          tangent: {x: 0, y: 0, z: -2.1358795, w: -19.980484}
-        - position: {x: -2.1358795, y: -19.980484, z: 0}
-          tangent: {x: 1, y: 0, z: -2.1363373, w: -19.97377}
-        - position: {x: -2.1358795, y: -19.980484, z: 0}
-          tangent: {x: 3, y: 0, z: -2.1363373, w: -19.97377}
-        - position: {x: -2.1363373, y: -19.97377, z: 0}
-          tangent: {x: 0, y: 0, z: -2.1363373, w: -19.556396}
-        - position: {x: -2.1363373, y: -19.556396, z: 0}
-          tangent: {x: 0, y: 0, z: -2.1363373, w: -19.97377}
-        - position: {x: -2.1363373, y: -19.97377, z: 0}
-          tangent: {x: 1, y: 0, z: -2.1363373, w: -19.556396}
-        - position: {x: -2.1363373, y: -19.97377, z: 0}
-          tangent: {x: 3, y: 0, z: -2.1363373, w: -19.556396}
-        - position: {x: -2.1363373, y: -19.556396, z: 0}
-          tangent: {x: 0, y: 0, z: -2.173584, w: -19.072342}
-        - position: {x: -2.173584, y: -19.072342, z: 0}
-          tangent: {x: 0, y: 0, z: -2.1363373, w: -19.556396}
-        - position: {x: -2.1363373, y: -19.556396, z: 0}
-          tangent: {x: 1, y: 0, z: -2.173584, w: -19.072342}
-        - position: {x: -2.1363373, y: -19.556396, z: 0}
-          tangent: {x: 3, y: 0, z: -2.173584, w: -19.072342}
-        - position: {x: -2.173584, y: -19.072342, z: 0}
-          tangent: {x: 0, y: 0, z: -2.9002686, w: -19.072372}
-        - position: {x: -2.9002686, y: -19.072372, z: 0}
-          tangent: {x: 0, y: 0, z: -2.173584, w: -19.072342}
-        - position: {x: -2.173584, y: -19.072342, z: 0}
-          tangent: {x: 1, y: 0, z: -2.9002686, w: -19.072372}
-        - position: {x: -2.173584, y: -19.072342, z: 0}
-          tangent: {x: 3, y: 0, z: -2.9002686, w: -19.072372}
-        - position: {x: -2.9002686, y: -19.072372, z: 0}
-          tangent: {x: 0, y: 0, z: -2.8961792, w: -20.069992}
-        - position: {x: -2.8961792, y: -20.069992, z: 0}
-          tangent: {x: 0, y: 0, z: -2.9002686, w: -19.072372}
-        - position: {x: -2.9002686, y: -19.072372, z: 0}
-          tangent: {x: 1, y: 0, z: -2.8961792, w: -20.069992}
-        - position: {x: -2.9002686, y: -19.072372, z: 0}
-          tangent: {x: 3, y: 0, z: -2.8961792, w: -20.069992}
-        - position: {x: -2.8961792, y: -20.069992, z: 0}
-          tangent: {x: 0, y: 0, z: -2.9006042, w: -20.070007}
-        - position: {x: -2.9006042, y: -20.070007, z: 0}
-          tangent: {x: 0, y: 0, z: -2.8961792, w: -20.069992}
-        - position: {x: -2.8961792, y: -20.069992, z: 0}
-          tangent: {x: 1, y: 0, z: -2.9006042, w: -20.070007}
-        - position: {x: -2.8961792, y: -20.069992, z: 0}
-          tangent: {x: 3, y: 0, z: -2.9006042, w: -20.070007}
-        - position: {x: -2.9006042, y: -20.070007, z: 0}
-          tangent: {x: 0, y: 0, z: -2.9006348, w: -20.980606}
-        - position: {x: -2.9006348, y: -20.980606, z: 0}
-          tangent: {x: 0, y: 0, z: -2.9006042, w: -20.070007}
-        - position: {x: -2.9006042, y: -20.070007, z: 0}
-          tangent: {x: 1, y: 0, z: -2.9006348, w: -20.980606}
-        - position: {x: -2.9006042, y: -20.070007, z: 0}
-          tangent: {x: 3, y: 0, z: -2.9006348, w: -20.980606}
-        - position: {x: -2.9006348, y: -20.980606, z: 0}
-          tangent: {x: 0, y: 0, z: -2.9006348, w: -20.980652}
-        - position: {x: -2.9006348, y: -20.980652, z: 0}
-          tangent: {x: 0, y: 0, z: -2.9006348, w: -20.980606}
-        - position: {x: -2.9006348, y: -20.980606, z: 0}
-          tangent: {x: 1, y: 0, z: -2.9006348, w: -20.980652}
-        - position: {x: -2.9006348, y: -20.980606, z: 0}
-          tangent: {x: 3, y: 0, z: -2.9006348, w: -20.980652}
-        - position: {x: -2.9006348, y: -20.980652, z: 0}
-          tangent: {x: 0, y: 0, z: -2.904358, w: -24.896515}
-        - position: {x: -2.904358, y: -24.896515, z: 0}
-          tangent: {x: 0, y: 0, z: -2.9006348, w: -20.980652}
-        - position: {x: -2.9006348, y: -20.980652, z: 0}
-          tangent: {x: 1, y: 0, z: -2.904358, w: -24.896515}
-        - position: {x: -2.9006348, y: -20.980652, z: 0}
-          tangent: {x: 3, y: 0, z: -2.904358, w: -24.896515}
-        - position: {x: -2.904358, y: -24.896515, z: 0}
-          tangent: {x: 0, y: 0, z: -2.1134338, w: -24.896484}
-        - position: {x: -2.1134338, y: -24.896484, z: 0}
-          tangent: {x: 0, y: 0, z: -2.904358, w: -24.896515}
-        - position: {x: -2.904358, y: -24.896515, z: 0}
-          tangent: {x: 1, y: 0, z: -2.1134338, w: -24.896484}
-        - position: {x: -2.904358, y: -24.896515, z: 0}
-          tangent: {x: 3, y: 0, z: -2.1134338, w: -24.896484}
-        - position: {x: 16.911407, y: -20.997086, z: 0}
-          tangent: {x: 0, y: 0, z: 16.911407, w: -20.996841}
-        - position: {x: 16.911407, y: -20.996841, z: 0}
-          tangent: {x: 0, y: 0, z: 16.911407, w: -20.997086}
-        - position: {x: 16.911407, y: -20.997086, z: 0}
-          tangent: {x: 1, y: 0, z: 16.911407, w: -20.996841}
-        - position: {x: 16.911407, y: -20.997086, z: 0}
-          tangent: {x: 3, y: 0, z: 16.911407, w: -20.996841}
-        - position: {x: 16.911407, y: -20.996841, z: 0}
-          tangent: {x: 0, y: 0, z: 16.916153, w: -20.024506}
-        - position: {x: 16.916153, y: -20.024506, z: 0}
-          tangent: {x: 0, y: 0, z: 16.911407, w: -20.996841}
-        - position: {x: 16.911407, y: -20.996841, z: 0}
-          tangent: {x: 1, y: 0, z: 16.916153, w: -20.024506}
-        - position: {x: 16.911407, y: -20.996841, z: 0}
-          tangent: {x: 3, y: 0, z: 16.916153, w: -20.024506}
-        - position: {x: 16.916153, y: -20.024506, z: 0}
-          tangent: {x: 0, y: 0, z: 16.903442, w: -20.01178}
-        - position: {x: 16.903442, y: -20.01178, z: 0}
-          tangent: {x: 0, y: 0, z: 16.916153, w: -20.024506}
-        - position: {x: 16.916153, y: -20.024506, z: 0}
-          tangent: {x: 1, y: 0, z: 16.903442, w: -20.01178}
-        - position: {x: 16.916153, y: -20.024506, z: 0}
-          tangent: {x: 3, y: 0, z: 16.903442, w: -20.01178}
-        - position: {x: 16.903442, y: -20.01178, z: 0}
-          tangent: {x: 0, y: 0, z: 16.903473, w: -19.072342}
-        - position: {x: 16.903473, y: -19.072342, z: 0}
-          tangent: {x: 0, y: 0, z: 16.903442, w: -20.01178}
-        - position: {x: 16.903442, y: -20.01178, z: 0}
-          tangent: {x: 1, y: 0, z: 16.903473, w: -19.072342}
-        - position: {x: 16.903442, y: -20.01178, z: 0}
-          tangent: {x: 3, y: 0, z: 16.903473, w: -19.072342}
-        - position: {x: 16.903473, y: -19.072342, z: 0}
-          tangent: {x: 0, y: 0, z: 16.189209, w: -19.072372}
-        - position: {x: 16.189209, y: -19.072372, z: 0}
-          tangent: {x: 0, y: 0, z: 16.903473, w: -19.072342}
-        - position: {x: 16.903473, y: -19.072342, z: 0}
-          tangent: {x: 1, y: 0, z: 16.189209, w: -19.072372}
-        - position: {x: 16.903473, y: -19.072342, z: 0}
-          tangent: {x: 3, y: 0, z: 16.189209, w: -19.072372}
-        - position: {x: 16.189209, y: -19.072372, z: 0}
-          tangent: {x: 0, y: 0, z: 16.151978, w: -19.556396}
-        - position: {x: 16.151978, y: -19.556396, z: 0}
-          tangent: {x: 0, y: 0, z: 16.189209, w: -19.072372}
-        - position: {x: 16.189209, y: -19.072372, z: 0}
-          tangent: {x: 1, y: 0, z: 16.151978, w: -19.556396}
-        - position: {x: 16.189209, y: -19.072372, z: 0}
-          tangent: {x: 3, y: 0, z: 16.151978, w: -19.556396}
-        - position: {x: 16.151978, y: -19.556396, z: 0}
-          tangent: {x: 0, y: 0, z: 16.151978, w: -19.973785}
-        - position: {x: 16.151978, y: -19.973785, z: 0}
-          tangent: {x: 0, y: 0, z: 16.151978, w: -19.556396}
-        - position: {x: 16.151978, y: -19.556396, z: 0}
-          tangent: {x: 1, y: 0, z: 16.151978, w: -19.973785}
-        - position: {x: 16.151978, y: -19.556396, z: 0}
-          tangent: {x: 3, y: 0, z: 16.151978, w: -19.973785}
-        - position: {x: 16.151978, y: -19.973785, z: 0}
-          tangent: {x: 0, y: 0, z: 16.15152, w: -19.9805}
-        - position: {x: 16.15152, y: -19.9805, z: 0}
-          tangent: {x: 0, y: 0, z: 16.151978, w: -19.973785}
-        - position: {x: 16.151978, y: -19.973785, z: 0}
-          tangent: {x: 1, y: 0, z: 16.15152, w: -19.9805}
-        - position: {x: 16.151978, y: -19.973785, z: 0}
-          tangent: {x: 3, y: 0, z: 16.15152, w: -19.9805}
-        - position: {x: 16.15152, y: -19.9805, z: 0}
-          tangent: {x: 0, y: 0, z: 16.10733, w: -20.30751}
-        - position: {x: 16.10733, y: -20.30751, z: 0}
-          tangent: {x: 0, y: 0, z: 16.15152, w: -19.9805}
-        - position: {x: 16.15152, y: -19.9805, z: 0}
-          tangent: {x: 1, y: 0, z: 16.10733, w: -20.30751}
-        - position: {x: 16.15152, y: -19.9805, z: 0}
-          tangent: {x: 3, y: 0, z: 16.10733, w: -20.30751}
-        - position: {x: 16.10733, y: -20.30751, z: 0}
-          tangent: {x: 0, y: 0, z: 16.10736, w: -20.942902}
-        - position: {x: 16.10736, y: -20.942902, z: 0}
-          tangent: {x: 0, y: 0, z: 16.10733, w: -20.30751}
-        - position: {x: 16.10733, y: -20.30751, z: 0}
-          tangent: {x: 1, y: 0, z: 16.10736, w: -20.942902}
-        - position: {x: 16.10733, y: -20.30751, z: 0}
-          tangent: {x: 3, y: 0, z: 16.10736, w: -20.942902}
-        - position: {x: 16.10736, y: -20.942902, z: 0}
-          tangent: {x: 0, y: 0, z: 16.120316, w: -20.955887}
-        - position: {x: 16.120316, y: -20.955887, z: 0}
-          tangent: {x: 0, y: 0, z: 16.10736, w: -20.942902}
-        - position: {x: 16.10736, y: -20.942902, z: 0}
-          tangent: {x: 1, y: 0, z: 16.120316, w: -20.955887}
-        - position: {x: 16.10736, y: -20.942902, z: 0}
-          tangent: {x: 3, y: 0, z: 16.120316, w: -20.955887}
-        - position: {x: 16.120316, y: -20.955887, z: 0}
-          tangent: {x: 0, y: 0, z: 16.120346, w: -24.896515}
-        - position: {x: 16.120346, y: -24.896515, z: 0}
-          tangent: {x: 0, y: 0, z: 16.120316, w: -20.955887}
-        - position: {x: 16.120316, y: -20.955887, z: 0}
-          tangent: {x: 1, y: 0, z: 16.120346, w: -24.896515}
-        - position: {x: 16.120316, y: -20.955887, z: 0}
-          tangent: {x: 3, y: 0, z: 16.120346, w: -24.896515}
-        - position: {x: 16.120346, y: -24.896515, z: 0}
-          tangent: {x: 0, y: 0, z: 16.911346, w: -24.896545}
-        - position: {x: 16.911346, y: -24.896545, z: 0}
-          tangent: {x: 0, y: 0, z: 16.120346, w: -24.896515}
-        - position: {x: 16.120346, y: -24.896515, z: 0}
-          tangent: {x: 1, y: 0, z: 16.911346, w: -24.896545}
-        - position: {x: 16.120346, y: -24.896515, z: 0}
-          tangent: {x: 3, y: 0, z: 16.911346, w: -24.896545}
-        - position: {x: 16.911346, y: -24.896545, z: 0}
-          tangent: {x: 0, y: 0, z: 16.911407, w: -20.997086}
-        - position: {x: 16.911407, y: -20.997086, z: 0}
-          tangent: {x: 0, y: 0, z: 16.911346, w: -24.896545}
-        - position: {x: 16.911346, y: -24.896545, z: 0}
-          tangent: {x: 1, y: 0, z: 16.911407, w: -20.997086}
-        - position: {x: 16.911346, y: -24.896545, z: 0}
-          tangent: {x: 3, y: 0, z: 16.911407, w: -20.997086}
-        m_Indices: 000000007800000079000000790000000100000000000000010000007c0000007d0000007d0000000200000001000000020000008000000081000000810000000300000002000000030000008400000085000000850000000000000003000000000000007a0000007b000000010000007e0000007f000000020000008200000083000000030000008600000087000000040000008800000089000000890000000500000004000000050000008c0000008d0000008d0000000600000005000000060000009000000091000000910000000700000006000000070000009400000095000000950000000800000007000000080000009800000099000000990000000900000008000000090000009c0000009d0000009d0000000a000000090000000a000000a0000000a1000000a10000000b0000000a0000000b000000a4000000a5000000a50000000c0000000b0000000c000000a8000000a9000000a90000000d0000000c0000000d000000ac000000ad000000ad0000000e0000000d0000000e000000b0000000b1000000b10000000f0000000e0000000f000000b4000000b5000000b5000000100000000f00000010000000b8000000b9000000b9000000110000001000000011000000bc000000bd000000bd000000120000001100000012000000c0000000c1000000c1000000130000001200000013000000c4000000c5000000c5000000140000001300000014000000c8000000c9000000c9000000150000001400000015000000cc000000cd000000cd000000160000001500000016000000d0000000d1000000d1000000170000001600000017000000d4000000d5000000d5000000180000001700000018000000d8000000d9000000d9000000190000001800000019000000dc000000dd000000dd0000001a000000190000001a000000e0000000e1000000e10000001b0000001a0000001b000000e4000000e5000000e50000001c0000001b0000001c000000e8000000e9000000e9000000040000001c000000040000008a0000008b000000050000008e0000008f000000060000009200000093000000070000009600000097000000080000009a0000009b000000090000009e0000009f0000000a000000a2000000a30000000b000000a6000000a70000000c000000aa000000ab0000000d000000ae000000af0000000e000000b2000000b30000000f000000b6000000b700000010000000ba000000bb00000011000000be000000bf00000012000000c2000000c300000013000000c6000000c700000014000000ca000000cb00000015000000ce000000cf00000016000000d2000000d300000017000000d6000000d700000018000000da000000db00000019000000de000000df0000001a000000e2000000e30000001b000000e6000000e70000001c000000ea000000eb0000001d000000ec000000ed000000ed0000001e0000001d0000001e000000f0000000f1000000f10000001f0000001e0000001f000000f4000000f5000000f5000000200000001f00000020000000f8000000f9000000f90000001d000000200000001d000000ee000000ef0000001e000000f2000000f30000001f000000f6000000f700000020000000fa000000fb00000021000000fc000000fd000000fd000000220000002100000022000000000100000101000001010000230000002200000023000000040100000501000005010000240000002300000024000000080100000901000009010000210000002400000021000000fe000000ff000000220000000201000003010000230000000601000007010000240000000a0100000b010000250000000c0100000d0100000d0100002600000025000000260000001001000011010000110100002700000026000000270000001401000015010000150100002800000027000000280000001801000019010000190100002900000028000000290000001c0100001d0100001d0100002a000000290000002a0000002001000021010000210100002b0000002a0000002b0000002401000025010000250100002c0000002b0000002c0000002801000029010000290100002d0000002c0000002d0000002c0100002d0100002d0100002e0000002d0000002e0000003001000031010000310100002f0000002e0000002f000000340100003501000035010000300000002f000000300000003801000039010000390100003100000030000000310000003c0100003d0100003d0100002500000031000000250000000e0100000f010000260000001201000013010000270000001601000017010000280000001a0100001b010000290000001e0100001f0100002a00000022010000230100002b00000026010000270100002c0000002a0100002b0100002d0000002e0100002f0100002e00000032010000330100002f0000003601000037010000300000003a0100003b010000310000003e0100003f010000320000004001000041010000410100003300000032000000330000004401000045010000450100003400000033000000340000004801000049010000490100003500000034000000350000004c0100004d0100004d0100003600000035000000360000005001000051010000510100003700000036000000370000005401000055010000550100003800000037000000380000005801000059010000590100003900000038000000390000005c0100005d0100005d0100003a000000390000003a0000006001000061010000610100003b0000003a0000003b0000006401000065010000650100003c0000003b0000003c0000006801000069010000690100003d0000003c0000003d0000006c0100006d0100006d010000320000003d000000320000004201000043010000330000004601000047010000340000004a0100004b010000350000004e0100004f010000360000005201000053010000370000005601000057010000380000005a0100005b010000390000005e0100005f0100003a00000062010000630100003b00000066010000670100003c0000006a0100006b0100003d0000006e0100006f0100003e0000007001000071010000710100003f0000003e0000003f000000740100007501000075010000400000003f000000400000007801000079010000790100004100000040000000410000007c0100007d0100007d0100003e000000410000003e00000072010000730100003f0000007601000077010000400000007a0100007b010000410000007e0100007f010000420000008001000081010000810100004300000042000000430000008401000085010000850100004400000043000000440000008801000089010000890100004500000044000000450000008c0100008d0100008d0100004600000045000000460000009001000091010000910100004700000046000000470000009401000095010000950100004800000047000000480000009801000099010000990100004900000048000000490000009c0100009d0100009d0100004200000049000000420000008201000083010000430000008601000087010000440000008a0100008b010000450000008e0100008f010000460000009201000093010000470000009601000097010000480000009a0100009b010000490000009e0100009f0100004a000000a0010000a1010000a10100004b0000004a0000004b000000a4010000a5010000a50100004c0000004b0000004c000000a8010000a9010000a90100004d0000004c0000004d000000ac010000ad010000ad0100004a0000004d0000004a000000a2010000a30100004b000000a6010000a70100004c000000aa010000ab0100004d000000ae010000af0100004e000000b0010000b1010000b10100004f0000004e0000004f000000b4010000b5010000b5010000500000004f00000050000000b8010000b9010000b9010000510000005000000051000000bc010000bd010000bd010000520000005100000052000000c0010000c1010000c1010000530000005200000053000000c4010000c5010000c5010000540000005300000054000000c8010000c9010000c90100004e000000540000004e000000b2010000b30100004f000000b6010000b701000050000000ba010000bb01000051000000be010000bf01000052000000c2010000c301000053000000c6010000c701000054000000ca010000cb01000055000000cc010000cd010000cd010000560000005500000056000000d0010000d1010000d1010000570000005600000057000000d4010000d5010000d5010000580000005700000058000000d8010000d9010000d9010000590000005800000059000000dc010000dd010000dd0100005a000000590000005a000000e0010000e1010000e10100005b0000005a0000005b000000e4010000e5010000e5010000550000005b00000055000000ce010000cf01000056000000d2010000d301000057000000d6010000d701000058000000da010000db01000059000000de010000df0100005a000000e2010000e30100005b000000e6010000e70100005c000000e8010000e9010000e90100005d0000005c0000005d000000ec010000ed010000ed0100005e0000005d0000005e000000f0010000f1010000f10100005f0000005e0000005f000000f4010000f5010000f5010000600000005f00000060000000f8010000f9010000f9010000610000006000000061000000fc010000fd010000fd0100006200000061000000620000000002000001020000010200006300000062000000630000000402000005020000050200006400000063000000640000000802000009020000090200006500000064000000650000000c0200000d0200000d0200006600000065000000660000001002000011020000110200006700000066000000670000001402000015020000150200006800000067000000680000001802000019020000190200006900000068000000690000001c0200001d0200001d0200005c000000690000005c000000ea010000eb0100005d000000ee010000ef0100005e000000f2010000f30100005f000000f6010000f701000060000000fa010000fb01000061000000fe010000ff010000620000000202000003020000630000000602000007020000640000000a0200000b020000650000000e0200000f020000660000001202000013020000670000001602000017020000680000001a0200001b020000690000001e0200001f0200006a0000002002000021020000210200006b0000006a0000006b0000002402000025020000250200006c0000006b0000006c0000002802000029020000290200006d0000006c0000006d0000002c0200002d0200002d0200006e0000006d0000006e0000003002000031020000310200006f0000006e0000006f000000340200003502000035020000700000006f000000700000003802000039020000390200007100000070000000710000003c0200003d0200003d0200007200000071000000720000004002000041020000410200007300000072000000730000004402000045020000450200007400000073000000740000004802000049020000490200007500000074000000750000004c0200004d0200004d0200007600000075000000760000005002000051020000510200007700000076000000770000005402000055020000550200006a000000770000006a00000022020000230200006b00000026020000270200006c0000002a0200002b0200006d0000002e0200002f0200006e00000032020000330200006f0000003602000037020000700000003a0200003b020000710000003e0200003f020000720000004202000043020000730000004602000047020000740000004a0200004b020000750000004e0200004f020000760000005202000053020000770000005602000057020000
+        m_Indices: 000000003d0000003e0000003e000000010000000000000001000000410000004200000042000000020000000100000002000000450000004600000046000000030000000200000003000000490000004a0000004a0000000000000003000000000000003f00000040000000010000004300000044000000020000004700000048000000030000004b0000004c000000040000004d0000004e0000004e000000050000000400000005000000510000005200000052000000060000000500000006000000550000005600000056000000070000000600000007000000590000005a0000005a0000000800000007000000080000005d0000005e0000005e0000000900000008000000090000006100000062000000620000000a000000090000000a0000006500000066000000660000000b0000000a0000000b000000690000006a0000006a0000000c0000000b0000000c0000006d0000006e0000006e0000000d0000000c0000000d0000007100000072000000720000000e0000000d0000000e0000007500000076000000760000000f0000000e0000000f000000790000007a0000007a000000100000000f000000100000007d0000007e0000007e000000110000001000000011000000810000008200000082000000120000001100000012000000850000008600000086000000130000001200000013000000890000008a0000008a0000001400000013000000140000008d0000008e0000008e000000150000001400000015000000910000009200000092000000160000001500000016000000950000009600000096000000170000001600000017000000990000009a0000009a0000001800000017000000180000009d0000009e0000009e000000190000001800000019000000a1000000a2000000a20000001a000000190000001a000000a5000000a6000000a60000001b0000001a0000001b000000a9000000aa000000aa0000001c0000001b0000001c000000ad000000ae000000ae000000040000001c000000040000004f00000050000000050000005300000054000000060000005700000058000000070000005b0000005c000000080000005f000000600000000900000063000000640000000a00000067000000680000000b0000006b0000006c0000000c0000006f000000700000000d00000073000000740000000e00000077000000780000000f0000007b0000007c000000100000007f00000080000000110000008300000084000000120000008700000088000000130000008b0000008c000000140000008f00000090000000150000009300000094000000160000009700000098000000170000009b0000009c000000180000009f000000a000000019000000a3000000a40000001a000000a7000000a80000001b000000ab000000ac0000001c000000af000000b00000001d000000b1000000b2000000b20000001e0000001d0000001e000000b5000000b6000000b60000001f0000001e0000001f000000b9000000ba000000ba000000200000001f00000020000000bd000000be000000be0000001d000000200000001d000000b3000000b40000001e000000b7000000b80000001f000000bb000000bc00000020000000bf000000c000000021000000c1000000c2000000c2000000220000002100000022000000c5000000c6000000c6000000230000002200000023000000c9000000ca000000ca000000240000002300000024000000cd000000ce000000ce000000210000002400000021000000c3000000c400000022000000c7000000c800000023000000cb000000cc00000024000000cf000000d000000025000000d1000000d2000000d2000000260000002500000026000000d5000000d6000000d6000000270000002600000027000000d9000000da000000da000000280000002700000028000000dd000000de000000de000000290000002800000029000000e1000000e2000000e20000002a000000290000002a000000e5000000e6000000e60000002b0000002a0000002b000000e9000000ea000000ea0000002c0000002b0000002c000000ed000000ee000000ee0000002d0000002c0000002d000000f1000000f2000000f20000002e0000002d0000002e000000f5000000f6000000f60000002f0000002e0000002f000000f9000000fa000000fa000000300000002f00000030000000fd000000fe000000fe000000250000003000000025000000d3000000d400000026000000d7000000d800000027000000db000000dc00000028000000df000000e000000029000000e3000000e40000002a000000e7000000e80000002b000000eb000000ec0000002c000000ef000000f00000002d000000f3000000f40000002e000000f7000000f80000002f000000fb000000fc00000030000000ff0000000001000031000000010100000201000002010000320000003100000032000000050100000601000006010000330000003200000033000000090100000a0100000a0100003400000033000000340000000d0100000e0100000e0100003100000034000000310000000301000004010000320000000701000008010000330000000b0100000c010000340000000f0100001001000035000000110100001201000012010000360000003500000036000000150100001601000016010000370000003600000037000000190100001a0100001a0100003800000037000000380000001d0100001e0100001e0100003900000038000000390000002101000022010000220100003a000000390000003a0000002501000026010000260100003b0000003a0000003b000000290100002a0100002a0100003c0000003b0000003c0000002d0100002e0100002e010000350000003c000000350000001301000014010000360000001701000018010000370000001b0100001c010000380000001f010000200100003900000023010000240100003a00000027010000280100003b0000002b0100002c0100003c0000002f01000030010000
         m_LocalBounds:
-          m_Center: {x: 11.501648, y: -9.494331, z: 0}
-          m_Extent: {x: 22.406143, y: 15.402214, z: 0}
+          m_Center: {x: 11.501648, y: -7.992111, z: 0}
+          m_Extent: {x: 22.406143, y: 13.899994, z: 0}
         m_EdgeProcessing: 1
         m_TrimEdge: 0.1
         m_FlipX: 0
@@ -46001,7 +45703,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fa7afbc978d65e74e8f990aba18fe593, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movement
-  toInteract: {fileID: 1707430268}
+  dialogueScript: {fileID: 1749344726}
   animator: {fileID: 1707259973}
   movSpeed: 3
 --- !u!4 &1500171810
@@ -46013,7 +45715,7 @@ Transform:
   m_GameObject: {fileID: 1500171805}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.24, y: -15.11, z: 0}
+  m_LocalPosition: {x: -6.51, y: -0.83, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -49645,143 +49347,6 @@ Transform:
   - {fileID: 1049675884}
   m_Father: {fileID: 1500171810}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1707430266
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1707430267}
-  - component: {fileID: 1707430269}
-  - component: {fileID: 1707430268}
-  m_Layer: 5
-  m_Name: Interaction Text
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &1707430267
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1707430266}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1195395221}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: 0, y: 127.48312}
-  m_SizeDelta: {x: 0, y: -77.483}
-  m_Pivot: {x: 0.5, y: 0}
---- !u!114 &1707430268
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1707430266}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_text: 
-  m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_fontSharedMaterials: []
-  m_fontMaterial: {fileID: 0}
-  m_fontMaterials: []
-  m_fontColor32:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
-  m_enableVertexGradient: 0
-  m_colorMode: 3
-  m_fontColorGradient:
-    topLeft: {r: 1, g: 1, b: 1, a: 1}
-    topRight: {r: 1, g: 1, b: 1, a: 1}
-    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
-    bottomRight: {r: 1, g: 1, b: 1, a: 1}
-  m_fontColorGradientPreset: {fileID: 0}
-  m_spriteAsset: {fileID: 0}
-  m_tintAllSprites: 0
-  m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: -1183493901
-  m_overrideHtmlColors: 0
-  m_faceColor:
-    serializedVersion: 2
-    rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
-  m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 0
-  m_HorizontalAlignment: 2
-  m_VerticalAlignment: 1024
-  m_textAlignment: 65535
-  m_characterSpacing: 0
-  m_characterHorizontalScale: 1
-  m_wordSpacing: 0
-  m_lineSpacing: 0
-  m_lineSpacingMax: 0
-  m_paragraphSpacing: 0
-  m_charWidthMaxAdj: 0
-  m_TextWrappingMode: 1
-  m_wordWrappingRatios: 0.4
-  m_overflowMode: 0
-  m_linkedTextComponent: {fileID: 0}
-  parentLinkedComponent: {fileID: 0}
-  m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
-  m_enableExtraPadding: 0
-  checkPaddingRequired: 0
-  m_isRichText: 1
-  m_EmojiFallbackSupport: 1
-  m_parseCtrlCharacters: 1
-  m_isOrthographic: 1
-  m_isCullingEnabled: 0
-  m_horizontalMapping: 0
-  m_verticalMapping: 0
-  m_uvLineOffset: 0
-  m_geometrySortingOrder: 0
-  m_IsTextObjectScaleStatic: 0
-  m_VertexBufferAutoSizeReduction: 0
-  m_useMaxVisibleDescender: 1
-  m_pageToDisplay: 1
-  m_margin: {x: 0, y: -140.23137, z: 0, w: 0}
-  m_isUsingLegacyAnimationComponent: 0
-  m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
-  m_baseMaterial: {fileID: 0}
-  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!222 &1707430269
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1707430266}
-  m_CullTransparentMesh: 1
 --- !u!1 &1743486654
 GameObject:
   m_ObjectHideFlags: 0
@@ -50064,6 +49629,140 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.1
+--- !u!1 &1749344724
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1749344730}
+  - component: {fileID: 1749344729}
+  - component: {fileID: 1749344728}
+  - component: {fileID: 1749344727}
+  - component: {fileID: 1749344726}
+  - component: {fileID: 1749344725}
+  m_Layer: 5
+  m_Name: Canvas
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1749344725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749344724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc3be7d26a67a3c418f7cb1264c46baa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TypewriterEffect
+  typeWriterSpeed: 50
+--- !u!114 &1749344726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749344724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba261c7c657f9974d9a805170be4e311, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueScript
+  textLabel: {fileID: 1074158749}
+  dialogueBox: {fileID: 776076120}
+  cooldown: 2
+--- !u!114 &1749344727
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749344724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GraphicRaycaster
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &1749344728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749344724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 1
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 1600, y: 900}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
+--- !u!223 &1749344729
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749344724}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 0
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
+  m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
+--- !u!224 &1749344730
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1749344724}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 208265142}
+  - {fileID: 776076122}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
 --- !u!1 &1768850151
 GameObject:
   m_ObjectHideFlags: 0
@@ -59365,6 +59064,7 @@ GameObject:
   - component: {fileID: 2097779094}
   - component: {fileID: 2097779093}
   - component: {fileID: 2097779092}
+  - component: {fileID: 2097779099}
   m_Layer: 7
   m_Name: level1 item (top half and bottom half)_8
   m_TagString: items
@@ -59426,7 +59126,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 70c61b1eec69ddb4ab3316e594b37a37, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  itemName: Corpse
 --- !u!61 &2097779094
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -59603,6 +59302,20 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &2097779099
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2097779090}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78e751e82b9cbe34e915498a18d4737f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueActivator
+  dialogueObject: {fileID: 11400000, guid: 6abf0bef7782c204895dd7ff1352fc2e, type: 2}
+  buttonText: {fileID: 208265141}
 --- !u!1 &2102168073
 GameObject:
   m_ObjectHideFlags: 0
@@ -60704,8 +60417,8 @@ SceneRoots:
   - {fileID: 590452151}
   - {fileID: 1256728913}
   - {fileID: 1383968115}
-  - {fileID: 1195395221}
   - {fileID: 800687491}
   - {fileID: 1392895107}
   - {fileID: 1105753141}
   - {fileID: 1370401342}
+  - {fileID: 1749344730}
