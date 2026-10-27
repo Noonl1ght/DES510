@@ -51,6 +51,7 @@ public class Movement : MonoBehaviour
 
     private void Update()
     {
+        //character can not move till dialogue is done.
         if (dialogueScript.IsOpen)
         {
             return;
@@ -61,7 +62,7 @@ public class Movement : MonoBehaviour
         rb.linearVelocity = velocity;
         UpdateAnimation();
 
-        //On interact button pressed start dialogue
+        //On interact button pressed start dialogue.
         if (_IAPickup.IsPressed())
         {
             Interactable?.Interact(movement: this);
