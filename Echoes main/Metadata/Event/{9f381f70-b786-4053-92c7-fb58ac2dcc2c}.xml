@@ -92,9 +92,6 @@
 		<property name="length">
 			<value>0.34947845804988664</value>
 		</property>
-		<property name="pitch">
-			<value>-1</value>
-		</property>
 		<relationship name="modulators">
 			<destination>{6b086aa7-463f-46cb-a0bd-6d0cc52337ff}</destination>
 		</relationship>
@@ -131,7 +128,7 @@
 			<value>pitch</value>
 		</property>
 		<property name="amount">
-			<value>5</value>
+			<value>3</value>
 		</property>
 	</object>
 	<object class="FadeCurve" id="{d26f05e3-87f0-40bc-a60b-3e0b0fee02d0}">

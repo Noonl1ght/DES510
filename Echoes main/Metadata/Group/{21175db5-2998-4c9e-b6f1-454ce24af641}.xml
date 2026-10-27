@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
 	<object class="MixerGroup" id="{21175db5-2998-4c9e-b6f1-454ce24af641}">
+		<property name="volume">
+			<value>-1.5</value>
+		</property>
 		<property name="name">
 			<value>Soundtracks</value>
 		</property>
@@ -18,6 +21,7 @@
 		<relationship name="effects">
 			<destination>{5c448608-a695-4714-898b-1c7f92504ad3}</destination>
 			<destination>{805d06cf-763a-4708-aa48-eb99872b5021}</destination>
+			<destination>{de4322c5-c5cf-4b83-84e2-b58b9073b6fd}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{fc933396-1cf1-4de1-ae09-114386577736}" />
@@ -27,10 +31,15 @@
 			<value>-17.5</value>
 		</property>
 		<property name="attackTime">
-			<value>6.4000001</value>
+			<value>5.5999999</value>
+		</property>
+		<property name="releaseTime">
+			<value>120</value>
 		</property>
 		<relationship name="sidechains">
 			<destination>{d4d65232-b404-4f8d-8262-0bd96ef8ba3a}</destination>
+			<destination>{c818685c-7f44-4b53-9432-a357c79cb3da}</destination>
 		</relationship>
 	</object>
+	<object class="Sidechain" id="{de4322c5-c5cf-4b83-84e2-b58b9073b6fd}" />
 </objects>
