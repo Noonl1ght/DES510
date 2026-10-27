@@ -1,25 +1,18 @@
+using FMODUnity;
 using UnityEngine;
 
 public class StepSound : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    public StudioEventEmitter LeftStep;
+    public StudioEventEmitter RightStep;
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
 
     public void StepSoundLeft()
     {
-
+        LeftStep.Play();
     }
     public void StepSoundRight()
     {
-
+        RightStep.Play();
     }
 }
