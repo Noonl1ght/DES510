@@ -20,7 +20,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Shader Graphs_TileSpriteShader
+  m_Name: MAT_ConcreteFloor
   m_Shader: {fileID: -6465566751694194690, guid: 6c72a71da1b8e214796123e763ca74cc, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
