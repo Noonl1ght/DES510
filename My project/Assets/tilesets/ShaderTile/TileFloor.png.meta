@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 753b7cf0eb5e9a44899d0ddc28543f4a
+guid: e13d105066f454442a68f8dd60112adf
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3689498558409251148
-    second: IMG_6338_0
+      213: -4868733638639746518
+    second: IMG_6339_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -47,7 +47,7 @@ TextureImporter:
   lightmap: 0
   compressionQuality: 50
   spriteMode: 2
-  spriteExtrude: 1
+  spriteExtrude: 0
   spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
@@ -152,7 +152,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: IMG_6338_0
+      name: TileFloor_0
       rect:
         serializedVersion: 2
         x: 0
@@ -165,10 +165,10 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c499c4d146bb33330800000000000000
-      internalID: 3689498558409251148
+      spriteID: eccbe422c47a0074f85ba88b01f75db7
+      internalID: 909762249
       vertices: []
       indices: 
       edges: []
@@ -177,7 +177,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 9032e147324c7f34899a01ca1c760364
+    spriteID: 771e00301a04c4b4d989bb2ee8427e85
     internalID: 0
     vertices: []
     indices: 
@@ -189,7 +189,7 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      IMG_6338_0: 3689498558409251148
+      TileFloor_0: 909762249
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
