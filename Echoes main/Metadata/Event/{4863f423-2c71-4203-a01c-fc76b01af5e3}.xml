@@ -58,7 +58,7 @@
 			<destination>{7280ba9a-8f9a-49b3-a7db-8aaa86f26b0e}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{b217f454-69f7-44eb-be82-a358683fd92a}</destination>
+			<destination>{21175db5-2998-4c9e-b6f1-454ce24af641}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{22711654-674e-4bcc-8e00-a4163b2ce2aa}" />
@@ -261,7 +261,7 @@
 			<value>0</value>
 		</property>
 		<property name="releaseTime">
-			<value>2000</value>
+			<value>4200</value>
 		</property>
 		<property name="finalValue">
 			<value>-80</value>
@@ -296,7 +296,7 @@
 			<value>0.8399999737739563</value>
 		</property>
 		<property name="speedDescending">
-			<value>0.41999998688697815</value>
+			<value>0.08999999612569809</value>
 		</property>
 		<property name="asymmetric">
 			<value>true</value>
@@ -314,6 +314,9 @@
 		</property>
 		<property name="initialValue">
 			<value>-80</value>
+		</property>
+		<property name="attackTime">
+			<value>3000</value>
 		</property>
 		<property name="finalValue">
 			<value>-80</value>

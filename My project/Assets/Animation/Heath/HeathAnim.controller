@@ -270,12 +270,12 @@ AnimatorStateMachine:
   - {fileID: -7035239866142735710}
   m_EntryTransitions: []
   m_StateMachineTransitions:
-  - first: {fileID: -162886836308510197}
-    second:
-    - {fileID: 3303781614678388581}
   - first: {fileID: -3509663925981992877}
     second:
     - {fileID: 25532651765970917}
+  - first: {fileID: -162886836308510197}
+    second:
+    - {fileID: 3303781614678388581}
   m_StateMachineBehaviours: []
   m_AnyStatePosition: {x: -150, y: -320, z: 0}
   m_EntryPosition: {x: -290, y: -40, z: 0}

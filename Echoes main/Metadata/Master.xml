@@ -17,6 +17,9 @@
 	<object class="MixerBusEffectChain" id="{6f0c67ef-f25a-4959-bfe3-ce56a0559b0b}">
 		<relationship name="effects">
 			<destination>{02b47b56-0ea7-4efa-96ac-4bd9e9fbd1af}</destination>
+			<destination>{ac04f39f-5baf-4ecb-aa04-b66d83080335}</destination>
+			<destination>{20021f42-1ace-46c9-bf5c-0ff74b12bbbb}</destination>
+			<destination>{8010d2e9-20d2-413e-9c24-58f8fe4202d7}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{e8fb71a7-e701-48fc-a240-5c9723dc4f08}">
@@ -25,4 +28,54 @@
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{02b47b56-0ea7-4efa-96ac-4bd9e9fbd1af}" />
+	<object class="MultibandDynamicsEffect" id="{ac04f39f-5baf-4ecb-aa04-b66d83080335}">
+		<property name="lowerFrequency">
+			<value>130</value>
+		</property>
+		<property name="upperFrequency">
+			<value>4760.33203</value>
+		</property>
+		<property name="thresholdA">
+			<value>-7.33905983</value>
+		</property>
+		<property name="thresholdB">
+			<value>-4.07725334</value>
+		</property>
+		<property name="thresholdC">
+			<value>-6.11588478</value>
+		</property>
+		<property name="ratioA">
+			<value>13</value>
+		</property>
+		<property name="ratioB">
+			<value>10</value>
+		</property>
+		<property name="ratioC">
+			<value>28</value>
+		</property>
+		<property name="attackA">
+			<value>9.80000019</value>
+		</property>
+		<property name="attackB">
+			<value>9.80000019</value>
+		</property>
+		<property name="attackC">
+			<value>8.60000038</value>
+		</property>
+		<property name="releaseA">
+			<value>80</value>
+		</property>
+		<property name="releaseB">
+			<value>58</value>
+		</property>
+		<property name="releaseC">
+			<value>78</value>
+		</property>
+	</object>
+	<object class="DistortionEffect" id="{20021f42-1ace-46c9-bf5c-0ff74b12bbbb}">
+		<property name="level">
+			<value>0.0599999987</value>
+		</property>
+	</object>
+	<object class="LoudnessMeter" id="{8010d2e9-20d2-413e-9c24-58f8fe4202d7}" />
 </objects>

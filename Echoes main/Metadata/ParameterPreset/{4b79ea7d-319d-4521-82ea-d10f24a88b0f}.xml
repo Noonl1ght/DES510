@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{4b79ea7d-319d-4521-82ea-d10f24a88b0f}">
+		<property name="name">
+			<value>SpaceOpen_Closed</value>
+		</property>
+		<relationship name="folder">
+			<destination>{89c5c983-e8a6-4fd0-9a2f-0d30acc910db}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{0db7bd05-c294-4842-8c16-14dddf6d4f0d}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{0db7bd05-c294-4842-8c16-14dddf6d4f0d}">
+		<property name="isGlobal">
+			<value>true</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>
