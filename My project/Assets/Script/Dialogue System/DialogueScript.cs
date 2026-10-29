@@ -15,10 +15,6 @@ public class DialogueScript : MonoBehaviour
     public bool IsOpen { get; private set; }
 
     private TypeWriterEffect typeWriterEffect;
-
-    public string[] lines;
-    public float textSpeed;
-    private int index;
     private InputAction _IAPickup;
 
     [SerializeField] float cooldown = 0;
@@ -68,57 +64,12 @@ public class DialogueScript : MonoBehaviour
         cooldownTimer = cooldown;
     }
 
-// Update is called once per frame
-void Update()
+    // Update is called once per frame
+    void Update()
     {
         if (cooldownTimer > 0)
         {
             cooldownTimer -= Time.deltaTime;
         }
-        //On button press go to next line or close the dialogue box
-        /*if (_IAPickup.IsPressed())
-        {
-            if (textComponent.text == lines[index])
-            {
-                NextLine();
-            }
-        }
-        else
-        {
-            StopAllCoroutines();
-            textComponent.text = lines[index];
-        }*/
     }
-
-    //Initiate Dialogue box
-    /*void StartDialogue()
-    {
-        index = 0;
-        StartCoroutine(TypeLine());
-    }
-
-    //Line speed
-    IEnumerator TypeLine()
-    {
-        foreach (char c in lines[index].ToCharArray())
-        {
-            textComponent.text += c;
-            yield return new WaitForSeconds(textSpeed);
-        }
-    }
-
-    //Skip to next line
-    void NextLine()
-    {
-        if (index < lines.Length - 1)
-        {
-            index++;
-            textComponent.text = string.Empty;
-            StartCoroutine(TypeLine());
-        }
-        else
-        {
-            gameObject.SetActive(false);
-        }
-    }*/
 }
