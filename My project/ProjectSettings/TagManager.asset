@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - items
+  - UI
   layers:
   - Default
   - TransparentFX

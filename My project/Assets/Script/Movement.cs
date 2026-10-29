@@ -19,6 +19,7 @@ public class Movement : MonoBehaviour
     public IInteractable Interactable { get; set; } 
 
     public static Movement Instance { get; private set; }
+
     private InputAction _IAPickup;
 
     
@@ -37,7 +38,12 @@ public class Movement : MonoBehaviour
         string json = JsonUtility.ToJson(new SaveObject
         {
             position = transform.position,
-        });*/
+        });
+        File.WriteAllText(Application.dataPath + "/Saves/saveFile.sav", json);
+
+        string json = File.ReadAllText(Application.dataPath + "/Saves/saveFile.sav");
+        SaveObject saveObject = JsonUtility.FromJson<SaveObject>(json);
+        Debug.Log(saveObject.position);*/
 
     }
 
@@ -51,11 +57,18 @@ public class Movement : MonoBehaviour
 
     private void Update()
     {
+        //character can not move till dialogue is done.
+        if (dialogueScript.IsOpen)
+        {
+            return;
+
+        }
+
         velocity = movSpeed * moveInput;
         rb.linearVelocity = velocity;
         UpdateAnimation();
 
-        //On interact button pressed start dialogue
+        //On interact button pressed start dialogue.
         if (_IAPickup.IsPressed())
         {
             Interactable?.Interact(movement: this);
@@ -91,7 +104,7 @@ public class Movement : MonoBehaviour
         public Vector2 position;
     }
 
-    public SaveObject Save()
+   public SaveObject Save()
     {
         return new SaveObject
         {
