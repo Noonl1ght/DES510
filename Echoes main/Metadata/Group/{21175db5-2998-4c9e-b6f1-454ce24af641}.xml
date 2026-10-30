@@ -34,7 +34,7 @@
 			<value>5.5999999</value>
 		</property>
 		<property name="releaseTime">
-			<value>120</value>
+			<value>92</value>
 		</property>
 		<relationship name="sidechains">
 			<destination>{d4d65232-b404-4f8d-8262-0bd96ef8ba3a}</destination>
