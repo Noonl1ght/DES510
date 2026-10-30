@@ -15,6 +15,7 @@ public class DialogueForceActivator : MonoBehaviour
 
         hasTriggered = true;
         dialogueScript.ShowDialogue(dialogueObject);
+        Debug.Log("Dialogue Triggered");
     }
 
     // for re-triggering
