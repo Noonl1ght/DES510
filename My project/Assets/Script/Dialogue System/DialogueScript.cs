@@ -35,9 +35,11 @@ public class DialogueScript : MonoBehaviour
     //Opens Dialogue box.
     public void ShowDialogue(DialogueObject dialogueObject)
     {
-        if (!IsOpen && cooldownTimer <= 0)
+        Debug.Log("ShowDialogue called, cooldownTimer = " + cooldownTimer);
+        if (!IsOpen && cooldownTimer <= 1)
         {
             IsOpen = true;
+            Debug.Log("Dialogue Opened");
             dialogueBox.SetActive(true);
             StartCoroutine(routine: StepThroughDialogue(dialogueObject));
         }    
@@ -59,6 +61,7 @@ public class DialogueScript : MonoBehaviour
     private void CloseDialogueBox()
     {
         IsOpen = false;
+        Debug.Log("Dialogue Closed");
         dialogueBox.SetActive(false);
         textLabel.text = string.Empty;
         cooldownTimer = cooldown;
@@ -67,7 +70,7 @@ public class DialogueScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (cooldownTimer > 0)
+        if (cooldownTimer >= 0)
         {
             cooldownTimer -= Time.deltaTime;
         }

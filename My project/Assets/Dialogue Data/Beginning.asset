@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
-  m_Name: Test
+  m_Name: Beginning
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - First line
-  - Second line
+  - God, my throat is on fire and my head is killing me.
+  - 'Where am I? It''s so dark, I can''t see. '
