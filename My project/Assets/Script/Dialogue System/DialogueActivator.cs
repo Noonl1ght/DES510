@@ -5,11 +5,19 @@ public class DialogueActivator : MonoBehaviour,IInteractable
     //referencing UI text to print in dialogue box.
     [SerializeField] private DialogueObject dialogueObject;
 
+    [SerializeField] private GameObject buttonText;
+
+    void Awake()
+    {
+        buttonText.SetActive(false);
+    }
+
     //On entering trigger area around object allow player to interact with object.
     private void OnTriggerEnter2D(Collider2D other)
     {
         if(other.CompareTag("Player") && other.TryGetComponent(out Movement movement))
         {
+            buttonText.SetActive(true);
             movement.Interactable = this;
         }
     }
@@ -22,6 +30,7 @@ public class DialogueActivator : MonoBehaviour,IInteractable
             if (movement.Interactable is DialogueActivator dialogueActivator && dialogueActivator == this)
             {
                 movement.Interactable = null;
+                buttonText.SetActive(false);
             }
         }
     }

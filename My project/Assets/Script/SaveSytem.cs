@@ -4,17 +4,19 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-/*public class SaveSytem : MonoBehaviour
+public class SaveSytem : MonoBehaviour
 {
-    private void Update()
+    /*private void Update()
     {
         if (Keyboard.current.tKey.wasPressedThisFrame)
         {
+            Debug.Log("saved");
             SaveGame();
         }
         if (Keyboard.current.yKey.wasPressedThisFrame)
         {
             LoadGame();
+            Debug.Log("loaded");
         }
     }
 
@@ -30,5 +32,5 @@ using UnityEngine.InputSystem;
         string json = File.ReadAllText(Application.dataPath + "/Saves/saveFile.sav");
         Movement.SaveObject saveObject = JsonUtility.FromJson<Movement.SaveObject>(json);
         Movement.Instance.Load(saveObject);
-    }
-}*/
+    }*/
+}
