@@ -14,4 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
   - God, my throat is on fire and my head is killing me.
-  - 'Where am I? It''s so dark, I can''t see. '
+  - 'There''s something in my pocket. A letter? '
+  - ' "Heath, -that night you left. - looking for you. - do to make it right. I''m
+    sorry."'
+  - 'Did I write this? Strange, I can''t remember a single thing. Maybe this ''Heath''
+    will have answers. '
