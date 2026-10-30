@@ -60,6 +60,10 @@ public class Movement : MonoBehaviour
         //character can not move till dialogue is done.
         if (dialogueScript.IsOpen)
         {
+            velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
+            animator.SetFloat("speed", 0);
+            Debug.Log("Dialogue is open, player cannot move.");
             return;
 
         }
