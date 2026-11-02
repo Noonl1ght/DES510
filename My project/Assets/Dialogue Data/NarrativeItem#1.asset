@@ -13,5 +13,6 @@ MonoBehaviour:
   m_Name: NarrativeItem#1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - First line
-  - Second line
+  - '*A family photo*'
+  - ' ''Ellen, Heath, Morgan 1973'' ''Heath''s first day working with Papa'
+  - Must be Heath as a kid. These people...why do I feel so uneasy?
