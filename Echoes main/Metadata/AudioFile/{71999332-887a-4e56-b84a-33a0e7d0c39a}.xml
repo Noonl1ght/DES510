@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{71999332-887a-4e56-b84a-33a0e7d0c39a}">
+		<property name="assetPath">
+			<value>monsterSquish1.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>2.9877097505668933</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{87ecd992-22d3-49d6-afb0-8fb1fefb57b3}</destination>
+		</relationship>
+	</object>
+</objects>

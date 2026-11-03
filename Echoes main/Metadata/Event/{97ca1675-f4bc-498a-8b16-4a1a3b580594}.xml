@@ -101,6 +101,11 @@
 			<destination>{f2747a0b-e282-4fa7-b8e6-d0d38ae002e8}</destination>
 			<destination>{842ea043-4cd7-468a-bab5-4f78a0958d50}</destination>
 			<destination>{d00e93cb-69cd-4cf5-b45d-209e09a44e57}</destination>
+			<destination>{b0281dbb-6269-44d0-b31a-73ee71b49112}</destination>
+			<destination>{c323ced5-ad85-4cbe-825e-4f4a2779e241}</destination>
+			<destination>{3d641169-ae7f-49c8-ac20-861ad9907689}</destination>
+			<destination>{191c6e7a-19db-4b26-bd1b-9639374426df}</destination>
+			<destination>{0b6247f0-b2b0-4b1e-94f8-b824831fa302}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{0fd288d9-445e-4c1a-baa3-c3ce44c4705f}">
@@ -161,6 +166,31 @@
 	<object class="SingleSound" id="{d00e93cb-69cd-4cf5-b45d-209e09a44e57}">
 		<relationship name="audioFile">
 			<destination>{9393faf4-e6f8-4941-8127-0b26c7702e82}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{b0281dbb-6269-44d0-b31a-73ee71b49112}">
+		<relationship name="audioFile">
+			<destination>{71999332-887a-4e56-b84a-33a0e7d0c39a}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{c323ced5-ad85-4cbe-825e-4f4a2779e241}">
+		<relationship name="audioFile">
+			<destination>{5c9b2a72-9674-429b-952e-309ffcf4b10f}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{3d641169-ae7f-49c8-ac20-861ad9907689}">
+		<relationship name="audioFile">
+			<destination>{83e4dfc0-c0b1-4c6f-a0b0-2029f1d68e62}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{191c6e7a-19db-4b26-bd1b-9639374426df}">
+		<relationship name="audioFile">
+			<destination>{57164a49-fa9d-4217-9f67-ba242aa4e39f}</destination>
+		</relationship>
+	</object>
+	<object class="SingleSound" id="{0b6247f0-b2b0-4b1e-94f8-b824831fa302}">
+		<relationship name="audioFile">
+			<destination>{3e04a24c-6cf6-4d06-86f7-9a1747346b51}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{8a917f8d-a064-4bdf-9764-7306fc0a121a}">
