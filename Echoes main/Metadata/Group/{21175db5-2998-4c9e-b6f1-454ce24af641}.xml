@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="MixerGroup" id="{21175db5-2998-4c9e-b6f1-454ce24af641}">
 		<property name="volume">
-			<value>-1.5</value>
+			<value>-12</value>
 		</property>
 		<property name="name">
 			<value>Soundtracks</value>
@@ -41,5 +41,9 @@
 			<destination>{c818685c-7f44-4b53-9432-a357c79cb3da}</destination>
 		</relationship>
 	</object>
-	<object class="Sidechain" id="{de4322c5-c5cf-4b83-84e2-b58b9073b6fd}" />
+	<object class="Sidechain" id="{de4322c5-c5cf-4b83-84e2-b58b9073b6fd}">
+		<property name="level">
+			<value>-12</value>
+		</property>
+	</object>
 </objects>
