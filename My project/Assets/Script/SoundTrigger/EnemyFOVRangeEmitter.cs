@@ -14,6 +14,8 @@ public class EnemyFOVRangeEmitter : MonoBehaviour
     private float OutOfRangeTimer = 0f;
     private bool TriggeredTenseMusic = false;
 
+    [SerializeField] private GameObject TriggerGlobalVolume;
+
     private void Start()
     {
         StartCoroutine(FOVCheck());
@@ -61,6 +63,7 @@ public class EnemyFOVRangeEmitter : MonoBehaviour
             //Debug.Log("Player in loop emitter range");
         }
     }
+
     private void Update()
     {
         if (!PlayerInRange) 

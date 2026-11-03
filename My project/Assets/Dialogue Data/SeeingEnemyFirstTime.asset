@@ -13,4 +13,5 @@ MonoBehaviour:
   m_Name: SeeingEnemyFirstTime
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
+  - 'What! What is that? '
   - 'Oh hell, I must be in a nightmare. I can''t let that thing see me. '

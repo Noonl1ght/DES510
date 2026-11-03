@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: NarrativeItem#4
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - First line
-  - Second line
+  - '*Several one to two month AA chips*'
+  - 'So many. Whoever these belonged to couldn''t seem to stay sober. '
