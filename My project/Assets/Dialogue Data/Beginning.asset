@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Beginning
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
+  - 'Where am I? '
   - God, my throat is on fire and my head is killing me.
   - 'There''s something in my pocket. A letter? '
   - ' "Heath, -that night you left. - looking for you. - do to make it right. I''m
