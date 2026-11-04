@@ -14,11 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
   - '*A faded letter*'
-  - "My Dearest Son,\nI don\u2019t know where you are and that breaks my heart. I
-    can\u2019t say I blame you for leaving the way you did "
+  - "My Dearest Son,\nI don\u2019t know where you are and that breaks my heart. "
+  - "I can\u2019t say I blame you for leaving the way you did. \n                      
+    \n       "
   - "But I can\u2019t find it in me to forgive you. Lord knows I\u2019ve prayed for
     the strength to, it\u2019s just not right."
   - " What kind of son leaves his own mother? I hope that one day you\u2019ll find
     it in your heart to forgive me too. \n       "
-  - " All my love, Ellen Reeves\n                       \n       "
+  - " All my love, Ellen Reeves.\n                       \n       "
   - "She was looking for him too.\n                       \n       "
