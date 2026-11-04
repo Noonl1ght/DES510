@@ -35,7 +35,6 @@ public class DialogueScript : MonoBehaviour
     //Opens Dialogue box.
     public void ShowDialogue(DialogueObject dialogueObject)
     {
-        Debug.Log("ShowDialogue called, cooldownTimer = " + cooldownTimer);
         if (!IsOpen && cooldownTimer <= 1)
         {
             IsOpen = true;
