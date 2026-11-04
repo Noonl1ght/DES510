@@ -81,6 +81,32 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-7320610085202788722
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Ambience2D/OnAndOff
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: OnAndOff
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 1778560078
+    data2: 1000328780
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - On
+  - Off
+  Exists: 1
 --- !u!114 &-7186090252936134248
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -170,10 +196,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639293200973629414
+  lastModified: 639294014557981838
   FileSizes:
   - Name: Desktop
-    Value: 4838336
+    Value: 4853600
   Exists: 1
 --- !u!114 &-5709709770297686103
 MonoBehaviour:
@@ -491,6 +517,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-3333647058061533747
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/StopSound
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/StopSound
+  Guid:
+    Data1: -1662755242
+    Data2: 1133265523
+    Data3: 396655253
+    Data4: 756843813
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &-2686148937836131838
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -533,10 +586,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639293200973659642
+  lastModified: 639294014558011918
   FileSizes:
   - Name: Desktop
-    Value: 2642
+    Value: 2680
   Exists: 1
 --- !u!114 &-2002157289539349026
 MonoBehaviour:
@@ -692,6 +745,7 @@ MonoBehaviour:
   - {fileID: 320690558005952313}
   - {fileID: 6031254264367700269}
   - {fileID: 8088084610959145291}
+  - {fileID: -3333647058061533747}
   EditorParameters:
   - {fileID: 4859592541014490753}
   MasterBanks:
@@ -699,7 +753,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639293200973659642
+  cacheTime: 639294014558011918
   SerializableEventsDict:
   - key: event:/SFX_test_beep3D
     index: 0
@@ -759,6 +813,10 @@ MonoBehaviour:
     index: 27
   - key: event:/DLPickup
     index: 28
+  - key: event:/BeginningAmbienceLoop 2
+    index: 29
+  - key: event:/Ambience2D
+    index: 30
 --- !u!114 &61034663556406040
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -838,32 +896,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 16000
---- !u!114 &1528092157975922381
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/Ambience2D/OnAndOff
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
-  Name: OnAndOff
-  StudioPath: 
-  Min: 0
-  Max: 1
-  Default: 0
-  ID:
-    data1: 1778560078
-    data2: 1000328780
-  Type: 2
-  IsGlobal: 0
-  Labels:
-  - On
-  - Off
-  Exists: 1
 --- !u!114 &1858405772578602950
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1210,10 +1242,10 @@ MonoBehaviour:
   Is3D: 0
   IsOneShot: 0
   Parameters:
-  - {fileID: 1528092157975922381}
+  - {fileID: -7320610085202788722}
   MinDistance: 1
   MaxDistance: 20
-  Length: 39500
+  Length: 40137
 --- !u!114 &8360209543521783794
 MonoBehaviour:
   m_ObjectHideFlags: 0
