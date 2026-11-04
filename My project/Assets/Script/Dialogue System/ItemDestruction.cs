@@ -31,7 +31,6 @@ public class ItemDestruction : MonoBehaviour,IInteractable
             InRange = true;
             buttonText.SetActive(true);
             movement.Interactable = this;
-            Debug.Log("pivking");
         }
     }
 
@@ -40,7 +39,6 @@ public class ItemDestruction : MonoBehaviour,IInteractable
         if (DB.activeSelf && InRange) 
         {
             Destroy(this.gameObject);
-            Debug.Log("destroy");
         }
     }
 
