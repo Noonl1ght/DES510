@@ -6,11 +6,11 @@ public class SpaceParameterSwitch : MonoBehaviour
 {
     public EdgeCollider2D SwitchBody;
     public BoxCollider2D Player;
+    public StudioEventEmitter AmbienceLoop;
     [Range((float)0.01, (float)0.5)] public float SpaceSwitchDamper = 0.8f;
 
     [Range(0,1)] public float UpRightSpaceValue = 0f;
     [Range (0,1)] public float DownLeftSpaceValue = 0f;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     private Vector2 EnterPosition;
     private Vector2 ExitPosition;
     private float TargetSpaceValue = 0f;
@@ -36,9 +36,13 @@ public class SpaceParameterSwitch : MonoBehaviour
             if (EnterPosition.x - ExitPosition.x > 0 || EnterPosition.y - ExitPosition.y > 0)//player go from right to left/up to down
             {
                 TargetSpaceValue = DownLeftSpaceValue;
-
+                AmbienceLoop.SetParameter("OnAndOff", 0);
             }
-            else TargetSpaceValue = UpRightSpaceValue;
+            else
+            {
+                TargetSpaceValue = UpRightSpaceValue;
+                AmbienceLoop.SetParameter("OnAndOff", 1); ;
+            }
         }
     }
 
@@ -52,6 +56,7 @@ public class SpaceParameterSwitch : MonoBehaviour
                 CurrentSpaceValue = CurrentSpaceValue + SpaceSwitchDamper * (TargetSpaceValue - CurrentSpaceValue);
             }
             else CurrentSpaceValue = TargetSpaceValue;
+
         RuntimeManager.StudioSystem.setParameterByName("SpaceOpen_Closed", CurrentSpaceValue);
         }
     }

@@ -53,7 +53,7 @@
 			<destination>{134dc06f-61a9-418f-9d95-871270cbc164}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{b217f454-69f7-44eb-be82-a358683fd92a}</destination>
+			<destination>{e8345c87-e86a-4a5f-bab5-606593bae1fe}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{670598d1-98f8-4fea-82c7-b3fe0636a855}" />
@@ -71,7 +71,7 @@
 			<destination>{d667dbc6-b4f3-4187-9f24-fef8872408f3}</destination>
 		</relationship>
 		<relationship name="markers">
-			<destination>{1635b699-652b-4cf0-b3c4-abdda928e276}</destination>
+			<destination>{86b3f73b-e040-4009-84d3-07c82738c643}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{8ca6b276-8dbf-4c5d-b3ed-a1b884300c6a}">
@@ -113,7 +113,7 @@
 			<destination>{8ca6b276-8dbf-4c5d-b3ed-a1b884300c6a}</destination>
 		</relationship>
 	</object>
-	<object class="LoopRegion" id="{1635b699-652b-4cf0-b3c4-abdda928e276}">
+	<object class="LoopRegion" id="{86b3f73b-e040-4009-84d3-07c82738c643}">
 		<property name="position">
 			<value>0</value>
 		</property>

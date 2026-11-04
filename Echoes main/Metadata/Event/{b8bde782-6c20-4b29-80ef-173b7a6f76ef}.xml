@@ -165,7 +165,7 @@
 			<value>2</value>
 		</property>
 		<property name="startOffset">
-			<value>64.5</value>
+			<value>81.5</value>
 		</property>
 		<relationship name="fadeInCurve">
 			<destination>{3fbaa6d2-d573-45b7-b256-5250c01b7cc4}</destination>
@@ -231,7 +231,6 @@
 		<property name="length">
 			<value>16</value>
 		</property>
-		<property name="name" />
 		<relationship name="fadeOutCurve">
 			<destination>{8a4683d6-673c-409a-bdb1-709fc2e2bdcb}</destination>
 		</relationship>
@@ -430,7 +429,7 @@
 			<value>0</value>
 		</property>
 		<property name="curveShape">
-			<value>-1.00000048</value>
+			<value>-0.234588951</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{c57cb663-42f9-4248-b749-36cc3480265b}">
@@ -449,7 +448,7 @@
 			<value>1</value>
 		</property>
 		<property name="curveShape">
-			<value>0.309459537</value>
+			<value>0.140705079</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{912c2aac-1435-438e-a3fc-0c1bf7ab75bd}">
