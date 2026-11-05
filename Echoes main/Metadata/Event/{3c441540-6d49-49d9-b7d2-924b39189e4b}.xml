@@ -138,6 +138,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{54a268b9-3a4d-4b07-9b05-19a4ce8a67fe}">
+		<property name="volume">
+			<value>-6.5</value>
+		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -216,7 +219,17 @@
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{8d76500b-21e2-44a6-8f75-ece72b84b6ce}" />
-	<object class="SpatialiserEffect" id="{d1fe5d42-eede-4e7d-abd1-dfebb45e91e3}" />
+	<object class="SpatialiserEffect" id="{d1fe5d42-eede-4e7d-abd1-dfebb45e91e3}">
+		<property name="distanceRolloffType">
+			<value>3</value>
+		</property>
+		<property name="maximumDistance">
+			<value>6.4000001</value>
+		</property>
+		<property name="overrideRange">
+			<value>true</value>
+		</property>
+	</object>
 	<object class="AutomationPoint" id="{88e829fb-e282-4a49-b1ac-e0c1b294a693}">
 		<property name="position">
 			<value>0</value>
