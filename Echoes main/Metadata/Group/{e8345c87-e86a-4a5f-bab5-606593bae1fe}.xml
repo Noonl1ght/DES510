@@ -28,6 +28,7 @@
 		</property>
 		<relationship name="sidechains">
 			<destination>{de4322c5-c5cf-4b83-84e2-b58b9073b6fd}</destination>
+			<destination>{5ac6a941-2ab7-4bab-a906-84647f753103}</destination>
 		</relationship>
 	</object>
 </objects>
