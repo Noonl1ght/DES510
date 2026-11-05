@@ -19,6 +19,7 @@
 			<destination>{bca6d02c-a837-436b-ba98-a9259c47dd41}</destination>
 			<destination>{740f7431-e545-4db5-a087-f6664d2a446f}</destination>
 			<destination>{d4d65232-b404-4f8d-8262-0bd96ef8ba3a}</destination>
+			<destination>{5ac6a941-2ab7-4bab-a906-84647f753103}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{356b0f5e-67a6-48de-83a4-d096e5f3757d}" />
@@ -54,6 +55,7 @@
 		</relationship>
 	</object>
 	<object class="Sidechain" id="{d4d65232-b404-4f8d-8262-0bd96ef8ba3a}" />
+	<object class="Sidechain" id="{5ac6a941-2ab7-4bab-a906-84647f753103}" />
 	<object class="Automator" id="{f239d233-64b9-4dc2-be6f-36b493471012}">
 		<property name="nameOfPropertyBeingAutomated">
 			<value>highCut</value>
