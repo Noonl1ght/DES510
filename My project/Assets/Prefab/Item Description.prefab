@@ -68,8 +68,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 2d2bec277622b0e4693f053c39354a48, type: 2}
+  m_sharedMaterial: {fileID: 7980854721743514530, guid: 2d2bec277622b0e4693f053c39354a48, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -150,3 +150,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 71db866efecc58e42b1279d652c18384, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InventoryObject
+  dialogueObject: {fileID: 0}
