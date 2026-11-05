@@ -1,6 +1,8 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
+using FMODUnity;
+using System.Collections;
 
 public class Door : MonoBehaviour, IInteractable
 {
@@ -8,7 +10,9 @@ public class Door : MonoBehaviour, IInteractable
 
     [SerializeField] private GameObject buttonText;
     [SerializeField] int sceneIndex;
-
+    [SerializeField] float sceneTransitionTime = 2;
+    public StudioEventEmitter InteractSound;
+    bool HasPlayed;
     private InputAction _IAPickup;
 
     private bool InRange;
@@ -50,6 +54,17 @@ public class Door : MonoBehaviour, IInteractable
     //Referencing movment and Dialogue Script to interact with object.
     public void Interact(Movement movement)
     {
+        if (!HasPlayed && InteractSound != null)
+        {
+            InteractSound.Play();
+            HasPlayed = true;
+        }
+        StartCoroutine(WaitForEffects());
+    }
+
+    private IEnumerator WaitForEffects()
+    {
+        yield return new WaitForSeconds(sceneTransitionTime);
         SceneManager.LoadScene(sceneIndex);
     }
 }
