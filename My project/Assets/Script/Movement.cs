@@ -11,6 +11,7 @@ public class Movement : MonoBehaviour
 {
     //referencing UI dialogue box
     [SerializeField] private DialogueScript dialogueScript;
+    [SerializeField] private GameObject Inventory;
 
     //getter
     public DialogueScript DialogueScript => dialogueScript;
@@ -21,6 +22,7 @@ public class Movement : MonoBehaviour
     public static Movement Instance { get; private set; }
 
     private InputAction _IAPickup;
+    private InputAction _IAPMenu;
 
     
     Rigidbody2D rb;
@@ -52,6 +54,7 @@ public class Movement : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         animator.SetFloat("velocityY", -5);
         _IAPickup = InputSystem.actions.FindAction("Interact");
+        _IAPMenu = InputSystem.actions.FindAction("Menu");
     }
 
 
@@ -63,20 +66,40 @@ public class Movement : MonoBehaviour
             velocity = Vector2.zero;
             rb.linearVelocity = Vector2.zero;
             animator.SetFloat("speed", 0);
-            Debug.Log("Dialogue is open, player cannot move.");
             return;
 
         }
 
-        velocity = movSpeed * moveInput;
-        rb.linearVelocity = velocity;
-        UpdateAnimation();
+        if (_IAPMenu.WasPressedThisFrame())
+        {
+            if (Time.timeScale == 1)
+            {
+                Time.timeScale = 0;
+            }
+            else
+            {
+                Time.timeScale = 1;
+            }
+
+            Inventory.SetActive(!Inventory.activeSelf);
+        }
+    }
+
+    private void FixedUpdate()
+    {
+        //character can not move till dialogue is done.
+        if (dialogueScript.IsOpen)
+            return;
 
         //On interact button pressed start dialogue.
         if (_IAPickup.IsPressed())
         {
             Interactable?.Interact(movement: this);
         }
+
+        velocity = movSpeed * moveInput;
+        rb.linearVelocity = velocity;
+        UpdateAnimation();
     }
 
     public void Move(InputAction.CallbackContext inputContext)
