@@ -14,4 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
   - '*Several one to two month AA chips*'
-  - 'So many. Whoever these belonged to couldn''t seem to stay sober. '
+  - 'So many.  '
+  - 'Whoever these belonged to couldn''t seem to stay sober. '
