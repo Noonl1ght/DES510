@@ -60,15 +60,6 @@ public class Movement : MonoBehaviour
 
     private void Update()
     {
-        //character can not move till dialogue is done.
-        if (dialogueScript.IsOpen)
-        {
-            velocity = Vector2.zero;
-            rb.linearVelocity = Vector2.zero;
-            animator.SetFloat("speed", 0);
-            return;
-
-        }
 
         if (_IAPMenu.WasPressedThisFrame())
         {
@@ -89,7 +80,13 @@ public class Movement : MonoBehaviour
     {
         //character can not move till dialogue is done.
         if (dialogueScript.IsOpen)
+        {
+            velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
+            animator.SetFloat("speed", 0);
             return;
+
+        }
 
         //On interact button pressed start dialogue.
         if (_IAPickup.IsPressed())
