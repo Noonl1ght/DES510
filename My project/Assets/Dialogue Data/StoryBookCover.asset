@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
   - '*Cover of a children''s picture book* '
-  - "'The Boy and the Wolf'\n "
-  - ' It seems there is a small note at the bottom '
+  - "'The Boy and the Beast'\n "
+  - ' It seems there is a small note at the bottom. '
   - ' "Seek the truth within the missing pages." '
