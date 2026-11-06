@@ -6,12 +6,16 @@ using System.Collections;
 
 public class Door : MonoBehaviour, IInteractable
 {
+    [Header("Reference")]
+    [SerializeField] ScreenTransition screenTransition;
     [SerializeField] private GameObject DB;
-
     [SerializeField] private GameObject buttonText;
+    [SerializeField] StudioEventEmitter InteractSound;
+
+    [Header("Config")] 
     [SerializeField] int sceneIndex;
-    [SerializeField] float sceneTransitionTime = 2;
-    public StudioEventEmitter InteractSound;
+    [SerializeField] float sceneTransitionTime = 1.5f;
+    
     bool HasPlayed;
     private InputAction _IAPickup;
 
@@ -54,12 +58,17 @@ public class Door : MonoBehaviour, IInteractable
     //Referencing movment and Dialogue Script to interact with object.
     public void Interact(Movement movement)
     {
-        if (!HasPlayed && InteractSound != null)
+        if (!HasPlayed)
         {
-            InteractSound.Play();
             HasPlayed = true;
+            if (InteractSound != null)
+            {
+                InteractSound.Play();   
+            }
+            screenTransition.TransitionOut();
+            StartCoroutine(WaitForEffects());
         }
-        StartCoroutine(WaitForEffects());
+        
     }
 
     private IEnumerator WaitForEffects()
