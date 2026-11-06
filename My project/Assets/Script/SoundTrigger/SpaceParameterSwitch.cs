@@ -33,7 +33,7 @@ public class SpaceParameterSwitch : MonoBehaviour
 
             ExitPosition = Other.transform.position;
 
-            if (EnterPosition.x - ExitPosition.x > 0 || EnterPosition.y - ExitPosition.y > 0)//player go from right to left/up to down
+            if (EnterPosition.y - ExitPosition.y > 0)//player go from right to left/up to down
             {
                 TargetSpaceValue = DownLeftSpaceValue;
                 AmbienceLoop.SetParameter("OnAndOff", 0);
@@ -41,7 +41,8 @@ public class SpaceParameterSwitch : MonoBehaviour
             else
             {
                 TargetSpaceValue = UpRightSpaceValue;
-                AmbienceLoop.SetParameter("OnAndOff", 1); ;
+                AmbienceLoop.SetParameter("OnAndOff", 1);
+
             }
         }
     }
