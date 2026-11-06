@@ -11,6 +11,18 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Prototypes/PrototypeLevel1.unity
     guid: d9ceba53be217494ebd6dd63773941a7
+  - enabled: 1
+    path: Assets/Scenes/ArtTestScene/[Art Test]StartingArea.unity
+    guid: ff7f4f134aa5cbf4692953c7aaeec814
+  - enabled: 1
+    path: Assets/Scenes/ArtTestScene/[Art Test]PrototypeLevel1_2.unity
+    guid: 9827b7e144d082743a613b4ed94a5c68
+  - enabled: 1
+    path: Assets/Scenes/Prototypes/StartingArea.unity
+    guid: f2a9a9255d3238d4b81baead5ce785cf
+  - enabled: 1
+    path: Assets/Scenes/Prototypes/PrototypeLevel1_2.unity
+    guid: cf6a92ce3df873a469a263e693869207
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: bde5b0e5d19bade4bbb04186a18c785a, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
