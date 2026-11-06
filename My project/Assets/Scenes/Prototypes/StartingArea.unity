@@ -5585,6 +5585,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6429972775476034348, guid: d0409f8e456ce934db04004989ea2a64, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2094184002}
+    - targetCorrespondingSourceObject: {fileID: 6429972775476034348, guid: d0409f8e456ce934db04004989ea2a64, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2094184003}
   m_SourcePrefab: {fileID: 100100000, guid: d0409f8e456ce934db04004989ea2a64, type: 3}
 --- !u!1 &1139490925
 GameObject:
@@ -5597,6 +5600,7 @@ GameObject:
   - component: {fileID: 1139490926}
   - component: {fileID: 1139490928}
   - component: {fileID: 1139490927}
+  - component: {fileID: 1139490929}
   m_Layer: 0
   m_Name: Beginning
   m_TagString: Untagged
@@ -5679,6 +5683,37 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 38.083084, y: 2.9232674}
   m_EdgeRadius: 0
+--- !u!114 &1139490929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1139490925}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: Player
+  EventReference:
+    Guid:
+      Data1: -1662755242
+      Data2: 1133265523
+      Data3: 396655253
+      Data4: 756843813
+    Path: event:/StopSound
+  Event: 
+  EventPlayTrigger: 5
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1001 &1144762613
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -43136,7 +43171,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2004426159
 Transform:
   m_ObjectHideFlags: 0
@@ -43146,7 +43181,7 @@ Transform:
   m_GameObject: {fileID: 2004426158}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -65.03, y: -7.63, z: 0}
+  m_LocalPosition: {x: -64.87, y: -5.53, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -43243,7 +43278,7 @@ MonoBehaviour:
   screenTransition: {fileID: 1992301379}
   DB: {fileID: 1630495167}
   buttonText: {fileID: 1855341414}
-  InteractSound: {fileID: 0}
+  InteractSound: {fileID: 2094184003}
   sceneIndex: 4
   sceneTransitionTime: 1.5
 --- !u!61 &2094184002
@@ -43292,6 +43327,37 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 3.3548872, y: 1.9528793}
   m_EdgeRadius: 0
+--- !u!114 &2094184003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2094183994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -851320374
+      Data2: 1090124933
+      Data3: -857439332
+      Data4: -1490731383
+    Path: event:/FirstDoorOpen
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &2109771044
 GameObject:
   m_ObjectHideFlags: 0
@@ -43416,7 +43482,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -32.61
+      value: -28.32
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.z
