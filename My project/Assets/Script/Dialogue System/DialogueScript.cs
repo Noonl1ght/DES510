@@ -38,7 +38,6 @@ public class DialogueScript : MonoBehaviour
         if (!IsOpen && cooldownTimer <= 1)
         {
             IsOpen = true;
-            Debug.Log("Dialogue Opened");
             dialogueBox.SetActive(true);
             StartCoroutine(routine: StepThroughDialogue(dialogueObject));
         }    
@@ -60,7 +59,6 @@ public class DialogueScript : MonoBehaviour
     private void CloseDialogueBox()
     {
         IsOpen = false;
-        Debug.Log("Dialogue Closed");
         dialogueBox.SetActive(false);
         textLabel.text = string.Empty;
         cooldownTimer = cooldown;
