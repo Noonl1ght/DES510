@@ -130,7 +130,7 @@
 	<object class="MixerBusPanner" id="{138d60ec-b840-4339-bef5-f033b1353a8a}" />
 	<object class="EventSound" id="{367e98dc-7141-49d3-b0cb-c7312c51110f}">
 		<property name="length">
-			<value>17</value>
+			<value>17.5</value>
 		</property>
 		<relationship name="fadeInCurve">
 			<destination>{b9fa6b75-7b14-4378-a00f-bf3dbff84a0f}</destination>
@@ -161,7 +161,7 @@
 			<value>15.5</value>
 		</property>
 		<property name="length">
-			<value>24.137356321839079</value>
+			<value>24.637356321839079</value>
 		</property>
 		<relationship name="fadeInCurve">
 			<destination>{feef5271-2030-4ff7-ae6f-b0c889479d9f}</destination>
@@ -234,7 +234,7 @@
 	</object>
 	<object class="LoopRegion" id="{8df677a5-3582-4283-a022-4ff7412a29c8}">
 		<property name="position">
-			<value>17</value>
+			<value>17.5</value>
 		</property>
 		<property name="length">
 			<value>23</value>
@@ -276,7 +276,7 @@
 	</object>
 	<object class="TransitionRegion" id="{ccb77521-3385-4967-a3d9-4c2d33f73648}">
 		<property name="position">
-			<value>17</value>
+			<value>17.5</value>
 		</property>
 		<property name="length">
 			<value>23</value>
@@ -415,7 +415,7 @@
 	</object>
 	<object class="AutomationPoint" id="{808df885-7365-4a9f-a2b6-be7641e5425c}">
 		<property name="position">
-			<value>15</value>
+			<value>15.5</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -426,7 +426,7 @@
 	</object>
 	<object class="AutomationPoint" id="{091fa4e9-58f0-48c1-86b4-d9b8531aa0b1}">
 		<property name="position">
-			<value>17</value>
+			<value>17.5</value>
 		</property>
 		<property name="value">
 			<value>0</value>
@@ -446,7 +446,7 @@
 	</object>
 	<object class="AutomationPoint" id="{ab082972-db29-4218-aebb-b13dcbc5751a}">
 		<property name="position">
-			<value>16.5</value>
+			<value>17.5</value>
 		</property>
 		<property name="value">
 			<value>1</value>
