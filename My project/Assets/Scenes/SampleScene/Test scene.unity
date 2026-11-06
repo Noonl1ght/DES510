@@ -34971,7 +34971,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3375329678282905011, guid: fe689ea82d1f9104987f298a3cf46828, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9187266499267065995, guid: fe689ea82d1f9104987f298a3cf46828, type: 3}
       propertyPath: m_Pivot.x
@@ -35076,7 +35076,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4166354123303070674, guid: 3a8683416409e5440bf1ef86829b22dd, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5918313674257921414, guid: 3a8683416409e5440bf1ef86829b22dd, type: 3}
       propertyPath: m_Pivot.x
