@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 5918313674257921414}
   - component: {fileID: 2914975425977287763}
   - component: {fileID: 7541636653026592962}
-  - component: {fileID: 1423187118431016274}
   m_Layer: 5
   m_Name: Item Description
   m_TagString: Untagged
@@ -138,16 +137,3 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &1423187118431016274
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4166354123303070674}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 71db866efecc58e42b1279d652c18384, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InventoryObject
-  dialogueObject: {fileID: 0}

@@ -56,7 +56,6 @@ public class EnemyRoute : MonoBehaviour
             targetpoint = next;
         }
 
-        Debug.Log($"{name}: Enemy reached waypoint {wp.name}, next target is {points[targetpoint].name}");
 
         //set enemy variables
         enemy.WaitTime = wp.waitTime; //waiting time of current wp
