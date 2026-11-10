@@ -177,10 +177,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639295167858619392
+  lastModified: 639299138839327242
   FileSizes:
   - Name: Desktop
-    Value: 4866944
+    Value: 4868544
   Exists: 1
 --- !u!114 &-5709709770297686103
 MonoBehaviour:
@@ -370,6 +370,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 38000
+--- !u!114 &-4207796823878514470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambience2ndLvl
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ambience2ndLvl
+  Guid:
+    Data1: -260510299
+    Data2: 1268381748
+    Data3: 586898304
+    Data4: 651196360
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 39300
 --- !u!114 &-3583798875052960621
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -493,10 +520,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639295167858629355
+  lastModified: 639299138839339332
   FileSizes:
   - Name: Desktop
-    Value: 2780
+    Value: 2836
   Exists: 1
 --- !u!114 &-2002157289539349026
 MonoBehaviour:
@@ -578,6 +605,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-1538749473543761330
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/BeginAmbience2D
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/BeginAmbience2D
+  Guid:
+    Data1: 2090218863
+    Data2: 1317260296
+    Data3: -90686789
+    Data4: -1073804317
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 24000
 --- !u!114 &-1358738559585768031
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -704,11 +758,12 @@ MonoBehaviour:
   - {fileID: 4519551042062629294}
   - {fileID: 3776654910773916205}
   - {fileID: 320690558005952313}
-  - {fileID: 6031254264367700269}
   - {fileID: 8088084610959145291}
   - {fileID: -1358738559585768031}
   - {fileID: -8736280050519558100}
   - {fileID: -1678189286216608384}
+  - {fileID: -1538749473543761330}
+  - {fileID: -4207796823878514470}
   EditorParameters:
   - {fileID: 4859592541014490753}
   MasterBanks:
@@ -716,7 +771,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639295167858629355
+  cacheTime: 639299138839339332
   SerializableEventsDict:
   - key: event:/SFX_test_beep3D
     index: 0
@@ -776,16 +831,18 @@ MonoBehaviour:
     index: 27
   - key: event:/DLPickup
     index: 28
-  - key: event:/BeginningAmbienceLoop 2
-    index: 29
   - key: event:/Ambience2D
-    index: 30
+    index: 29
   - key: snapshot:/SmallRoom
-    index: 31
+    index: 30
   - key: event:/StopSound
-    index: 32
+    index: 31
   - key: event:/BodySee
+    index: 32
+  - key: event:/BeginAmbience2D
     index: 33
+  - key: event:/Ambience2ndLvl
+    index: 34
 --- !u!114 &61034663556406040
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1078,33 +1135,6 @@ MonoBehaviour:
   IsGlobal: 1
   Labels: []
   Exists: 1
---- !u!114 &6031254264367700269
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/BeginningAmbienceLoop 2
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/BeginningAmbienceLoop 2
-  Guid:
-    Data1: 2090218863
-    Data2: 1317260296
-    Data3: -90686789
-    Data4: -1073804317
-  Banks:
-  - {fileID: -5856015754189144188}
-  IsStream: 1
-  Is3D: 0
-  IsOneShot: 0
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 24000
 --- !u!114 &7069788396139089811
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1186,7 +1216,7 @@ MonoBehaviour:
   - {fileID: 1528092157975922381}
   MinDistance: 1
   MaxDistance: 20
-  Length: 40137
+  Length: 40500
 --- !u!114 &8360209543521783794
 MonoBehaviour:
   m_ObjectHideFlags: 0
