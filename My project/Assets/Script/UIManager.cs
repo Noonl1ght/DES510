@@ -6,6 +6,9 @@ public class UIManager : MonoBehaviour
     public GameObject activeItem;
     public TMP_Text itemDescription;
     [SerializeField] private DialogueObject itemData;
+    [SerializeField] private GameObject KeyItemInventory;
+    [SerializeField] private GameObject UnknownItemInventory;
+    [SerializeField] private GameObject TargetItem;
 
     public void OnItemPress()
     {
@@ -18,7 +21,23 @@ public class UIManager : MonoBehaviour
             itemDescription.text += text;
             itemDescription.text += "\n\n";
         }
-        //itemDescription.text = itemData.Dialogue[Random.Range(0, itemData.Dialogue.Length)];
-        activeItem.SetActive(true);
+
+        if(KeyItemInventory.activeSelf)
+        {
+            activeItem.SetActive(true);
+        }
+        else
+        {
+            activeItem.SetActive(false);
+        }
+    }
+
+    public void Update()
+    {
+        if(TargetItem == null)
+        {
+            UnknownItemInventory.SetActive(false);
+            KeyItemInventory.SetActive(true);
+        }
     }
 }
