@@ -9,9 +9,10 @@ public class EnemyPathFindingRoute : MonoBehaviour
     public GameObject route; // disable when triggered chasing
 
     [Header("Colliders")]
-    public Collider2D[] CollidersOnMap; // obstacle colliders that will be used for pathfinding
-    public Collider2D[] SelfCollider; //collider used to calculate the route points with colliders on the map
-    public BoxCollider2D MaxRange;// the maximum range of the pathfinding, the enemy will not go outside this box
+    //public Collider2D[] CollidersOnMap; // obstacle colliders that will be used for pathfinding
+    public GameObject[] CollidersOnMapRoots; // root objects that contain the obstacle colliders, used to expand the colliders on map
+    public Collider2D SelfCollider; //collider used to calculate the route points with colliders on the map
+    //public BoxCollider2D MaxRange;// the maximum range of the pathfinding, the enemy will not go outside this box. using colliders on map currently 
 
     public float ReplanInterval = 0.2f;
     public float ArriveThreshold = 0.15f;
@@ -25,33 +26,46 @@ public class EnemyPathFindingRoute : MonoBehaviour
     private List<Vector2[]> InflatedPolygons = new();
     private List<Vector2> ObstacleVerts = new();
     private List<(Vector2 a, Vector2 b)> ObstacleEdges = new();
-    private List<List<int>> VisibilityGraph = new();
+    private Dictionary<(int poly, int vert), List<(int poly, int vert)>> VisibilityGraph = new();
 
     #region // Pathfinding Map Building
-    private void Awake() // Once awake, build the visibility graph, inflate the obstacles by the enemy's collider radius
+    // Once awake: collect obstacle colliders, inflate them by the enemy radius, build obstacle edges, and build the visibility graph.
+    private void Awake()
     {
         List<Vector2[]> obstaclePolygons = new();
         AgentRadius = GetAgentRadius();
-        foreach (var col in CollidersOnMap)
-        {
-            if (col == null) continue;
-
-            Vector2[] poly = null;
-            if (col is BoxCollider2D box)
-                poly = BoxToPolygon(box);
-            //else if (col is PolygonCollider2D polyCol)
-                
-            if (poly == null) continue;
-
-            Vector2[] inflated = InflateRect(poly, AgentRadius);
-            InflatedPolygons.Add(inflated);
-            ObstacleVerts.AddRange(inflated);
-        }
+        InflateCollidersOnMap();
         BuildObstacleEdges();
+        //CleanInternalVerticesNEdges();//included in "build visibility graph ()"
         BuildVisibilityGraph();
     }
 
-    Vector2[] BoxToPolygon(BoxCollider2D box)//get the 4 corners of the box collider in world coordinates
+    //inflate the colliders
+    void InflateCollidersOnMap()
+    {
+        foreach (var root in CollidersOnMapRoots)
+        {
+            if (root == null) continue;
+
+            foreach (var col in root.GetComponentsInChildren<Collider2D>())
+            {
+                if (col == null) continue;
+
+                Vector2[] poly = null;
+                if (col is BoxCollider2D box)
+                    poly = BoxToPolygon(box);
+                // else if (col is PolygonCollider2D polyCol) { add here if support PolygonCollider2D }
+
+                if (poly == null) continue;
+
+                Vector2[] inflated = InflateRect(poly, AgentRadius);
+                InflatedPolygons.Add(inflated);
+                ObstacleVerts.AddRange(inflated);
+            }
+        }
+    }
+
+    Vector2[] BoxToPolygon(BoxCollider2D box)// get the 4 corners in world coords, counter-clockwise
     {
         Bounds b = box.bounds;
         Vector2 min = b.min;
@@ -65,19 +79,22 @@ public class EnemyPathFindingRoute : MonoBehaviour
         };
     }
 
-    float GetAgentRadius()//get the maximum radius of the enemy's colliders, used to inflate the obstacles
+    float GetAgentRadius()// get the enemy's circle collider radius, used to inflate the obstacles
     {
-        float r = 0f;
-        foreach (var c in SelfCollider)
-        {
-            if (c == null) continue;
-            var b = c.bounds;
-            r = Mathf.Max(r, Mathf.Max(b.extents.x, b.extents.y));
-        }
-        return r;
+        if (SelfCollider == null) return 0f;
+
+        if (SelfCollider is CircleCollider2D circle)
+            return circle.radius * Mathf.Max(
+                Mathf.Abs(circle.transform.lossyScale.x),
+                Mathf.Abs(circle.transform.lossyScale.y));
+
+        Debug.LogWarning("SelfCollider is not a CircleCollider2D, falling back to bounds");
+        var b = SelfCollider.bounds;
+        return Mathf.Max(b.extents.x, b.extents.y);
     }
 
-    Vector2[] InflateRect(Vector2[] rect, float radius)//inflate the rectangle by enemy collider radius, return the 4 corners of the inflated rectangle in counter-clockwise order
+    //inflate the rectangle by enemy collider radius, return the 4 corners of the inflated rectangle in counter-clockwise order
+    Vector2[] InflateRect(Vector2[] rect, float radius)
         {
             // rect: [min, (max.x,min.y), max, (min.x,max.y)]
             Vector2 min = rect[0];
@@ -92,7 +109,9 @@ public class EnemyPathFindingRoute : MonoBehaviour
             new Vector2(min.x, max.y),
         };
     }
-    void BuildObstacleEdges()//build the edges of the inflated obstacles, used for detecting if the path intersects with the obstacles, and for pathfinding
+    
+    //build the edges of the inflated obstacles, used for visibility graph detecting if the path intersects with the obstacles
+    void BuildObstacleEdges()
     {
         ObstacleEdges.Clear();
         foreach (var poly in InflatedPolygons)
@@ -103,44 +122,150 @@ public class EnemyPathFindingRoute : MonoBehaviour
         }
     }
 
+    // general point-in-polygon test using ray-casting algorithm
+    bool IsPointInPolygon(Vector2 p, Vector2[] poly)
+    {
+        bool inside = false;
+        int n = poly.Length;
+        for (int i = 0, j = n - 1; i < n; j = i++)
+        {
+            Vector2 a = poly[i];
+            Vector2 b = poly[j];
+            // ray crossing 
+            if (((a.y > p.y) != (b.y > p.y)) &&
+                (p.x < (b.x - a.x) * (p.y - a.y) / (b.y - a.y) + a.x))
+            {
+                inside = !inside;
+            }
+        }
+        return inside;
+    }
+
     void BuildVisibilityGraph()
     {
         VisibilityGraph.Clear();
+        VisibilityGraph = new Dictionary<(int poly, int vert), List<(int poly, int vert)>>();
 
         int polyCount = InflatedPolygons.Count;
 
-        // level 1: each vertex of each polygon is a node in the graph
-        // 需要全局索引 → 用 (pi, vi) 二元组做 key，或直接给每个顶点分配全局 id
-        // 这里用 Dictionary<(int,int), List<(int,int)>> 最直观
-        var graph = new Dictionary<(int poly, int vert), List<(int, int)>>();
+        // HashSet to record internal verts (polyIndex, vertIndex)
+        HashSet<(int, int)> hiddenVerts = new HashSet<(int, int)>();
 
-        for (int pi = 0; pi < polyCount; pi++)
-            for (int vi = 0; vi < InflatedPolygons[pi].Length; vi++)
-                graph[(pi, vi)] = new List<(int, int)>();
-
-        // 第二层：只在不同多边形之间配对
+        //Step 0 : record internal vertices to exclude
+        // ================= Step1: overlaping edge detection + step2：ray detection =================
         for (int pi = 0; pi < polyCount; pi++)
         {
-            for (int pj = pi + 1; pj < polyCount; pj++) // pj 从 pi+1 开始，天然跳过同组
+            for (int pj = pi + 1; pj < polyCount; pj++)
+            {
+                var polyA = InflatedPolygons[pi];
+                var polyB = InflatedPolygons[pj];
+                bool overlap = false;
+
+                // if any edge is overlaping the polygon has vertice in other polygon
+                for (int i = 0; i < polyA.Length && !overlap; i++)
+                {
+                    for (int j = 0; j < polyB.Length && !overlap; j++)
+                    {
+                        if (SegmentsIntersectStrict(polyA[i], polyA[(i + 1) % polyA.Length],
+                                                    polyB[j], polyB[(j + 1) % polyB.Length]))
+                        {
+                            overlap = true;
+                        }
+                    }
+                }
+
+                // if overlap search for the internal vertice
+                if (overlap)
+                {
+                    foreach (var vi in polyA) 
+                        if (IsPointInPolygon(vi, polyB)) hiddenVerts.Add((pi, System.Array.IndexOf(polyA, vi)));
+                    foreach (var vj in polyB) 
+                        if (IsPointInPolygon(vj, polyA)) hiddenVerts.Add((pj, System.Array.IndexOf(polyB, vj)));
+                }
+            }
+        }
+
+        // step 1 : initialize the visibility graph with empty adjacency lists (with out internal vertices)
+        for (int pi = 0; pi < polyCount; pi++)
+        {
+            for (int vi = 0; vi < InflatedPolygons[pi].Length; vi++)
+            {
+                if (!hiddenVerts.Contains((pi, vi)))
+                {
+                    VisibilityGraph[(pi, vi)] = new List<(int, int)>();
+                }
+            }
+        }
+
+        // step 2 : connect vertices in adjacency lists
+
+        // same polygon: connect consecutive vertices. Non-adjacent vertices of the same polygon are never connected
+        for (int pi = 0; pi < polyCount; pi++)
+        {
+            int n = InflatedPolygons[pi].Length;
+            for (int vi = 0; vi < n; vi++)
+            {
+                int vj = (vi + 1) % n;
+                if (VisibilityGraph.ContainsKey((pi,vi))&& VisibilityGraph.ContainsKey((pi, vj)))
+                AddUndirectedEdge((pi, vi), (pi, (vi + 1) % n));
+
+            }
+        }
+
+        // different polygon: visibility detection
+        for (int pi = 0; pi < polyCount; pi++)
+        {
+            for (int pj = pi + 1; pj < polyCount; pj++)
             {
                 var polyA = InflatedPolygons[pi];
                 var polyB = InflatedPolygons[pj];
 
-                for (int vi = 0; vi < polyA.Length; vi++)
+                for (int vi = 0; vi < polyA.Length; vi++)// for each vertex in polyA
                 {
-                    for (int vj = 0; vj < polyB.Length; vj++)
+                    if (!VisibilityGraph.ContainsKey((pi, vi))) continue;
+
+                    for (int vj = 0; vj < polyB.Length; vj++)// for each vertex in polyB
                     {
-                        if (SegmentClear(polyA[vi], polyB[vj]))
+                        if (!VisibilityGraph.ContainsKey((pj, vj))) continue;
+
+                        if (SegmentClear(polyA[vi], polyB[vj])) // if the segment between two vertices does not intersect any obstacle edges, add them to each other's adjacency list
                         {
-                            graph[(pi, vi)].Add((pj, vj));
-                            graph[(pj, vj)].Add((pi, vi));
+                            AddUndirectedEdge((pi, vi), (pj, vj));//add the reverse edge as well, since the graph is undirected
                         }
                     }
                 }
             }
         }
+    }
 
-        VisibilityGraph = graph; // 或转成更适合 A* 的结构
+    bool SegmentClear(Vector2 a, Vector2 b)
+    {
+        foreach (var (c, d) in ObstacleEdges)// check if the segment ab intersects any obstacle edge cd
+        {
+            if (SegmentsIntersectStrict(a, b, c, d))
+                return false;
+        }
+
+        return true;
+    }
+
+    bool SegmentsIntersectStrict(Vector2 p1, Vector2 p2, Vector2 q1, Vector2 q2)// check if the segments p1p2 and q1q2 intersect strictly
+    {
+        float d1 = Cross(q2 - q1, p1 - q1);
+        float d2 = Cross(q2 - q1, p2 - q1);
+        float d3 = Cross(p2 - p1, q1 - p1);
+        float d4 = Cross(p2 - p1, q2 - p1);
+
+        return ((d1 > 0f && d2 < 0f) || (d1 < 0f && d2 > 0f)) &&
+               ((d3 > 0f && d4 < 0f) || (d3 < 0f && d4 > 0f));
+    }
+
+    float Cross(Vector2 a, Vector2 b) => a.x * b.y - a.y * b.x;
+
+    void AddUndirectedEdge((int poly, int vert) a, (int poly, int vert) b)// add an undirected edge for both vertices once detection passed in the visibility graph
+    {
+        VisibilityGraph[a].Add(b);
+        VisibilityGraph[b].Add(a);
     }
 
     #endregion // Pathfinding Map Building End
@@ -189,5 +314,40 @@ public class EnemyPathFindingRoute : MonoBehaviour
     }
 
 
+    void OnDrawGizmosSelected() //visual debug for visibility graph
+    {
+        // 1. inflated polygons (cyan)
+        Gizmos.color = Color.cyan;
+        foreach (var poly in InflatedPolygons)
+        {
+            if (poly == null || poly.Length < 2) continue;
+            int n = poly.Length;
+            for (int i = 0; i < n; i++)
+                Gizmos.DrawLine(poly[i], poly[(i + 1) % n]);
+        }
 
+        // 2. obstacle edges (yellow, coincides with the outline, but drawn separately to verify ObstacleEdges)
+        Gizmos.color = Color.yellow;
+        foreach (var (a, b) in ObstacleEdges)
+            Gizmos.DrawLine(a, b);
+
+        // 3. edges of the visibility graph (red, semi-transparent for a thin line effect)
+        Gizmos.color = new Color(1f, 0f, 0f, 0.5f);
+        foreach (var kv in VisibilityGraph)
+        {
+            var (pi, vi) = kv.Key;
+            Vector2 from = InflatedPolygons[pi][vi];
+            foreach (var (pj, vj) in kv.Value)
+            {
+                Vector2 to = InflatedPolygons[pj][vj];
+                Gizmos.DrawLine(from, to);
+            }
+        }
+
+        // 4. vertices (white spheres)
+        Gizmos.color = Color.white;
+        foreach (var poly in InflatedPolygons)
+            foreach (var v in poly)
+                Gizmos.DrawSphere(v, 0.08f);
+    }
 }
