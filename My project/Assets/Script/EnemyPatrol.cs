@@ -10,13 +10,15 @@ public class EnemyPatrol : MonoBehaviour
     public float WaitTime = 0f;
     public float RotateSpeed = 0f;
     public FOV_2 fov;
-
+    public Collider2D SelfCollider;
 
     private Rigidbody2D rb;
+    private Vector2 offset;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        offset = (Vector2)SelfCollider.bounds.center - rb.position;
         NextWaypoint = transform.position;
     }
 
@@ -37,8 +39,10 @@ public class EnemyPatrol : MonoBehaviour
         fov.RotateSpeed = RotateSpeed;
 
         // Use Rigidbody2D for movement
+
+        
         Vector2 newPos = Vector2.MoveTowards(
-            rb.position, NextWaypoint, speed * Time.fixedDeltaTime);
+            rb.position, NextWaypoint-offset, speed * Time.fixedDeltaTime);
         rb.MovePosition(newPos);
     }
 }
