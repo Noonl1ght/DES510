@@ -16,6 +16,10 @@ public class SpaceParameterSwitch : MonoBehaviour
     private float TargetSpaceValue = 0f;
     private float CurrentSpaceValue = 0f;
 
+    private void Awake()
+    {
+        Player = GameObject.FindGameObjectWithTag("Player").GetComponent<BoxCollider2D>();
+    }
     void OnTriggerEnter2D(Collider2D Other)
     {
         if (Other == Player)

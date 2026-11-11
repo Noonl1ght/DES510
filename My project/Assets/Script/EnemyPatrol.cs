@@ -12,7 +12,7 @@ public class EnemyPatrol : MonoBehaviour
     public FOV_2 fov;
 
 
-
+    private Rigidbody2D rb;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -20,17 +20,25 @@ public class EnemyPatrol : MonoBehaviour
         NextWaypoint = transform.position;
     }
 
-    // Update is called once per frame
-    void Update()
+    void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+    }
+
+    void FixedUpdate() // FixedUpdate for physics-based movement
     {
         if (WaitTime >= 0)
-        { 
-            WaitTime -= Time.deltaTime;
+        {
+            WaitTime -= Time.fixedDeltaTime;
             return;
         }
+
         fov.ViewDirection = ViewDirection;
         fov.RotateSpeed = RotateSpeed;
-        transform.position = Vector2.MoveTowards(
-            transform.position, NextWaypoint, speed * Time.deltaTime);
+
+        // Use Rigidbody2D for movement
+        Vector2 newPos = Vector2.MoveTowards(
+            rb.position, NextWaypoint, speed * Time.fixedDeltaTime);
+        rb.MovePosition(newPos);
     }
 }

@@ -27,6 +27,14 @@ public class EnemyPathFindingRoute : MonoBehaviour
     private List<Vector2> ObstacleVerts = new();
     private List<(Vector2 a, Vector2 b)> ObstacleEdges = new();
     private Dictionary<(int poly, int vert), List<(int poly, int vert)>> VisibilityGraph = new();
+    private bool HasTriggeredInactive = false;
+    // get center of SelfCollider to later calculate enemy center offset and detect enemy's next waypoint arrival
+    Vector2 GetEnemyCenter()
+    {
+        if (SelfCollider != null)
+            return SelfCollider.bounds.center;
+        return enemy.transform.position;
+    }
 
     #region // Pathfinding Map Building
     // Once awake: collect obstacle colliders, inflate them by the enemy radius, build obstacle edges, and build the visibility graph.
@@ -38,6 +46,12 @@ public class EnemyPathFindingRoute : MonoBehaviour
         BuildObstacleEdges();
         //CleanInternalVerticesNEdges();//included in "build visibility graph ()"
         BuildVisibilityGraph();
+        if (!HasTriggeredInactive)
+        {
+            this.enabled = false;
+            HasTriggeredInactive = true;
+        }// unable this script by default once, enable it when needed, and automatically disable EnemyRoute script on the same object to avoid conflict.
+        //this happens after vilibility graph is built in Awake, so the pathfinding can be used immediately once enabled
     }
 
     //inflate the colliders
@@ -273,12 +287,14 @@ public class EnemyPathFindingRoute : MonoBehaviour
 
     void OnEnable() 
     {
+
         route.SetActive(false); ;
     
     }
     void Start() 
     { 
-        this.enabled = false; // unable this script by default, enable it when needed, and automatically disable EnemyRoute script on the same object to avoid conflict.
+        // unable this script by default, enable it when needed, and automatically disable EnemyRoute script on the same object to avoid conflict.
+        //this happens after vilibility graph is built in Awake, so the pathfinding can be used immediately when enabled
     }
 
     void Update()
@@ -286,7 +302,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
         if (enemy == null || target == null) return;
         if (!Initialized) { Replan(); Initialized = true; }
 
-        if (Vector2.Distance(enemy.transform.position, enemy.NextWaypoint) < ArriveThreshold)
+        if (Vector2.Distance(GetEnemyCenter(), enemy.NextWaypoint) < ArriveThreshold)//reach the next waypoint, advance to the next one
             AdvancePath();
 
         ReplanTimer -= Time.deltaTime;
@@ -297,16 +313,180 @@ public class EnemyPathFindingRoute : MonoBehaviour
 
         enemy.WaitTime = -1f;//no wait time when chasing
         enemy.RotateSpeed = RotateSpeed;
-        enemy.ViewDirection = AngleTo(target.position);
+        enemy.ViewDirection = AngleTo(enemy.NextWaypoint);
     }
 
+    #region // Pathfinding
     void Replan() 
     {
-        /* 查询路径 → 填队列 → 若当前段可保留则保留 */ 
+        Vector2 startPos = enemy.transform.position;
+        Vector2 targetPos = target.position;
+
+        if (SegmentClear(startPos, targetPos))// can directly see the target, directly chase target
+        {
+            SetPath(new List<Vector2> { startPos, targetPos });
+
+        }
+        else // can't directly see the target, need to find a path through the visibility graph
+        {
+            List<(int poly, int vert)> startNeighbors = new();
+            List<(int poly, int vert)> targetNeighbors = new();
+
+            // 1: find the visible vertices from the start and target positions
+            foreach (var ((poly, vert), neighbors) in VisibilityGraph) 
+            {
+                Vector2 vertPos = InflatedPolygons[poly][vert];
+
+                if (SegmentClear(startPos, vertPos)) startNeighbors.Add((poly, vert));
+                if (SegmentClear(targetPos, vertPos)) targetNeighbors.Add((poly, vert));
+            }
+            
+            if (startNeighbors.Count == 0 || targetNeighbors.Count == 0)
+            {
+                Debug.LogWarning("No visible neighbors for start or target, cannot find path.");
+                SetPath(new List<Vector2> { targetPos });
+                return;
+            }
+
+            // 2: A* search on the visibility graph
+            var pathIndices = AStar(startNeighbors, targetNeighbors, startPos, targetPos);
+
+            if (pathIndices == null || pathIndices.Count == 0)//no path found, fallback to direct path
+            {
+                SetPath(new List<Vector2> { targetPos });
+                return;
+            }
+
+            // 3: convert the points index found by A* into a Vector2 path
+            List<Vector2> finalPath = new List<Vector2>();
+
+            foreach (var node in pathIndices)// add all the vertices found by A* to the final path
+            {
+                finalPath.Add(InflatedPolygons[node.poly][node.vert]);
+            }
+            
+            finalPath.Add(targetPos);
+            SetPath(finalPath);
+        }
     }
+
+    List<(int poly, int vert)> AStar(
+    List<(int poly, int vert)> startNodes,// the visible vertices ([poly, vert]) from the start position
+    List<(int poly, int vert)> endNodes,// the visible vertices ([poly, vert]) from the target position
+    Vector2 startPos,
+    Vector2 targetPos)
+    {
+        var openSet = new HashSet<(int, int)>(startNodes);
+        var cameFrom = new Dictionary<(int, int), (int, int)>();
+
+        // gScore: the actual distance from the start node to this node
+        var gScore = new Dictionary<(int, int), float>();
+        // fScore: gScore + the heuristic distance to the end node (estimated)
+        var fScore = new Dictionary<(int, int), float>();
+
+        foreach (var node in startNodes)
+        {
+            Vector2 nodePos = InflatedPolygons[node.poly][node.vert];
+            gScore[node] = Vector2.Distance(startPos, nodePos);
+            fScore[node] = gScore[node] + Heuristic(node, endNodes, targetPos);
+        }
+
+        while (openSet.Count > 0)
+        {
+            // find the node with the lowest fScore (can be optimized with a priority queue, but direct iteration is fast enough at this scale)
+            (int, int) current = default;
+            float lowestF = float.MaxValue;
+            foreach (var node in openSet)
+            {
+                float f = fScore.ContainsKey(node) ? fScore[node] : float.MaxValue;
+                if (f < lowestF) { lowestF = f; current = node; }
+            }
+
+            // if the current node is a neighbor of the end node and can see the end node, we have found the path
+            if (endNodes.Contains(current))
+            {
+                Vector2 currentPos = InflatedPolygons[current.Item1][current.Item2];
+                if (SegmentClear(currentPos, targetPos))
+                {
+                    // reverse the path from the end node to the start node using cameFrom
+                    List<(int, int)> path = new List<(int, int)>();
+                    var curr = current;
+                    while (cameFrom.ContainsKey(curr))
+                    {
+                        path.Add(curr);
+                        curr = cameFrom[curr];
+                    }
+                    path.Reverse();
+                    return path;
+                }
+            }
+
+            openSet.Remove(current);
+
+            // iterate over all neighbors
+            foreach (var neighbor in VisibilityGraph[current])
+            {
+                Vector2 curPos = InflatedPolygons[current.Item1][current.Item2];
+                Vector2 nbrPos = InflatedPolygons[neighbor.poly][neighbor.vert];
+
+                float tentativeG = gScore[current] + Vector2.Distance(curPos, nbrPos);
+
+                if (!gScore.ContainsKey(neighbor) || tentativeG < gScore[neighbor])
+                {
+                    cameFrom[neighbor] = current;
+                    gScore[neighbor] = tentativeG;
+                    fScore[neighbor] = tentativeG + Heuristic(neighbor, endNodes, targetPos);
+
+                    if (!openSet.Contains(neighbor)) openSet.Add(neighbor);
+                }
+            }
+        }
+        return null; // no path found
+    }
+
+    // helper function: estimate the heuristic distance from a node to the target (distance to the nearest end neighbor + distance from the end neighbor to the target)
+    float Heuristic((int, int) node, List<(int, int)> endNodes, Vector2 targetPos)
+    {
+        Vector2 nodePos = InflatedPolygons[node.Item1][node.Item2];
+        float minDist = float.MaxValue;
+        foreach (var end in endNodes)
+        {
+            Vector2 endPos = InflatedPolygons[end.Item1][end.Item2];
+            float dist = Vector2.Distance(nodePos, endPos) + Vector2.Distance(endPos, targetPos);
+            if (dist < minDist) minDist = dist;
+        }
+        return minDist;
+    }
+
+    void SetPath(List<Vector2> newPath)
+    {
+        pathQueue.Clear();
+        foreach (var p in newPath)
+        {
+            pathQueue.Enqueue(p);
+        }
+
+        if (pathQueue.Count > 0)
+        {
+            Vector2 offset = (Vector2)enemy.transform.position - GetEnemyCenter();
+            enemy.NextWaypoint = pathQueue.Dequeue() - offset;// set the next waypoint to the first point in the path immediately
+        }
+    }
+    #endregion // Pathfinding End
+
     void AdvancePath() 
     {
-        /* 出队或重规划 */ 
+        // if the enemy has reached the next waypoint, advance to the next one in the queue
+        if (pathQueue.Count > 0)
+        {
+            Vector2 offset = (Vector2)enemy.transform.position - GetEnemyCenter();
+            enemy.NextWaypoint = pathQueue.Dequeue() - offset;
+        }
+        else
+        {
+            //immediately replan if the path queue is empty to directly chase the target
+            ReplanTimer = 0f;
+        }
     }
     float AngleTo(Vector2 p) 
     { 
@@ -332,7 +512,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
             Gizmos.DrawLine(a, b);
 
         // 3. edges of the visibility graph (red, semi-transparent for a thin line effect)
-        Gizmos.color = new Color(1f, 0f, 0f, 0.5f);
+        Gizmos.color = new Color(1f, 0f, 0f, 0.1f);
         foreach (var kv in VisibilityGraph)
         {
             var (pi, vi) = kv.Key;
@@ -349,5 +529,15 @@ public class EnemyPathFindingRoute : MonoBehaviour
         foreach (var poly in InflatedPolygons)
             foreach (var v in poly)
                 Gizmos.DrawSphere(v, 0.08f);
+
+        // 5. path queue (green spheres and lines)
+        Gizmos.color = Color.green;
+        Vector2 prev = GetEnemyCenter();
+        foreach (var p in pathQueue)
+        {
+            Gizmos.DrawSphere(p, 0.1f);
+            Gizmos.DrawLine(prev, p);
+            prev = p;
+        }
     }
 }
