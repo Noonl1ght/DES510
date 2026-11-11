@@ -319,19 +319,31 @@ public class EnemyPathFindingRoute : MonoBehaviour
     #region // Pathfinding
     void Replan() 
     {
-        Vector2 startPos = enemy.transform.position;
+        Vector2 startPos = GetEnemyCenter();
         Vector2 targetPos = target.position;
+        Debug.Log($"[Replan] startInside={IsPointInAnyInflated(startPos)} targetInside={IsPointInAnyInflated(targetPos)}");
 
         if (SegmentClear(startPos, targetPos))// can directly see the target, directly chase target
         {
             SetPath(new List<Vector2> { startPos, targetPos });
+            Debug.Log("can direct see player");
 
         }
         else // can't directly see the target, need to find a path through the visibility graph
         {
             List<(int poly, int vert)> startNeighbors = new();
             List<(int poly, int vert)> targetNeighbors = new();
-
+            //======start target pos debug======
+            int visStart = 0, visTarget = 0;
+            foreach (var ((poly, vert), _) in VisibilityGraph)
+            {
+                Vector2 vp = InflatedPolygons[poly][vert];
+                if (SegmentClear(startPos, vp)) visStart++;
+                if (SegmentClear(targetPos, vp)) visTarget++;
+            }
+            Debug.Log($"[Replan] poly={InflatedPolygons.Count} edges={ObstacleEdges.Count} " +
+          $"graphVerts={VisibilityGraph.Count} visStart={visStart} visTarget={visTarget}");
+            //======
             // 1: find the visible vertices from the start and target positions
             foreach (var ((poly, vert), neighbors) in VisibilityGraph) 
             {
@@ -353,6 +365,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
 
             if (pathIndices == null || pathIndices.Count == 0)//no path found, fallback to direct path
             {
+                Debug.LogWarning("No path found, fall back to direct path");
                 SetPath(new List<Vector2> { targetPos });
                 return;
             }
@@ -367,9 +380,15 @@ public class EnemyPathFindingRoute : MonoBehaviour
             
             finalPath.Add(targetPos);
             SetPath(finalPath);
+
         }
     }
-
+    bool IsPointInAnyInflated(Vector2 p)
+    {
+        foreach (var poly in InflatedPolygons)
+            if (IsPointInPolygon(p, poly)) return true;
+        return false;
+    }
     List<(int poly, int vert)> AStar(
     List<(int poly, int vert)> startNodes,// the visible vertices ([poly, vert]) from the start position
     List<(int poly, int vert)> endNodes,// the visible vertices ([poly, vert]) from the target position
@@ -406,6 +425,10 @@ public class EnemyPathFindingRoute : MonoBehaviour
             if (endNodes.Contains(current))
             {
                 Vector2 currentPos = InflatedPolygons[current.Item1][current.Item2];
+                //===
+                bool clear = SegmentClear(currentPos, targetPos);
+                Debug.Log($"[A*] endNode reached current={current} clear={clear} currentPos={currentPos} targetPos={targetPos}");
+                //===
                 if (SegmentClear(currentPos, targetPos))
                 {
                     // reverse the path from the end node to the start node using cameFrom
@@ -416,6 +439,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
                         path.Add(curr);
                         curr = cameFrom[curr];
                     }
+                    path.Add(curr);//
                     path.Reverse();
                     return path;
                 }
@@ -441,6 +465,9 @@ public class EnemyPathFindingRoute : MonoBehaviour
                 }
             }
         }
+        //=========
+        Debug.Log("!!openSet.Count <= 0!! A* returning null!");
+        //=========
         return null; // no path found
     }
 
@@ -468,8 +495,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
 
         if (pathQueue.Count > 0)
         {
-            Vector2 offset = (Vector2)enemy.transform.position - GetEnemyCenter();
-            enemy.NextWaypoint = pathQueue.Dequeue() - offset;// set the next waypoint to the first point in the path immediately
+            enemy.NextWaypoint = pathQueue.Dequeue();// set the next waypoint to the first point in the path immediately
         }
     }
     #endregion // Pathfinding End
@@ -479,8 +505,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
         // if the enemy has reached the next waypoint, advance to the next one in the queue
         if (pathQueue.Count > 0)
         {
-            Vector2 offset = (Vector2)enemy.transform.position - GetEnemyCenter();
-            enemy.NextWaypoint = pathQueue.Dequeue() - offset;
+            enemy.NextWaypoint = pathQueue.Dequeue();
         }
         else
         {
@@ -488,9 +513,11 @@ public class EnemyPathFindingRoute : MonoBehaviour
             ReplanTimer = 0f;
         }
     }
-    float AngleTo(Vector2 p) 
-    { 
-        return Mathf.Atan2(p.y - enemy.transform.position.y, p.x - enemy.transform.position.x) * Mathf.Rad2Deg;
+    float AngleTo(Vector2 p)
+    {
+        Vector2 c = GetEnemyCenter();
+        Vector2 d = p - c;
+        return Mathf.Atan2(d.x, d.y) * Mathf.Rad2Deg;
     }
 
 
@@ -533,6 +560,12 @@ public class EnemyPathFindingRoute : MonoBehaviour
         // 5. path queue (green spheres and lines)
         Gizmos.color = Color.green;
         Vector2 prev = GetEnemyCenter();
+        if (enemy != null)
+        {
+            Gizmos.DrawSphere(enemy.NextWaypoint, 0.12f);
+            Gizmos.DrawLine(prev, enemy.NextWaypoint);
+            prev = enemy.NextWaypoint;
+        }
         foreach (var p in pathQueue)
         {
             Gizmos.DrawSphere(p, 0.1f);

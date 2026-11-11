@@ -429,6 +429,7 @@ MonoBehaviour:
   WaitTime: 0
   RotateSpeed: 0
   fov: {fileID: 8441892064288006664}
+  SelfCollider: {fileID: 3575875143435722522}
 --- !u!50 &7495939125740291121
 Rigidbody2D:
   serializedVersion: 5
