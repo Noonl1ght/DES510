@@ -479,7 +479,8 @@ public class EnemyPathFindingRoute : MonoBehaviour
         // if the enemy has reached the next waypoint, advance to the next one in the queue
         if (pathQueue.Count > 0)
         {
-            enemy.NextWaypoint = pathQueue.Dequeue();
+            Vector2 offset = (Vector2)enemy.transform.position - GetEnemyCenter();
+            enemy.NextWaypoint = pathQueue.Dequeue() - offset;
         }
         else
         {
@@ -511,7 +512,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
             Gizmos.DrawLine(a, b);
 
         // 3. edges of the visibility graph (red, semi-transparent for a thin line effect)
-        Gizmos.color = new Color(1f, 0f, 0f, 0.5f);
+        Gizmos.color = new Color(1f, 0f, 0f, 0.1f);
         foreach (var kv in VisibilityGraph)
         {
             var (pi, vi) = kv.Key;
@@ -528,5 +529,15 @@ public class EnemyPathFindingRoute : MonoBehaviour
         foreach (var poly in InflatedPolygons)
             foreach (var v in poly)
                 Gizmos.DrawSphere(v, 0.08f);
+
+        // 5. path queue (green spheres and lines)
+        Gizmos.color = Color.green;
+        Vector2 prev = GetEnemyCenter();
+        foreach (var p in pathQueue)
+        {
+            Gizmos.DrawSphere(p, 0.1f);
+            Gizmos.DrawLine(prev, p);
+            prev = p;
+        }
     }
 }
