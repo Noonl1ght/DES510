@@ -284,13 +284,27 @@
                 "m_Node": {
                     "m_Id": "eb821fb2693a42348473df415c50bf02"
                 },
-                "m_SlotId": 7
+                "m_SlotId": 0
             },
             "m_InputSlot": {
                 "m_Node": {
                     "m_Id": "7f4bb29838f141f4aaaad080dbba9812"
                 },
                 "m_SlotId": 2
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "eb821fb2693a42348473df415c50bf02"
+                },
+                "m_SlotId": 7
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "fa96fbd9a36144f4863f733c27b0f79b"
+                },
+                "m_SlotId": 0
             }
         },
         {
