@@ -19,6 +19,7 @@ public class CameraMovement : MonoBehaviour
 
     void Awake()
     {
+        target = GameObject.FindGameObjectWithTag("Player").transform;
         cam = GetComponent<Camera>();
         fixedZ = transform.position.z;
     }
