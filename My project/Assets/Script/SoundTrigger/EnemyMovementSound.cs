@@ -30,12 +30,10 @@ public class EnemyMovementSound : MonoBehaviour
             if (Moving) 
             {
                 EnemyMove.Play(); 
-                Debug.Log("Enemy is moving play");
             }
             else 
             {
                 EnemyMove.SetParameter("Scanning1", 1);
-                Debug.Log("Enemy is moving play stop");
             }
             ;
         }
@@ -47,12 +45,10 @@ public class EnemyMovementSound : MonoBehaviour
             if (Rotating) 
             {
                 EnemyRotate.Play();
-                Debug.Log("Enemy is rotating play");
             }
             else 
             {
                 EnemyRotate.Stop();
-                Debug.Log("Enemy is rotating play stop");
             }
             ;
         }
