@@ -177,7 +177,7 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639299889737946000
+  lastModified: 639299993177600830
   FileSizes:
   - Name: Desktop
     Value: 4874016
@@ -520,7 +520,7 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639299889737976323
+  lastModified: 639299993177644966
   FileSizes:
   - Name: Desktop
     Value: 2872
@@ -764,7 +764,7 @@ MonoBehaviour:
   - {fileID: -1678189286216608384}
   - {fileID: -1538749473543761330}
   - {fileID: -4207796823878514470}
-  - {fileID: 530559073648234885}
+  - {fileID: 2573244645051057744}
   EditorParameters:
   - {fileID: 4859592541014490753}
   MasterBanks:
@@ -772,7 +772,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639299889737976323
+  cacheTime: 639299993177644966
   SerializableEventsDict:
   - key: event:/SFX_test_beep3D
     index: 0
@@ -844,6 +844,8 @@ MonoBehaviour:
     index: 33
   - key: event:/Ambience2ndLvl
     index: 34
+  - key: event:/SeeBody
+    index: 35
 --- !u!114 &61034663556406040
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1003,6 +1005,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 349
+--- !u!114 &2573244645051057744
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SeeBody
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SeeBody
+  Guid:
+    Data1: -1692028623
+    Data2: 1327202025
+    Data3: 1337987230
+    Data4: 1806620043
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1127
 --- !u!114 &3702205292451244864
 MonoBehaviour:
   m_ObjectHideFlags: 0

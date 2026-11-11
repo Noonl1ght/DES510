@@ -20,7 +20,7 @@ public class EnemyResetPlayer : MonoBehaviour
     private float RespawnTimer = 0f; //Timer to count down to respawn
     void Start()
     {
-
+        Player = GameObject.FindGameObjectWithTag("Player");
         playerCollider = Player.GetComponent<Collider2D>();
     }
 

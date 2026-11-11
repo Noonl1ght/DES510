@@ -6,6 +6,11 @@ public class SoundtrackLoopEmitter : MonoBehaviour
     public FMODUnity.StudioEventEmitter LoopEmitter;
     public GameObject Player;
     public Collider2D collider;
+
+    private void Awake()
+    {
+        Player = GameObject.FindGameObjectWithTag("Player");
+    }
     private void Update()
     {
         if (Player != null)

@@ -17,6 +17,11 @@ public class InteractionSound : MonoBehaviour
     public GameObject DB;
     private bool HasPlayed = false;
 
+    private void Awake()
+    {
+        Player = GameObject.FindGameObjectWithTag("Player");
+    }
+
     // Update is called once per frame
     void Update()
     {
