@@ -38,7 +38,7 @@
 			<value>99</value>
 		</property>
 		<relationship name="modulators">
-			<destination>{97c8fed7-4713-4fbc-a59c-fae1a9531cef}</destination>
+			<destination>{824bca72-86df-400c-ae40-622db9b74ec6}</destination>
 		</relationship>
 	</object>
 	<object class="MarkerTrack" id="{ebfb4e45-0550-4ff4-aa82-adbad3ce99d7}" />
@@ -131,27 +131,24 @@
 			<destination>{e8345c87-e86a-4a5f-bab5-606593bae1fe}</destination>
 		</relationship>
 	</object>
-	<object class="ADSRModulator" id="{97c8fed7-4713-4fbc-a59c-fae1a9531cef}">
+	<object class="ADSRModulator" id="{824bca72-86df-400c-ae40-622db9b74ec6}">
 		<property name="nameOfPropertyBeingModulated">
 			<value>snapshotIntensity</value>
 		</property>
 		<property name="attackTime">
-			<value>371.79483</value>
+			<value>641.025635</value>
 		</property>
 		<property name="peakValue">
-			<value>96.6666641</value>
-		</property>
-		<property name="decayTime">
-			<value>2211.53882</value>
+			<value>100</value>
 		</property>
 		<property name="sustainValue">
-			<value>96.6666641</value>
+			<value>100</value>
 		</property>
 		<property name="releaseTime">
-			<value>641.025574</value>
+			<value>551.282104</value>
 		</property>
 		<property name="finalValue">
-			<value>6.66666698</value>
+			<value>1.11111116</value>
 		</property>
 	</object>
 </objects>
