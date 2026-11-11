@@ -177,10 +177,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639299889737946000
+  lastModified: 639300076907083394
   FileSizes:
   - Name: Desktop
-    Value: 4874016
+    Value: 4882144
   Exists: 1
 --- !u!114 &-5709709770297686103
 MonoBehaviour:
@@ -520,10 +520,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639299889737976323
+  lastModified: 639300076907118544
   FileSizes:
   - Name: Desktop
-    Value: 2872
+    Value: 2954
   Exists: 1
 --- !u!114 &-2002157289539349026
 MonoBehaviour:
@@ -713,6 +713,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-90197807462367370
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SpeakBeep
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SpeakBeep
+  Guid:
+    Data1: -1046314847
+    Data2: 1281895721
+    Data3: 345334915
+    Data4: -195125823
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -765,6 +792,8 @@ MonoBehaviour:
   - {fileID: -1538749473543761330}
   - {fileID: -4207796823878514470}
   - {fileID: 530559073648234885}
+  - {fileID: -90197807462367370}
+  - {fileID: 15104663343027099}
   EditorParameters:
   - {fileID: 4859592541014490753}
   MasterBanks:
@@ -772,7 +801,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639299889737976323
+  cacheTime: 639300076907118544
   SerializableEventsDict:
   - key: event:/SFX_test_beep3D
     index: 0
@@ -844,6 +873,39 @@ MonoBehaviour:
     index: 33
   - key: event:/Ambience2ndLvl
     index: 34
+  - key: event:/SeeBody
+    index: 35
+  - key: event:/SpeakBeep
+    index: 36
+  - key: event:/SpeakBeep 2
+    index: 37
+--- !u!114 &15104663343027099
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SpeakBeep 2
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SpeakBeep 2
+  Guid:
+    Data1: -1090387275
+    Data2: 1330015157
+    Data3: 1384930968
+    Data4: 915448123
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 570
 --- !u!114 &61034663556406040
 MonoBehaviour:
   m_ObjectHideFlags: 0
