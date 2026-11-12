@@ -13,6 +13,4 @@ MonoBehaviour:
   m_Name: hasKey
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - MOOOOOOO MF
-  id: 
-  icon: {fileID: 0}
+  - Strange its gone
