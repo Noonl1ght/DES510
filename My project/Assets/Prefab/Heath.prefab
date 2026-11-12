@@ -4887,6 +4887,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movement
   dialogueScript: {fileID: 0}
+  Inventory: {fileID: 0}
   animator: {fileID: 4271516024014355190}
   movSpeed: 3
 --- !u!50 &1529208980115109083
@@ -5075,6 +5076,10 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 88afd077-ee8c-4eb8-9dcd-5f412ef60827
+    m_ActionName: 'Player/Menu[/Keyboard/x]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
