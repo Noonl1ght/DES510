@@ -16,4 +16,7 @@ MonoBehaviour:
   - '*A family photo*'
   - ' ''Ellen, Heath, Morgan 1973'''
   - ' ''Heath''s first day working with Papa'''
-  - Must be Heath as a kid. These people...why do I feel so uneasy?
+  - 'Must be Heath as a kid. '
+  - These people...why do I feel so uneasy?
+  id: 
+  icon: {fileID: 0}

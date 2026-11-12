@@ -40,6 +40,7 @@ public class FOV_2 : MonoBehaviour
     private void Awake()
     {
         ViewDirectionCurrent = ViewDirection;
+        playerRef = GameObject.FindGameObjectWithTag("Player");
     }
 
     void Start()
