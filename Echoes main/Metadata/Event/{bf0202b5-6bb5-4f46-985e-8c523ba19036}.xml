@@ -98,11 +98,14 @@
 	<object class="MixerBusPanner" id="{16b703c2-e235-4550-9b40-d8563c63f69b}" />
 	<object class="SingleSound" id="{2bfc4d42-5436-4e4c-a099-4c81321d02af}">
 		<property name="length">
-			<value>0.19</value>
+			<value>0.16</value>
 		</property>
-		<property name="startOffset">
-			<value>9</value>
+		<property name="pitch">
+			<value>-0.800000012</value>
 		</property>
+		<relationship name="modulators">
+			<destination>{3db94852-36e9-476c-9e59-679b1f59ff33}</destination>
+		</relationship>
 		<relationship name="fadeInCurve">
 			<destination>{d6e4a709-dc9c-4193-b319-699dadfb953e}</destination>
 		</relationship>
@@ -134,6 +137,14 @@
 	</object>
 	<object class="MixerBusPanner" id="{13e62658-5726-4e29-8fe5-e1ee6b98b55b}" />
 	<object class="MixerBusFader" id="{6c42a9bc-bd04-402f-8d6f-d693b78c7e82}" />
+	<object class="RandomizerModulator" id="{3db94852-36e9-476c-9e59-679b1f59ff33}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>pitch</value>
+		</property>
+		<property name="amount">
+			<value>3.5</value>
+		</property>
+	</object>
 	<object class="FadeCurve" id="{d6e4a709-dc9c-4193-b319-699dadfb953e}">
 		<relationship name="startPoint">
 			<destination>{6b6811ad-26dc-4e66-982e-c1f4f87be21b}</destination>
@@ -152,6 +163,7 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{98003b8c-4274-40ac-af0b-e60b5f052ead}">
 		<relationship name="effects">
+			<destination>{fb6824ec-d769-4424-af7a-1a8e5e42d9d0}</destination>
 			<destination>{6f5a0f2a-00f4-4f87-b7b6-5e51442369d1}</destination>
 		</relationship>
 	</object>
@@ -170,7 +182,7 @@
 	</object>
 	<object class="AutomationPoint" id="{d70a392a-cbb0-4f28-af08-53036449c578}">
 		<property name="position">
-			<value>0.02</value>
+			<value>0</value>
 		</property>
 		<property name="value">
 			<value>1</value>
@@ -189,10 +201,30 @@
 	</object>
 	<object class="AutomationPoint" id="{610dea80-453b-483a-b24c-bad835a2a50c}">
 		<property name="position">
-			<value>0.19</value>
+			<value>0.16</value>
 		</property>
 		<property name="value">
 			<value>0</value>
+		</property>
+	</object>
+	<object class="ThreeEQEffect" id="{fb6824ec-d769-4424-af7a-1a8e5e42d9d0}">
+		<property name="wetDryEnabled">
+			<value>true</value>
+		</property>
+		<property name="wetMix">
+			<value>93.5</value>
+		</property>
+		<property name="lowGain">
+			<value>-8.5</value>
+		</property>
+		<property name="midGain">
+			<value>-13</value>
+		</property>
+		<property name="highGain">
+			<value>-17</value>
+		</property>
+		<property name="highCrossover">
+			<value>1200</value>
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{6f5a0f2a-00f4-4f87-b7b6-5e51442369d1}" />
