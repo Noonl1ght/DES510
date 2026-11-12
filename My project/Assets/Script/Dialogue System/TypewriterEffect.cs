@@ -3,6 +3,7 @@ using System.Collections;
 using TMPro;
 using FMODUnity;
 using System.Runtime.CompilerServices;
+using Unity.VisualScripting;
 
 public class TypeWriterEffect : MonoBehaviour
 {
@@ -13,6 +14,7 @@ public class TypeWriterEffect : MonoBehaviour
     //[SerializeField] int beepSpacing = 6;
     [Range(1,12)]
     [SerializeField] private int freqLevel = 3;
+    
 
 
     void Start()
@@ -26,10 +28,11 @@ public class TypeWriterEffect : MonoBehaviour
 
         if (charIndex % freqLevel == 0)
         {
-            beepSpeech.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+            //beepSpeech.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
             //beepSpeech.release();
-
+            
             beepSpeech.start();
+            
             Debug.Log("Beep start, char index :" + charIndex);
 
         }
