@@ -5,8 +5,6 @@ using UnityEngine.Rendering.Universal;
 
 public class FOV_2 : MonoBehaviour
 {
-
-
     [Header("Layers")]
     public LayerMask targetlayer;
     public LayerMask wallLayers;
@@ -26,7 +24,7 @@ public class FOV_2 : MonoBehaviour
     public int segments = 30;                          // curve segments
     public Color fovColor = new Color(1f, 1f, 0f, 0.6f);
     public float lineWidth = 0.05f;
-    public bool CanSeePlayer{ get; private set; }
+    public bool CanSeePlayer { get; private set; }
     private LineRenderer lr;
     [SerializeField] private Light2D viewLight;   //2D light for the FOV
 
@@ -36,11 +34,19 @@ public class FOV_2 : MonoBehaviour
     [SerializeField] private Sprite rightSprite;
     [SerializeField] private Sprite leftSprite;
 
+    [Header("Origin")]
+    public Collider2D Origin;//shadow origin, used to get the origin position for the FOV
+    private Vector2 OriginPosition;
 
     private void Awake()
     {
         ViewDirectionCurrent = ViewDirection;
         playerRef = GameObject.FindGameObjectWithTag("Player");
+
+        if (Origin != null)
+            OriginPosition = Origin.bounds.center;
+        else
+            Debug.LogError($"{name}: Origin collider not assigned!", this);
     }
 
     void Start()
@@ -49,7 +55,7 @@ public class FOV_2 : MonoBehaviour
 
         // initialize LineRenderer
         lr = GetComponent<LineRenderer>();
-        lr.useWorldSpace = false;                      // local location
+        lr.useWorldSpace = false;                   // local location
         lr.loop = false;
         lr.startWidth = lineWidth;
         lr.endWidth = lineWidth;
@@ -216,7 +222,11 @@ public class FOV_2 : MonoBehaviour
             if (playerRef == null) return;
         }
 
-        Vector2 origin = transform.position;
+        if (Origin != null)
+            OriginPosition = Origin.bounds.center;// update origin position in case the origin object moves
+        else
+            Debug.LogError($"{name}: Origin collider not assigned!", this);
+        Vector2 origin = OriginPosition;
         Vector2 toPlayer = (Vector2)playerRef.transform.position - origin;
 
         // 1. distance

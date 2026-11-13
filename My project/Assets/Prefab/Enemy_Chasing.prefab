@@ -249,6 +249,7 @@ MonoBehaviour:
   downSprite: {fileID: 4297021068285538412, guid: 3368e0871b2460b49a964741de06722e, type: 3}
   rightSprite: {fileID: -4822100387520896182, guid: 3368e0871b2460b49a964741de06722e, type: 3}
   leftSprite: {fileID: -3686595338050563978, guid: 3368e0871b2460b49a964741de06722e, type: 3}
+  Origin: {fileID: 3996326284139358835}
 --- !u!61 &4387293819392321271
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -256,7 +257,7 @@ BoxCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2603810494720810360}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -283,7 +284,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.019803107, y: -0.23810482}
+  m_Offset: {x: 0.011787653, y: -0.8679549}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.2}
@@ -293,7 +294,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.6237421, y: 0.63104737}
+  m_Size: {x: 0.49549425, y: 0.320212}
   m_EdgeRadius: 0
 --- !u!50 &830669109780872318
 Rigidbody2D:
@@ -339,7 +340,7 @@ MonoBehaviour:
   RespawnPoint: {fileID: 0}
   RespawnTime: 1
   Camera: {fileID: 0}
-  enemyCollider: {fileID: 0}
+  enemyCollider: {fileID: 3996326284139358835}
   EnemyResetSound: {fileID: 5774364342960536752}
   EnemySeenSound: {fileID: 8329989664040525320}
   linePrefab: {fileID: 2507293941731514376}
