@@ -524,6 +524,7 @@ MonoBehaviour:
   WaitTime: 0
   RotateSpeed: 0
   fov: {fileID: 8420399497238169935}
+  SelfCollider: {fileID: 3996326284139358835}
 --- !u!1 &7713311185851356126
 GameObject:
   m_ObjectHideFlags: 0

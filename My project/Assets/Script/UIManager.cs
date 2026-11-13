@@ -21,15 +21,6 @@ public class UIManager : MonoBehaviour
             itemDescription.text += text;
             itemDescription.text += "\n\n";
         }
-
-        if(KeyItemInventory.activeSelf)
-        {
-            activeItem.SetActive(true);
-        }
-        else
-        {
-            activeItem.SetActive(false);
-        }
     }
 
     public void Update()
@@ -38,6 +29,7 @@ public class UIManager : MonoBehaviour
         {
             UnknownItemInventory.SetActive(false);
             KeyItemInventory.SetActive(true);
+            activeItem.SetActive(true);
         }
     }
 }

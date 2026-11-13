@@ -5,7 +5,7 @@ using System;
 public class EnemyPathFindingRoute : MonoBehaviour
 {
     public EnemyPatrol enemy;
-    public Transform target;//player
+    [SerializeField]private Transform target;//player
     public GameObject route; // disable when triggered chasing
 
     [Header("Colliders")]
@@ -28,6 +28,8 @@ public class EnemyPathFindingRoute : MonoBehaviour
     private List<(Vector2 a, Vector2 b)> ObstacleEdges = new();
     private Dictionary<(int poly, int vert), List<(int poly, int vert)>> VisibilityGraph = new();
     private bool HasTriggeredInactive = false;
+    private Transform targetclear;// if the target is inside the inflated obstacles, use a shadow target outside the obstacles to chase
+    [SerializeField] private float TargetPushEpsilon = 0.1f; // the distance to push the target outside the inflated obstacles
     // get center of SelfCollider to later calculate enemy center offset and detect enemy's next waypoint arrival
     Vector2 GetEnemyCenter()
     {
@@ -40,6 +42,8 @@ public class EnemyPathFindingRoute : MonoBehaviour
     // Once awake: collect obstacle colliders, inflate them by the enemy radius, build obstacle edges, and build the visibility graph.
     private void Awake()
     {
+        target = GameObject.FindGameObjectWithTag("Player")?.transform;
+        targetclear = target;
         List<Vector2[]> obstaclePolygons = new();
         AgentRadius = GetAgentRadius();
         InflateCollidersOnMap();
@@ -319,19 +323,33 @@ public class EnemyPathFindingRoute : MonoBehaviour
     #region // Pathfinding
     void Replan() 
     {
-        Vector2 startPos = enemy.transform.position;
-        Vector2 targetPos = target.position;
+        UpdateTargetClear();//get the targetclear position, if the target is inside the inflated obstacles, use a shadow target outside the obstacles to chase
+
+        Vector2 startPos = GetEnemyCenter();
+        Vector2 targetPos = targetclear.position;
+        Debug.Log($"[Replan] startInside={IsPointInAnyInflated(startPos)} targetInside={IsPointInAnyInflated(targetPos)}");
 
         if (SegmentClear(startPos, targetPos))// can directly see the target, directly chase target
         {
             SetPath(new List<Vector2> { startPos, targetPos });
+            Debug.Log("can direct see player");
 
         }
         else // can't directly see the target, need to find a path through the visibility graph
         {
             List<(int poly, int vert)> startNeighbors = new();
             List<(int poly, int vert)> targetNeighbors = new();
-
+            //======start target pos debug======
+            int visStart = 0, visTarget = 0;
+            foreach (var ((poly, vert), _) in VisibilityGraph)
+            {
+                Vector2 vp = InflatedPolygons[poly][vert];
+                if (SegmentClear(startPos, vp)) visStart++;
+                if (SegmentClear(targetPos, vp)) visTarget++;
+            }
+            Debug.Log($"[Replan] poly={InflatedPolygons.Count} edges={ObstacleEdges.Count} " +
+          $"graphVerts={VisibilityGraph.Count} visStart={visStart} visTarget={visTarget}");
+            //======
             // 1: find the visible vertices from the start and target positions
             foreach (var ((poly, vert), neighbors) in VisibilityGraph) 
             {
@@ -353,6 +371,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
 
             if (pathIndices == null || pathIndices.Count == 0)//no path found, fallback to direct path
             {
+                Debug.LogWarning("No path found, fall back to direct path");
                 SetPath(new List<Vector2> { targetPos });
                 return;
             }
@@ -367,9 +386,71 @@ public class EnemyPathFindingRoute : MonoBehaviour
             
             finalPath.Add(targetPos);
             SetPath(finalPath);
+
         }
     }
+    //check if the target is inside any inflated obstacles, if so, find a shadow target outside the obstacles to chase
+    void UpdateTargetClear() 
+    {
+        Vector2 realTarget = target.position;
+        // target not inside any inflated obstacles, use the real target
+        if (!IsPointInAnyInflated(realTarget))
+        {
+            targetclear.position = realTarget;
+            return;
+        }
 
+
+        else if (IsPointInAnyInflated(realTarget))
+        {
+            // 8 directions
+            Vector2[] dirs =
+            {
+            Vector2.right, Vector2.left, Vector2.up, Vector2.down,
+            new Vector2(1, 1).normalized, new Vector2(-1, 1).normalized,
+            new Vector2(1, -1).normalized, new Vector2(-1, -1).normalized,
+            };
+
+            float bestDist = float.MaxValue;
+            bool found = false;
+            Vector2 best = Vector2.zero;
+
+            // probe step: small enough to not overshoot thin exits
+            float probeStep = TargetPushEpsilon * 0.5f;   // or a dedicated public field
+            float probeMax = TargetPushEpsilon * 20f;    // or a dedicated public field
+
+            foreach (var dir in dirs)
+            {
+                for (float d = probeStep; d <= probeMax; d += probeStep)
+                {
+                    Vector2 p = realTarget + dir * d;
+                    if (!IsPointInAnyInflated(p))//find the first safe point outside all inflated polygons
+                    {
+                        // p is the first safe point outside all inflated polygons; push a bit further
+                        Vector2 pushed = p + dir * TargetPushEpsilon;
+                        if (!IsPointInAnyInflated(pushed)) p = pushed;
+
+                        if (d < bestDist) { bestDist = d; best = p; found = true; }
+                        break; // this direction found its exit, move on
+                    }
+                }
+            }
+
+            if (!found) // if no valid projection found, fallback to the real target. should never happen if the inflated obstacles are properly constructed
+            {
+                Debug.LogError("[TargetClear] projection failed, fallback to real target");
+                targetclear.position = realTarget;
+                return;
+            }
+            targetclear.position = best;
+        }
+    }
+    bool IsPointInAnyInflated(Vector2 p)
+    {
+        foreach (var poly in InflatedPolygons)
+            if (IsPointInPolygon(p, poly)) return true;
+        return false;
+    }
     List<(int poly, int vert)> AStar(
     List<(int poly, int vert)> startNodes,// the visible vertices ([poly, vert]) from the start position
     List<(int poly, int vert)> endNodes,// the visible vertices ([poly, vert]) from the target position
@@ -406,6 +487,10 @@ public class EnemyPathFindingRoute : MonoBehaviour
             if (endNodes.Contains(current))
             {
                 Vector2 currentPos = InflatedPolygons[current.Item1][current.Item2];
+                //===
+                bool clear = SegmentClear(currentPos, targetPos);
+                Debug.Log($"[A*] endNode reached current={current} clear={clear} currentPos={currentPos} targetPos={targetPos}");
+                //===
                 if (SegmentClear(currentPos, targetPos))
                 {
                     // reverse the path from the end node to the start node using cameFrom
@@ -416,6 +501,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
                         path.Add(curr);
                         curr = cameFrom[curr];
                     }
+                    path.Add(curr);//
                     path.Reverse();
                     return path;
                 }
@@ -441,6 +527,9 @@ public class EnemyPathFindingRoute : MonoBehaviour
                 }
             }
         }
+        //=========
+        Debug.Log("!!openSet.Count <= 0!! A* returning null!");
+        //=========
         return null; // no path found
     }
 
@@ -468,8 +557,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
 
         if (pathQueue.Count > 0)
         {
-            Vector2 offset = (Vector2)enemy.transform.position - GetEnemyCenter();
-            enemy.NextWaypoint = pathQueue.Dequeue() - offset;// set the next waypoint to the first point in the path immediately
+            enemy.NextWaypoint = pathQueue.Dequeue();// set the next waypoint to the first point in the path immediately
         }
     }
     #endregion // Pathfinding End
@@ -487,9 +575,11 @@ public class EnemyPathFindingRoute : MonoBehaviour
             ReplanTimer = 0f;
         }
     }
-    float AngleTo(Vector2 p) 
-    { 
-        return Mathf.Atan2(p.y - enemy.transform.position.y, p.x - enemy.transform.position.x) * Mathf.Rad2Deg;
+    float AngleTo(Vector2 p)
+    {
+        Vector2 c = GetEnemyCenter();
+        Vector2 d = p - c;
+        return Mathf.Atan2(d.x, d.y) * Mathf.Rad2Deg;
     }
 
 
@@ -511,7 +601,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
             Gizmos.DrawLine(a, b);
 
         // 3. edges of the visibility graph (red, semi-transparent for a thin line effect)
-        Gizmos.color = new Color(1f, 0f, 0f, 0.5f);
+        Gizmos.color = new Color(1f, 0f, 0f, 0.1f);
         foreach (var kv in VisibilityGraph)
         {
             var (pi, vi) = kv.Key;
@@ -528,5 +618,26 @@ public class EnemyPathFindingRoute : MonoBehaviour
         foreach (var poly in InflatedPolygons)
             foreach (var v in poly)
                 Gizmos.DrawSphere(v, 0.08f);
+
+        // 5. path queue (green spheres and lines)
+        Gizmos.color = Color.green;
+        Vector2 prev = GetEnemyCenter();
+        if (enemy != null)
+        {
+            Gizmos.DrawSphere(enemy.NextWaypoint, 0.12f);
+            Gizmos.DrawLine(prev, enemy.NextWaypoint);
+            prev = enemy.NextWaypoint;
+        }
+        foreach (var p in pathQueue)
+        {
+            Gizmos.DrawSphere(p, 0.1f);
+            Gizmos.DrawLine(prev, p);
+            prev = p;
+        }
+
+        // 6. targetclear (blue sphere)
+        Gizmos.color = Color.blue;
+        if (targetclear != null)
+            Gizmos.DrawSphere(targetclear.position, 0.15f);
     }
 }
