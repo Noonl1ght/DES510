@@ -13,4 +13,6 @@ MonoBehaviour:
   m_Name: hasKey
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - Strange its gone
+  - "*A half rotted cow head*\t"
+  - "*A torn page from a picture book rests in the creature's mouth*\t"
+  - "I should be able to read it now. \t"
