@@ -18,10 +18,13 @@ public class EnemyResetPlayer : MonoBehaviour
     private LineRenderer currentLine;
     private float ResetTimer = 0f; // Timer to prevent immediate re-reset
     private float RespawnTimer = 0f; //Timer to count down to respawn
+    private ScreenTransition transition;
     void Start()
     {
+        transition = Object.FindAnyObjectByType<ScreenTransition>();
         Player = GameObject.FindGameObjectWithTag("Player");
         playerCollider = Player.GetComponent<Collider2D>();
+        
     }
 
 
@@ -35,6 +38,12 @@ public class EnemyResetPlayer : MonoBehaviour
         }
         if (RespawnTimer > 0)
         {
+            var PlayerMovement = Player.GetComponent<Movement>();
+            var PlayerRB = Player.GetComponent<Rigidbody2D>();
+            var PlayerAnimator = Player.GetComponentInChildren<Animator>();
+            PlayerMovement.enabled = false; // Disable player movement while respawning
+            PlayerRB.linearVelocity = Vector2.zero; // Stop player movement immediately
+            PlayerAnimator.SetFloat("speed", 0f); // Reset animator velocity
             RespawnTimer -= Time.deltaTime;
             if (RespawnTimer <= 0)
             {
@@ -42,12 +51,15 @@ public class EnemyResetPlayer : MonoBehaviour
                 EnemyResetSound.Play();
                 Camera.target = Player.transform;
                 RespawnTimer = 0;
+                PlayerMovement.enabled = true;
+                transition.TransitionIn();
             }
         }
 
     }
     void ResetPlayer()
     {
+        transition.TransitionOut();
         ResetTimer = (float)(RespawnTime + 0.2);
         RespawnTimer = RespawnTime;
         Camera.target = enemyCollider.transform;
