@@ -13,7 +13,6 @@ MonoBehaviour:
   m_Name: noKey
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - A grotesque cow-plant... thing?
-  - I feel like it's missing something.
-  id: 
-  icon: {fileID: 0}
+  - "*A half rotted cow head*\t\n"
+  - '*A torn page from a picture book rests in the creature''s mouth*'
+  - 'It''s been ripped in half. '
