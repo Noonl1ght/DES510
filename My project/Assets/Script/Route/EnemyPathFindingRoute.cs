@@ -224,9 +224,11 @@ public class EnemyPathFindingRoute : MonoBehaviour
             for (int vi = 0; vi < n; vi++)
             {
                 int vj = (vi + 1) % n;
-                if (VisibilityGraph.ContainsKey((pi,vi))&& VisibilityGraph.ContainsKey((pi, vj)))
-                AddUndirectedEdge((pi, vi), (pi, (vi + 1) % n));
-
+                if (VisibilityGraph.ContainsKey((pi, vi)) && VisibilityGraph.ContainsKey((pi, vj)))
+                {
+                    if (SegmentClear(InflatedPolygons[pi][vi], InflatedPolygons[pi][vj]))// if the edge between two consecutive vertices does not intersect any other obstacle edges
+                        AddUndirectedEdge((pi, vi), (pi, (vi + 1) % n));
+                }
             }
         }
 
