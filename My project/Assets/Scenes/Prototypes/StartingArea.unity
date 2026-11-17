@@ -630,11 +630,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3221617635676471718, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
   m_PrefabInstance: {fileID: 2134150399}
   m_PrefabAsset: {fileID: 0}
---- !u!61 &25752503 stripped
-BoxCollider2D:
-  m_CorrespondingSourceObject: {fileID: 663130320537550881, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
-  m_PrefabInstance: {fileID: 2134150399}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &25752506 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
@@ -3398,13 +3393,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 665396552}
   serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -62.95, y: 1.22, z: 0}
+  m_LocalRotation: {x: -0, y: 0.008727774, z: -0, w: 0.9999619}
+  m_LocalPosition: {x: -62.95, y: 1.2200003, z: 0}
   m_LocalScale: {x: 41.54321, y: 31.405235, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1812846683}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 1, z: 0}
 --- !u!114 &665396554
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -17233,7 +17228,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 665396553}
-  - {fileID: 2004426159}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1820794215
@@ -45265,100 +45259,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 90c9ef02cf26d9143b53390e41ccc8a9, type: 3}
---- !u!1 &2004426158
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2004426159}
-  - component: {fileID: 2004426161}
-  - component: {fileID: 2004426160}
-  m_Layer: 0
-  m_Name: SpaceSwitch
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2004426159
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2004426158}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -64.87, y: -5.53, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 1812846683}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2004426160
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2004426158}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e79be0c29de0ffd418d7acb882b62ec2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  SwitchBody: {fileID: 2004426161}
-  Player: {fileID: 25752503}
-  AmbienceLoop: {fileID: 665396554}
-  SpaceSwitchDamper: 0.05
-  UpRightSpaceValue: 0.955
-  DownLeftSpaceValue: 0
---- !u!68 &2004426161
-EdgeCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2004426158}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_EdgeRadius: 0
-  m_Points:
-  - {x: 3.9711924, y: 4.569516}
-  - {x: -0.99730587, y: 4.5708914}
-  m_AdjacentStartPoint: {x: 0, y: 0}
-  m_AdjacentEndPoint: {x: 0, y: 0}
-  m_UseAdjacentStartPoint: 0
-  m_UseAdjacentEndPoint: 0
 --- !u!4 &2010869259 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3212058154849007092, guid: a6b45f887df7c9e47a470ce0fa752f8d, type: 3}
