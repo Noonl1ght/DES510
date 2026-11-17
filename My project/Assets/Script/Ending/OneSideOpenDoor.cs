@@ -6,6 +6,7 @@ public class OneSideOpenDoor : MonoBehaviour
     [SerializeField] private float OpenTime = 1f;
     private float OpenTimer;
     private ScreenTransition transition;
+    private bool hasopened = false;// Flag to ensure the door opens only once
     void Start()
     {
         transition = Object.FindAnyObjectByType<ScreenTransition>();
@@ -28,10 +29,11 @@ public class OneSideOpenDoor : MonoBehaviour
     }
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && !hasopened)
         {
             transition.TransitionOut();
             OpenTimer = OpenTime;
+            hasopened = true;
             return;
         }
         Debug.LogError("Non-player object entered the trigger.");

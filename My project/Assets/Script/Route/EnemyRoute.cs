@@ -23,7 +23,8 @@ public class EnemyRoute : MonoBehaviour
             }
         }
     }
-    void Start()
+
+    void OnEnable()
     {
         if (enemy == null || points.Count == 0) //no enemy set to this route or no waypoints
         {
@@ -33,9 +34,11 @@ public class EnemyRoute : MonoBehaviour
         }
 
         enemy.transform.position = points[0].transform.position; // move enemy to the first waypoint
+        Debug.Log($"{name}: enemy and waypoints initialized");
         enemy.WaitTime = points[0].waitTime; //set enemy variable - wait time
         enemy.NextWaypoint = points[targetpoint].transform.position; //set enemy variable - next waypoint
     }
+
 
     public void OnReach(WayPointWithConnections wp) //wp is the waypoint that the enemy has reached, this function is called by the waypoint when the enemy reaches it
     {
