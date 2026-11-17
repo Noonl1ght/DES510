@@ -7515,23 +7515,23 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4816377983299136407, guid: f9253a9838339664baf54ec62bbc66cc, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.0303519
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 4816377983299136407, guid: f9253a9838339664baf54ec62bbc66cc, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.0303519
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 4816377983299136407, guid: f9253a9838339664baf54ec62bbc66cc, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1.0303519
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 4816377983299136407, guid: f9253a9838339664baf54ec62bbc66cc, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.21848233
+      value: 0.01
       objectReference: {fileID: 0}
     - target: {fileID: 4816377983299136407, guid: f9253a9838339664baf54ec62bbc66cc, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.26814026
+      value: -0.02
       objectReference: {fileID: 0}
     - target: {fileID: 4816377983299136407, guid: f9253a9838339664baf54ec62bbc66cc, type: 3}
       propertyPath: m_LocalPosition.z
@@ -11568,9 +11568,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1563456103}
   - component: {fileID: 1563456102}
-  - component: {fileID: 1563456101}
   - component: {fileID: 1563456100}
-  - component: {fileID: 1563456099}
   - component: {fileID: 1563456098}
   - component: {fileID: 1563456097}
   - component: {fileID: 1563456096}
@@ -11659,18 +11657,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
---- !u!114 &1563456099
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1563456095}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dd857340284fc624ab6f768a68196a9e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!61 &1563456100
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -11678,7 +11664,7 @@ BoxCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1563456095}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -11717,18 +11703,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.3885102, y: 1.5687683}
   m_EdgeRadius: 0
---- !u!114 &1563456101
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1563456095}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 189f01ff9da04864e93bedb3aafffefa, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!212 &1563456102
 SpriteRenderer:
   serializedVersion: 3
@@ -11737,7 +11711,7 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1563456095}
-  m_Enabled: 1
+  m_Enabled: 0
   m_CastShadows: 0
   m_ReceiveShadows: 0
   m_DynamicOccludee: 1
@@ -45290,7 +45264,7 @@ MonoBehaviour:
   DB: {fileID: 1630495167}
   buttonText: {fileID: 1855341414}
   InteractSound: {fileID: 2094184003}
-  sceneIndex: 4
+  sceneIndex: 1
   sceneTransitionTime: 1.5
 --- !u!61 &2094184002
 BoxCollider2D:
@@ -45493,7 +45467,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -28.32
+      value: -30.98
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.z
