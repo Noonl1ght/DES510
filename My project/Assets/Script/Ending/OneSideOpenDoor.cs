@@ -2,22 +2,39 @@ using UnityEngine;
 
 public class OneSideOpenDoor : MonoBehaviour
 {
-    public GameObject Door;
-
+    public GameObject[] Door;
+    [SerializeField] private float OpenTime = 1f;
+    private float OpenTimer;
+    private ScreenTransition transition;
     void Start()
     {
-        
+        transition = Object.FindAnyObjectByType<ScreenTransition>();
     }
 
-    void Update()
+    void FixedUpdate()
     {
-        
+        if (OpenTimer > 0)
+        {
+            OpenTimer -= Time.deltaTime;
+            if (OpenTimer <= 0)
+            {
+                foreach(GameObject door in Door)
+                {
+                    door.SetActive(false);
+                }
+                transition.TransitionIn();
+            }
+        }
     }
-    private void OnTriggerEnter(UnityEngine.Collider other)
+    private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Player"))
         {
-            Destroy(Door);
+            transition.TransitionOut();
+            OpenTimer = OpenTime;
+            return;
         }
+        Debug.LogError("Non-player object entered the trigger.");
     }
+
 }
