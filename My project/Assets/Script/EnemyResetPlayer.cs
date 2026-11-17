@@ -12,7 +12,6 @@ public class EnemyResetPlayer : MonoBehaviour
     private Collider2D playerCollider;
     public FMODUnity.StudioEventEmitter EnemyResetSound;
     public FMODUnity.StudioEventEmitter EnemySeenSound;
-    public event System.Action OnPlayerRespawned;
     [Header("Line Settings")]
     public LineRenderer linePrefab;
     public float lineDuration = 0.6f; // Duration for which the line will be visible
@@ -54,7 +53,6 @@ public class EnemyResetPlayer : MonoBehaviour
                 RespawnTimer = 0;
                 PlayerMovement.enabled = true;
                 transition.TransitionIn();
-                OnPlayerRespawned?.Invoke();
             }
         }
 
