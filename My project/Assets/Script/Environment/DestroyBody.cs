@@ -1,4 +1,5 @@
 using UnityEngine;
+using FMODUnity; 
 
 public class DestroyBody : MonoBehaviour
 {
@@ -17,6 +18,7 @@ public class DestroyBody : MonoBehaviour
         {
             blood.gameObject.SetActive(true);
             body.gameObject.SetActive(true);
+            FMODUnity.RuntimeManager.PlayOneShot("event:/BodyDrag");
 
             this.gameObject.SetActive(false);
         }
