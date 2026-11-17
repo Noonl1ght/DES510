@@ -5,7 +5,7 @@ using System;
 public class SpaceParameterSwitch : MonoBehaviour
 {
     public EdgeCollider2D SwitchBody;
-    public BoxCollider2D Player;
+    public CapsuleCollider2D Player;
     public StudioEventEmitter AmbienceLoop;
     [Range((float)0.01, (float)0.5)] public float SpaceSwitchDamper = 0.8f;
 
@@ -15,16 +15,19 @@ public class SpaceParameterSwitch : MonoBehaviour
     private Vector2 ExitPosition;
     private float TargetSpaceValue = 0f;
     private float CurrentSpaceValue = 0f;
+    
 
     private void Awake()
     {
-        Player = GameObject.FindGameObjectWithTag("Player").GetComponent<BoxCollider2D>();
+        Player = GameObject.FindGameObjectWithTag("Player").GetComponent<CapsuleCollider2D>();
+     
+
     }
     void OnTriggerEnter2D(Collider2D Other)
     {
         if (Other == Player)
         {
-
+            
             EnterPosition = Other.transform.position;
 
         }

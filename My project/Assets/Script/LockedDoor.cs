@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using FMODUnity;
 
 public class LockedDoor : MonoBehaviour,IInteractable
 {
@@ -61,7 +62,9 @@ public class LockedDoor : MonoBehaviour,IInteractable
     {
         if (Key == null)
         {
+            FMODUnity.RuntimeManager.PlayOneShot("event:/cowSeeSquish");
             movement.DialogueScript.ShowDialogue(hasKeyDialogueObject);
+            
         }
         else
         {
