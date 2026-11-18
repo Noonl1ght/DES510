@@ -20,7 +20,8 @@ public class HiddenAreaCover : MonoBehaviour
         if(collision.gameObject == playerRef)
         {
             animator.SetTrigger("FadeOut");
-            childAreaCover.HideOutside();
+            if(childAreaCover != null)
+                childAreaCover.HideOutside();
         }
     }
 
@@ -29,7 +30,8 @@ public class HiddenAreaCover : MonoBehaviour
         if (collision.gameObject == playerRef)
         {
             animator.SetTrigger("FadeIn");
-            childAreaCover.ShowOutside();
+            if(childAreaCover != null)
+                childAreaCover.ShowOutside();
         }
     }
 

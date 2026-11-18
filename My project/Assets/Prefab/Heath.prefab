@@ -4891,6 +4891,7 @@ MonoBehaviour:
   Inventory: {fileID: 0}
   animator: {fileID: 4271516024014355190}
   movSpeed: 3
+  startingDirection: 0
 --- !u!50 &1529208980115109083
 Rigidbody2D:
   serializedVersion: 5
@@ -5154,7 +5155,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a45ebc979fc0aae498f58c4c51177daf, type: 2}
+  - {fileID: 2100000, guid: b1512ad4ce14f7642899d02f3bbf7152, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
