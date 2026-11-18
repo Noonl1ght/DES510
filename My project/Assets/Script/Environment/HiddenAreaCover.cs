@@ -1,14 +1,18 @@
+using NUnit.Framework;
 using UnityEngine;
+using System.Collections.Generic;
 
-public class HIddenAreaCover : MonoBehaviour
+public class HiddenAreaCover : MonoBehaviour
 {
     GameObject playerRef;
     Animator animator;
+    ChildAreaCover childAreaCover;
 
     private void Start()
     {
         playerRef = GameObject.FindGameObjectWithTag("Player");
         animator = GetComponent<Animator>();
+        childAreaCover = GetComponentInChildren<ChildAreaCover>();
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -16,6 +20,8 @@ public class HIddenAreaCover : MonoBehaviour
         if(collision.gameObject == playerRef)
         {
             animator.SetTrigger("FadeOut");
+            if(childAreaCover != null)
+                childAreaCover.HideOutside();
         }
     }
 
@@ -24,6 +30,8 @@ public class HIddenAreaCover : MonoBehaviour
         if (collision.gameObject == playerRef)
         {
             animator.SetTrigger("FadeIn");
+            if(childAreaCover != null)
+                childAreaCover.ShowOutside();
         }
     }
 

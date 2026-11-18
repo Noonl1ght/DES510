@@ -113,12 +113,9 @@ public class Movement : MonoBehaviour
 
         if (velocity.x != 0 || velocity.y != 0)
         {
-
             animator.SetFloat("velocityX", velocity.x);
             animator.SetFloat("velocityY", velocity.y);
             animator.SetFloat("speed", speed);
-
-            //Debug.Log(velocity.x + ", " + velocity.y + ", " + speed);
         }
         else
         {
@@ -144,7 +141,7 @@ public class Movement : MonoBehaviour
         transform.position = saveObject.position;
     }*/
 
-    //This switches player idle direction at the start of the area to face the direction they're heading
+    //This switches player idle direction at the start of the area to face the direction they should be heading
     void SetPlayerStartingDirection()
     {
         switch (startingDirection)
