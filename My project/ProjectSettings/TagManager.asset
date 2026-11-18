@@ -6,6 +6,7 @@ TagManager:
   tags:
   - items
   - UI
+  - FinalGateGroup
   layers:
   - Default
   - TransparentFX
