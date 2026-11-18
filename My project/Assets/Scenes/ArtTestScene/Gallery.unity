@@ -19167,6 +19167,7 @@ MonoBehaviour:
   Inventory: {fileID: 0}
   animator: {fileID: 1303755426}
   movSpeed: 3
+  startingDirection: 1
 --- !u!4 &1600089091
 Transform:
   m_ObjectHideFlags: 0
@@ -34880,7 +34881,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1428727272850872317, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1434380328386510609, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
       propertyPath: m_LocalScale.x
@@ -34896,11 +34897,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1434380328386510609, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.93
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1434380328386510609, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -26.33
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1434380328386510609, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
       propertyPath: m_LocalPosition.z
@@ -34921,6 +34922,14 @@ PrefabInstance:
     - target: {fileID: 1434380328386510609, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
       propertyPath: m_LocalRotation.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1434380328386510609, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 5.67
+      objectReference: {fileID: 0}
+    - target: {fileID: 1434380328386510609, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -26.29
       objectReference: {fileID: 0}
     - target: {fileID: 1434380328386510609, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
