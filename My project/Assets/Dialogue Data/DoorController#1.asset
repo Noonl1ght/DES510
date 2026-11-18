@@ -13,4 +13,7 @@ MonoBehaviour:
   m_Name: DoorController#1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
+  - ' ''How does the past weigh on the present when you already know how your story
+    ends?'''
+  - My story? The pages...
   - '*The door has opened*'
