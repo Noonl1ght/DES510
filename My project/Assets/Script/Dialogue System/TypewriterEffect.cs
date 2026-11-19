@@ -33,7 +33,7 @@ public class TypeWriterEffect : MonoBehaviour
             
             beepSpeech.start();
             
-            Debug.Log("Beep start, char index :" + charIndex);
+            //Debug.Log("Beep start, char index :" + charIndex);
 
         }
     }

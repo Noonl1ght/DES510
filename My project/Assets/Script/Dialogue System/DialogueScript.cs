@@ -29,7 +29,7 @@ public class DialogueScript : MonoBehaviour
         //Checking if string is empty, if dialogue box is closed and to use the typerwriter effect.
         textLabel.text = string.Empty;
         typeWriterEffect = GetComponent<TypeWriterEffect>();
-        CloseDialogueBox();
+        CloseDialogueBox(null);
     }
 
     //Opens Dialogue box.
@@ -52,16 +52,18 @@ public class DialogueScript : MonoBehaviour
             yield return new WaitUntil(() => _IAPickup.IsPressed());
 
         }
-        CloseDialogueBox();
+        CloseDialogueBox(dialogueObject);
     }
 
     //Closes Dialogue Box.
-    private void CloseDialogueBox()
+    private void CloseDialogueBox(DialogueObject dialogueObject)
     {
         IsOpen = false;
         dialogueBox.SetActive(false);
         textLabel.text = string.Empty;
         cooldownTimer = cooldown;
+
+        GameEventsManager.instance.dialogueEvents.FinishedDialogue(dialogueObject);
     }
 
     // Update is called once per frame
