@@ -13,4 +13,5 @@ MonoBehaviour:
   m_Name: ScaleDialogue
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - My story? The pages...
+  - ' Uburden myself? '
+  - The pages...

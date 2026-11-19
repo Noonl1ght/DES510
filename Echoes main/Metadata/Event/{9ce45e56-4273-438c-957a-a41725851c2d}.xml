@@ -72,6 +72,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{1ce4307c-6651-4020-b5d1-0a280eecaff8}">
+		<relationship name="modulators">
+			<destination>{ab87d461-e820-46e8-a5c6-c64b80b35971}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{758ce1e7-41c4-45de-bdfa-209bf9f54a55}</destination>
 		</relationship>
@@ -93,6 +96,14 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{105308f1-7f0a-4ca4-ace4-bdc815c55cac}" />
+	<object class="RandomizerModulator" id="{ab87d461-e820-46e8-a5c6-c64b80b35971}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="amount">
+			<value>1</value>
+		</property>
+	</object>
 	<object class="MixerBusEffectChain" id="{758ce1e7-41c4-45de-bdfa-209bf9f54a55}">
 		<relationship name="effects">
 			<destination>{00ce6836-1d32-46a1-a96b-19d49f660718}</destination>

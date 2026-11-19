@@ -147,10 +147,13 @@
 	<object class="MixerBusFader" id="{e400bce0-50bc-423a-b4d3-c484865fdff1}" />
 	<object class="ThreeEQEffect" id="{2d19b17b-4862-4037-ba08-65ad895c6d3e}">
 		<property name="midGain">
-			<value>-14</value>
+			<value>-8</value>
 		</property>
 		<property name="highGain">
-			<value>-13.5</value>
+			<value>-7.5</value>
+		</property>
+		<property name="lowCrossover">
+			<value>800</value>
 		</property>
 		<property name="highCrossover">
 			<value>60</value>
