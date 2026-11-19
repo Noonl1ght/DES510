@@ -13,4 +13,9 @@ MonoBehaviour:
   m_Name: MachineRoom
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - Seems the controller is in there
+  - 'What is that?
+
+'
+  - 'I feel drawn to it.
+
+'

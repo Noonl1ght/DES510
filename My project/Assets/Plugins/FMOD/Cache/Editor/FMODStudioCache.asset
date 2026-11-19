@@ -204,7 +204,7 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639306951802271004
+  lastModified: 639306963599858846
   FileSizes:
   - Name: Desktop
     Value: 5508576
@@ -834,7 +834,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639306951802341369
+  cacheTime: 639306963599858846
   SerializableEventsDict:
   - key: event:/SFX_test_beep3D
     index: 0
