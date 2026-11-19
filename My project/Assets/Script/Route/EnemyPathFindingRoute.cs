@@ -329,12 +329,12 @@ public class EnemyPathFindingRoute : MonoBehaviour
 
         Vector2 startPos = GetEnemyCenter();
         Vector2 targetPos = targetclear.position;
-        Debug.Log($"[Replan] startInside={IsPointInAnyInflated(startPos)} targetInside={IsPointInAnyInflated(targetPos)}");
+        //Debug.Log($"[Replan] startInside={IsPointInAnyInflated(startPos)} targetInside={IsPointInAnyInflated(targetPos)}");
 
         if (SegmentClear(startPos, targetPos))// can directly see the target, directly chase target
         {
             SetPath(new List<Vector2> { startPos, targetPos });
-            Debug.Log("can direct see player");
+            //Debug.Log("can direct see player");
 
         }
         else // can't directly see the target, need to find a path through the visibility graph
@@ -349,8 +349,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
                 if (SegmentClear(startPos, vp)) visStart++;
                 if (SegmentClear(targetPos, vp)) visTarget++;
             }
-            Debug.Log($"[Replan] poly={InflatedPolygons.Count} edges={ObstacleEdges.Count} " +
-          $"graphVerts={VisibilityGraph.Count} visStart={visStart} visTarget={visTarget}");
+            //Debug.Log($"[Replan] poly={InflatedPolygons.Count} edges={ObstacleEdges.Count} " + $"graphVerts={VisibilityGraph.Count} visStart={visStart} visTarget={visTarget}");
             //======
             // 1: find the visible vertices from the start and target positions
             foreach (var ((poly, vert), neighbors) in VisibilityGraph) 
@@ -491,7 +490,7 @@ public class EnemyPathFindingRoute : MonoBehaviour
                 Vector2 currentPos = InflatedPolygons[current.Item1][current.Item2];
                 //===
                 bool clear = SegmentClear(currentPos, targetPos);
-                Debug.Log($"[A*] endNode reached current={current} clear={clear} currentPos={currentPos} targetPos={targetPos}");
+                //Debug.Log($"[A*] endNode reached current={current} clear={clear} currentPos={currentPos} targetPos={targetPos}");
                 //===
                 if (SegmentClear(currentPos, targetPos))
                 {

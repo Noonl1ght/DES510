@@ -30,11 +30,14 @@ public class Movement : MonoBehaviour
     private InputAction Interact;
     [SerializeField]Animator animator;
     [SerializeField] float movSpeed;
+    [SerializeField] Direction startingDirection = Direction.Down;
     Vector2 velocity = Vector2.zero;
     
 
     private void Awake()
     {
+        SetPlayerStartingDirection();
+
         /*Instance = this;
 
         string json = JsonUtility.ToJson(new SaveObject
@@ -52,7 +55,7 @@ public class Movement : MonoBehaviour
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        animator.SetFloat("velocityY", -5);
+        //animator.SetFloat("velocityY", -5);
         _IAPickup = InputSystem.actions.FindAction("Interact");
         _IAPMenu = InputSystem.actions.FindAction("Menu");
     }
@@ -110,12 +113,9 @@ public class Movement : MonoBehaviour
 
         if (velocity.x != 0 || velocity.y != 0)
         {
-
             animator.SetFloat("velocityX", velocity.x);
             animator.SetFloat("velocityY", velocity.y);
             animator.SetFloat("speed", speed);
-
-            //Debug.Log(velocity.x + ", " + velocity.y + ", " + speed);
         }
         else
         {
@@ -140,4 +140,32 @@ public class Movement : MonoBehaviour
     {
         transform.position = saveObject.position;
     }*/
+
+    //This switches player idle direction at the start of the area to face the direction they should be heading
+    void SetPlayerStartingDirection()
+    {
+        switch (startingDirection)
+        {
+            case Direction.Up:
+                animator.SetFloat("velocityY", 1);
+                break;
+            case Direction.Down:
+                animator.SetFloat("velocityY", -1);
+                break;
+            case Direction.Left:
+                animator.SetFloat("velocityX", -1);
+                break;
+            case Direction.Right:
+                animator.SetFloat("velocityX", 1);
+                break;
+        }
+    }
+
+    public enum Direction
+    {
+        Up,
+        Down,
+        Left,
+        Right
+    }
 }
