@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Controller
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - I should go find the controller.
+  - It's locked
