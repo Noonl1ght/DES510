@@ -20,6 +20,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Prototypes/PrototypeArea2.unity
     guid: ee8fd9a5618d7874c837515bc7520768
+  - enabled: 1
+    path: Assets/Scenes/Prototypes/Ending.unity
+    guid: d678d4234fd964b4fa86ea9b39380bdf
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: bde5b0e5d19bade4bbb04186a18c785a, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

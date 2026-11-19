@@ -20,6 +20,9 @@ public class DialogueScript : MonoBehaviour
     [SerializeField] float cooldown = 0;
     float cooldownTimer;
 
+    private GameObject currentSpritePrefab;
+    [SerializeField] bool useNewDialogueData = false;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created.
     void Start()
     {
@@ -39,7 +42,14 @@ public class DialogueScript : MonoBehaviour
         {
             IsOpen = true;
             dialogueBox.SetActive(true);
-            StartCoroutine(routine: StepThroughDialogue(dialogueObject));
+            if (useNewDialogueData) //Test new dialogue data script is here
+            {
+                StartCoroutine(routine: StepThroughDialogueData(dialogueObject));
+            }
+            else
+            {
+                StartCoroutine(routine: StepThroughDialogue(dialogueObject));
+            }
         }    
     }
 
@@ -53,6 +63,31 @@ public class DialogueScript : MonoBehaviour
 
         }
         CloseDialogueBox(dialogueObject);
+    }
+
+    private IEnumerator StepThroughDialogueData(DialogueObject dialogueDataObject)
+    {
+        foreach (DialogueData data in dialogueDataObject.data)
+        {
+            HandleSprite(data);
+            yield return typeWriterEffect.Run(data.dialogue, textLabel);
+            yield return new WaitUntil(() => _IAPickup.IsPressed());
+
+        }
+        CloseDialogueBox(dialogueDataObject);
+    }
+
+    private void HandleSprite(DialogueData dialogueData)
+    {
+        if (dialogueData.removeSprite)
+        {
+            Destroy(currentSpritePrefab);
+            currentSpritePrefab = null;
+        }
+        if (dialogueData.createSprite)
+        {
+            currentSpritePrefab = Instantiate(dialogueData.spritePrefab, this.transform);
+        }
     }
 
     //Closes Dialogue Box.

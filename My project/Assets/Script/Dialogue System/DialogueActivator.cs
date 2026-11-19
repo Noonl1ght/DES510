@@ -19,6 +19,7 @@ public class DialogueActivator : MonoBehaviour,IInteractable
         {
             buttonText.SetActive(true);
             movement.Interactable = this;
+
         }
     }
 
