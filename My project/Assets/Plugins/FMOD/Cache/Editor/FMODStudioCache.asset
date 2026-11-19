@@ -134,7 +134,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 2204
+  Length: 1804
 --- !u!114 &-6707165758422463776
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -204,10 +204,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639306951802271004
+  lastModified: 639306987879829402
   FileSizes:
   - Name: Desktop
-    Value: 5508576
+    Value: 7451072
   Exists: 1
 --- !u!114 &-5709709770297686103
 MonoBehaviour:
@@ -235,6 +235,34 @@ MonoBehaviour:
   - Go
   - Stop
   Exists: 1
+--- !u!114 &-5620082435249335897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/MUS_CantSee
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/MUS_CantSee
+  Guid:
+    Data1: 534838279
+    Data2: 1216446863
+    Data3: -1059454826
+    Data4: 1072352898
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -1991279668511986202}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 71775
 --- !u!114 &-5337671533434433185
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -547,12 +575,12 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639306951802341369
+  lastModified: 639306987879894966
   FileSizes:
   - Name: Desktop
-    Value: 3166
+    Value: 3220
   Exists: 1
---- !u!114 &-2131993578275531519
+--- !u!114 &-2276915536662894466
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -562,24 +590,23 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/MUS_PlaceHolder
+  m_Name: event:/MUS_BitterReality-3
   m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/MUS_PlaceHolder
+  Path: event:/MUS_BitterReality-3
   Guid:
-    Data1: 534838279
-    Data2: 1216446863
-    Data3: -1059454826
-    Data4: 1072352898
+    Data1: 1864412211
+    Data2: 1112238662
+    Data3: -1960706913
+    Data4: -1248687736
   Banks:
   - {fileID: -5856015754189144188}
   IsStream: 1
   Is3D: 0
-  IsOneShot: 0
-  Parameters:
-  - {fileID: 6683283948582774641}
+  IsOneShot: 1
+  Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 60000
+  Length: 56470
 --- !u!114 &-2002157289539349026
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -606,6 +633,30 @@ MonoBehaviour:
   - One
   - Two
   - Three
+  Exists: 1
+--- !u!114 &-1991279668511986202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/MUS_CantSee/TenseFlag
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: TenseFlag
+  StudioPath: 
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 1429876997
+    data2: 1661701175
+  Type: 1
+  IsGlobal: 0
+  Labels: []
   Exists: 1
 --- !u!114 &-1678189286216608384
 MonoBehaviour:
@@ -826,7 +877,8 @@ MonoBehaviour:
   - {fileID: 3687009358993287905}
   - {fileID: 3071842652422404176}
   - {fileID: -8085920357402555305}
-  - {fileID: -2131993578275531519}
+  - {fileID: -5620082435249335897}
+  - {fileID: -2276915536662894466}
   EditorParameters:
   - {fileID: 4859592541014490753}
   MasterBanks:
@@ -834,7 +886,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639306951802341369
+  cacheTime: 639306987879894966
   SerializableEventsDict:
   - key: event:/SFX_test_beep3D
     index: 0
@@ -918,8 +970,10 @@ MonoBehaviour:
     index: 39
   - key: event:/BodyDrag
     index: 40
-  - key: event:/MUS_PlaceHolder
+  - key: event:/MUS_CantSee
     index: 41
+  - key: event:/MUS_BitterReality-3
+    index: 42
 --- !u!114 &15104663343027099
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1374,30 +1428,6 @@ MonoBehaviour:
     data2: 67622823
   Type: 0
   IsGlobal: 1
-  Labels: []
-  Exists: 1
---- !u!114 &6683283948582774641
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
-  m_Name: parameter:/MUS_PlaceHolder/TenseFlag
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
-  Name: TenseFlag
-  StudioPath: 
-  Min: 0
-  Max: 2
-  Default: 0
-  ID:
-    data1: 1429876997
-    data2: 1661701175
-  Type: 1
-  IsGlobal: 0
   Labels: []
   Exists: 1
 --- !u!114 &7069788396139089811
