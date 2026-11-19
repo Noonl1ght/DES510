@@ -3,6 +3,7 @@ using System.Linq;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using FMODUnity;
 
 public class FinaleMachine : MonoBehaviour,IInteractable
 {
@@ -21,8 +22,10 @@ public class FinaleMachine : MonoBehaviour,IInteractable
     private bool finaleStarted = false;
     private bool finaleHaveSeen = false;
     private ScreenTransition transition;
+    private StudioEventEmitter OneShotSoundTrack;
     void Start()
     {
+        OneShotSoundTrack = GetComponent<StudioEventEmitter>();
         ScaleDialogue = scaleDialogueBehaviour as IInteractable;
         ScaleDialogueCompleted = scaleDialogueCompletedBehaviour as IInteractable;
         transition = Object.FindAnyObjectByType<ScreenTransition>();
@@ -38,6 +41,7 @@ public class FinaleMachine : MonoBehaviour,IInteractable
                 if (door != null) door.SetActive(false);
             }
             HasOpened = true;
+            OneShotSoundTrack.Play();
         }
         // when player is reading the finale dialogue
         if (!finaleStarted
