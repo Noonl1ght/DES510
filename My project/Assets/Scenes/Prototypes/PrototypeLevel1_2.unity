@@ -1821,11 +1821,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.33
+      value: -35.02
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -15.33
+      value: -8.11
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.z
@@ -71452,18 +71452,6 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -17.12
       objectReference: {fileID: 0}
-    - target: {fileID: 8267154461935741177, guid: 433f98df89405da468528cfafa3560d9, type: 3}
-      propertyPath: m_Name
-      value: Carc_BloodTrail1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3201681159712260521, guid: 433f98df89405da468528cfafa3560d9, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 2.01
-      objectReference: {fileID: 0}
-    - target: {fileID: 3201681159712260521, guid: 433f98df89405da468528cfafa3560d9, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -17.12
-      objectReference: {fileID: 0}
     - target: {fileID: 3201681159712260521, guid: 433f98df89405da468528cfafa3560d9, type: 3}
       propertyPath: m_LocalPosition.z
       value: 0
@@ -71495,6 +71483,10 @@ PrefabInstance:
     - target: {fileID: 3201681159712260521, guid: 433f98df89405da468528cfafa3560d9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8267154461935741177, guid: 433f98df89405da468528cfafa3560d9, type: 3}
+      propertyPath: m_Name
+      value: Carc_BloodTrail1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

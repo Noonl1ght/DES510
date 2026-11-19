@@ -286,7 +286,7 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639307071903165234
+  lastModified: 639307089251999799
   FileSizes:
   - Name: Desktop
     Value: 7534464
@@ -519,7 +519,7 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639307071903185433
+  lastModified: 639307002285439181
   FileSizes:
   - Name: Desktop
     Value: 3220
@@ -805,7 +805,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639307071903185433
+  cacheTime: 639307089251999799
   SerializableEventsDict:
   - key: event:/ItemSelect
     index: 0

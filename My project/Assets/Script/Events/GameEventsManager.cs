@@ -1,5 +1,6 @@
 using UnityEngine;
 
+
 public class GameEventsManager : MonoBehaviour
 {
     public DialogueEvents dialogueEvents;

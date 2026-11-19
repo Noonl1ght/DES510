@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
+  m_Name: New Dialogue Object
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
+  dialogue: []
+  data:
+  - dialogue: Line1
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: Line2
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: Create Sprite
+    spritePrefab: {fileID: 7705043574321412230, guid: 00eeececda261364f8c5f53811d695ad, type: 3}
+    createSprite: 1
+    removeSprite: 0
+  - dialogue: Line3
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: DestroySprite
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 1
