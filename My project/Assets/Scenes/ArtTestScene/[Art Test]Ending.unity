@@ -238,6 +238,7 @@ GameObject:
   m_Component:
   - component: {fileID: 376672845}
   - component: {fileID: 376672844}
+  - component: {fileID: 376672846}
   m_Layer: 0
   m_Name: BG
   m_TagString: Untagged
@@ -314,12 +315,26 @@ Transform:
   m_GameObject: {fileID: 376672843}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.94, y: 4.64, z: 0}
+  m_LocalPosition: {x: 1.59, y: 6.98, z: 0}
   m_LocalScale: {x: 0.9009681, y: 0.9009681, z: 0.9009681}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &376672846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 376672843}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce641d6435c84024e84747942bb7819c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParallaxController
+  cameraPos: {fileID: 423777837}
+  parallaxEffect: 1
 --- !u!1 &423777837
 GameObject:
   m_ObjectHideFlags: 0
@@ -370,7 +385,7 @@ Transform:
   m_GameObject: {fileID: 423777837}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 31.73, y: 23.09, z: -10}
+  m_LocalPosition: {x: 31.44, y: 25.8, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1019,6 +1034,7 @@ GameObject:
   m_Component:
   - component: {fileID: 468315575}
   - component: {fileID: 468315574}
+  - component: {fileID: 468315576}
   m_Layer: 0
   m_Name: F2
   m_TagString: Untagged
@@ -1095,12 +1111,26 @@ Transform:
   m_GameObject: {fileID: 468315573}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.94, y: 4.64, z: 0}
+  m_LocalPosition: {x: 1.59, y: 6.98, z: 0}
   m_LocalScale: {x: 0.9009681, y: 0.9009681, z: 0.9009681}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &468315576
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 468315573}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce641d6435c84024e84747942bb7819c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParallaxController
+  cameraPos: {fileID: 423777837}
+  parallaxEffect: 0.93
 --- !u!1 &482681128
 GameObject:
   m_ObjectHideFlags: 0
@@ -1127,7 +1157,7 @@ Transform:
   m_GameObject: {fileID: 482681128}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 65.8, y: 17.95, z: 0}
+  m_LocalPosition: {x: 147.9, y: 22.2, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1415,6 +1445,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1096086940}
   - component: {fileID: 1096086939}
+  - component: {fileID: 1096086941}
   m_Layer: 0
   m_Name: F3
   m_TagString: Untagged
@@ -1491,12 +1522,26 @@ Transform:
   m_GameObject: {fileID: 1096086938}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.94, y: 4.64, z: 0}
+  m_LocalPosition: {x: 1.59, y: 6.98, z: 0}
   m_LocalScale: {x: 0.9009681, y: 0.9009681, z: 0.9009681}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1096086941
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1096086938}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce641d6435c84024e84747942bb7819c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParallaxController
+  cameraPos: {fileID: 423777837}
+  parallaxEffect: 0.95
 --- !u!1 &1194762740
 GameObject:
   m_ObjectHideFlags: 0
@@ -1644,6 +1689,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1217681852}
   - component: {fileID: 1217681851}
+  - component: {fileID: 1217681853}
   m_Layer: 0
   m_Name: F1
   m_TagString: Untagged
@@ -1720,12 +1766,26 @@ Transform:
   m_GameObject: {fileID: 1217681850}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.94, y: 4.64, z: 0}
+  m_LocalPosition: {x: 1.59, y: 6.98, z: 0}
   m_LocalScale: {x: 0.9009681, y: 0.9009681, z: 0.9009681}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1217681853
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1217681850}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce641d6435c84024e84747942bb7819c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ParallaxController
+  cameraPos: {fileID: 423777837}
+  parallaxEffect: 0.9
 --- !u!1 &1359168893
 GameObject:
   m_ObjectHideFlags: 0
@@ -1820,6 +1880,14 @@ CompositeCollider2D:
         Y: 34770
       - X: 1190034432
         Y: 34770
+    - - X: 970034432
+        Y: 100034768
+      - X: 960034432
+        Y: 100034768
+      - X: 960034432
+        Y: 30034770
+      - X: 970034432
+        Y: 30034770
   m_CompositePaths:
     m_Paths:
     - - {x: 119.00342, y: 0.003477}
@@ -1830,6 +1898,10 @@ CompositeCollider2D:
       - {x: -6.996588, y: 12.003477}
       - {x: -8.996558, y: 12.003448}
       - {x: -8.996529, y: 0.003477}
+    - - {x: 97.00341, y: 3.003477}
+      - {x: 97.00341, y: 10.003477}
+      - {x: 96.00344, y: 10.003448}
+      - {x: 96.00348, y: 3.003477}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -3547,6 +3619,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 2147483649
+  - first: {x: 96, y: 3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 1
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 2147483649
   - first: {x: 117, y: 3, z: 0}
     second:
       serializedVersion: 2
@@ -3578,6 +3660,16 @@ Tilemap:
       dummyAlignment: 0
       m_AllTileFlags: 2147483649
   - first: {x: -8, y: 4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 1
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 2147483649
+  - first: {x: 96, y: 4, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -3627,6 +3719,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 2147483649
+  - first: {x: 96, y: 5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 1
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 2147483649
   - first: {x: 117, y: 5, z: 0}
     second:
       serializedVersion: 2
@@ -3658,6 +3760,16 @@ Tilemap:
       dummyAlignment: 0
       m_AllTileFlags: 2147483649
   - first: {x: -8, y: 6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 1
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 2147483649
+  - first: {x: 96, y: 6, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -3707,6 +3819,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 2147483649
+  - first: {x: 96, y: 7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 1
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 2147483649
   - first: {x: 117, y: 7, z: 0}
     second:
       serializedVersion: 2
@@ -3747,6 +3869,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 2147483649
+  - first: {x: 96, y: 8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 1
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 2147483649
   - first: {x: 117, y: 8, z: 0}
     second:
       serializedVersion: 2
@@ -3778,6 +3910,16 @@ Tilemap:
       dummyAlignment: 0
       m_AllTileFlags: 2147483649
   - first: {x: -8, y: 9, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 1
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 2147483649
+  - first: {x: 96, y: 9, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -3850,7 +3992,7 @@ Tilemap:
   m_AnimatedTiles: {}
   m_TileAssetArray:
   - serializedVersion: 2
-    m_RefCount: 168
+    m_RefCount: 175
     m_Data: {fileID: 11400000, guid: 4828b42ac16d19147b4a9e689c24d95f, type: 2}
   - serializedVersion: 2
     m_RefCount: 0
@@ -4115,7 +4257,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: e7c0411a59d8d9c44a2d4062c77f0bfb, type: 2}
   m_TileSpriteArray:
   - serializedVersion: 2
-    m_RefCount: 168
+    m_RefCount: 175
     m_Data: {fileID: 2031513203, guid: 9dacc7d14cc6c9b478d0ed719e9ad25e, type: 3}
   - serializedVersion: 2
     m_RefCount: 0
@@ -4234,7 +4376,7 @@ Tilemap:
       e32: 0
       e33: 1
   - serializedVersion: 2
-    m_RefCount: 168
+    m_RefCount: 175
     m_Data:
       e00: 1
       e01: 0
@@ -4273,7 +4415,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 168
+    m_RefCount: 175
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -4591,67 +4733,9 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 0
     m_Data: {fileID: 11400000, guid: 8fd9ee6a6b34fa9478d812ccbf813a70, type: 2}
-  m_TileSpriteArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: -6854466923287143081, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 1296141132626412875, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: -1674801129, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: -592045226, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 1141348346, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: -5810877772650684095, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: -1467654171, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: -1451322140, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 1889259535, guid: dc1090ec8517ff94aa5e2607d337f8d7, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 896213674, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 1313178817109411813, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: -841937439, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  m_TileMatrixArray:
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data:
-      e00: 1
-      e01: 0
-      e02: 0
-      e03: 0
-      e10: 0
-      e11: 1
-      e12: 0
-      e13: 0
-      e20: 0
-      e21: 0
-      e22: 1
-      e23: 0
-      e30: 0
-      e31: 0
-      e32: 0
-      e33: 1
-  m_TileColorArray:
-  - serializedVersion: 2
-    m_RefCount: 11
-    m_Data: {r: 1, g: 1, b: 1, a: 1}
+  m_TileSpriteArray: []
+  m_TileMatrixArray: []
+  m_TileColorArray: []
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -10458,7 +10542,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 63
-      m_TileSpriteIndex: 10
+      m_TileSpriteIndex: 8
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -10684,23 +10768,8 @@ Tilemap:
     m_RefCount: 122
     m_Data: {fileID: 1296141132626412875, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
   - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: -1467654171, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 690035681, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
     m_RefCount: 1
     m_Data: {fileID: -6854466923287143081, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 6453630582029047945, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 1313178817109411813, guid: 499ff551b77839f44951eb56720eb0d0, type: 3}
-  - serializedVersion: 2
-    m_RefCount: 0
-    m_Data: {fileID: 1889259535, guid: dc1090ec8517ff94aa5e2607d337f8d7, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 496
@@ -10723,7 +10792,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - serializedVersion: 2
-    m_RefCount: 577
+    m_RefCount: 496
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -10912,7 +10981,7 @@ Transform:
   m_GameObject: {fileID: 1858453779}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 31.7, y: 25.61, z: 0}
+  m_LocalPosition: {x: 31.7, y: 28.65, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10952,7 +11021,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -3.2725868, y: -7.743916}
+  m_Offset: {x: 53.48168, y: -7.743916}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -10962,7 +11031,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 13.746872, y: 0.22456455}
+  m_Size: {x: 127.25542, y: 0.22456455}
   m_EdgeRadius: 0
 --- !u!1 &1912480611
 GameObject:
@@ -11332,7 +11401,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.91
+      value: 4.15
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.z
@@ -11394,7 +11463,7 @@ SceneRoots:
   - {fileID: 1994676116}
   - {fileID: 787947018}
   - {fileID: 65071670}
-  - {fileID: 376672845}
   - {fileID: 1217681852}
   - {fileID: 468315575}
   - {fileID: 1096086940}
+  - {fileID: 376672845}
