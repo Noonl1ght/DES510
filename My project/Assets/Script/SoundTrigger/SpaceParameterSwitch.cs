@@ -15,7 +15,8 @@ public class SpaceParameterSwitch : MonoBehaviour
     private Vector2 ExitPosition;
     private float TargetSpaceValue = 0f;
     private float CurrentSpaceValue = 0f;
-    
+    [Range(0, 2)] public int UpperAreaAmbienceLoopParameter;
+    [Range(0, 2)] public int LowerAreaAmbienceLoopParameter;
 
     private void Awake()
     {
@@ -43,16 +44,21 @@ public class SpaceParameterSwitch : MonoBehaviour
             if (EnterPosition.y - ExitPosition.y > 0)//player go from right to left/up to down
             {
                 TargetSpaceValue = DownLeftSpaceValue;
-                AmbienceLoop.SetParameter("OnAndOff", 0);
+                AmbienceLoop.SetParameter("OnAndOff", LowerAreaAmbienceLoopParameter);
+
+               
             }
             else
             {
                 TargetSpaceValue = UpRightSpaceValue;
-                AmbienceLoop.SetParameter("OnAndOff", 1);
+                AmbienceLoop.SetParameter("OnAndOff", UpperAreaAmbienceLoopParameter);
+
+               
 
             }
         }
     }
+
 
     void Update ()
     {

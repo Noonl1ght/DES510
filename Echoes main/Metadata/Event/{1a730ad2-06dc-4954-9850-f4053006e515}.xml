@@ -90,7 +90,7 @@
 	<object class="MixerBusPanner" id="{35f2ec0b-a8bf-48af-a6ed-7e658637fb22}" />
 	<object class="SingleSound" id="{61b51045-9579-4788-afc3-a18e53dcaa7b}">
 		<property name="start">
-			<value>0.5</value>
+			<value>0.90000000000000002</value>
 		</property>
 		<property name="length">
 			<value>1.3045578231292516</value>

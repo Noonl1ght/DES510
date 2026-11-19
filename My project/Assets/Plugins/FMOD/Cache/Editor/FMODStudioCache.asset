@@ -134,7 +134,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 1804
+  Length: 2204
 --- !u!114 &-6707165758422463776
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -204,10 +204,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639306899644269965
+  lastModified: 639306951802271004
   FileSizes:
   - Name: Desktop
-    Value: 5508256
+    Value: 5508576
   Exists: 1
 --- !u!114 &-5709709770297686103
 MonoBehaviour:
@@ -547,7 +547,7 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639306899644355402
+  lastModified: 639306951802341369
   FileSizes:
   - Name: Desktop
     Value: 3166
@@ -834,7 +834,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639306899644355402
+  cacheTime: 639306951802341369
   SerializableEventsDict:
   - key: event:/SFX_test_beep3D
     index: 0
