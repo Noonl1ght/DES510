@@ -335,23 +335,32 @@
 			<destination>{e762dcc5-7c8a-4db8-9101-818af951e1fd}</destination>
 		</relationship>
 		<relationship name="automationPoints">
-			<destination>{79bd382f-b07c-483c-9026-e34853033e35}</destination>
 			<destination>{973f0a03-3ef6-4b82-ae78-76afa71be4d4}</destination>
+			<destination>{d350cb4f-f49f-4072-a906-f78bc74e2118}</destination>
+			<destination>{801b3066-0d0a-4582-9694-e9e817781e2b}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{9f426a1b-5926-47c2-9a58-d436af4f17ca}" />
 	<object class="MixerBusFader" id="{69896a01-4b0b-4171-a080-3d49ab7411ee}" />
-	<object class="AutomationPoint" id="{79bd382f-b07c-483c-9026-e34853033e35}">
+	<object class="AutomationPoint" id="{973f0a03-3ef6-4b82-ae78-76afa71be4d4}">
 		<property name="position">
-			<value>1</value>
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{d350cb4f-f49f-4072-a906-f78bc74e2118}">
+		<property name="position">
+			<value>2</value>
 		</property>
 		<property name="value">
 			<value>4</value>
 		</property>
 	</object>
-	<object class="AutomationPoint" id="{973f0a03-3ef6-4b82-ae78-76afa71be4d4}">
+	<object class="AutomationPoint" id="{801b3066-0d0a-4582-9694-e9e817781e2b}">
 		<property name="position">
-			<value>0</value>
+			<value>1</value>
 		</property>
 		<property name="value">
 			<value>-80</value>
