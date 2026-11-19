@@ -1,5 +1,6 @@
 using UnityEngine;
 using System.Collections;
+using FMODUnity;
 
 public class ChaseSceneDirector : MonoBehaviour
 {
@@ -17,8 +18,20 @@ public class ChaseSceneDirector : MonoBehaviour
 
     [SerializeField] private DialogueObject EscapedDialogue;
     [SerializeField] private DialogueScript dialogueScript;
+
+    [Header("Sounds")]
+    [SerializeField] private StudioEventEmitter ChaseAreaMusic;// Reference to the FMOD Studio Event Emitter for the chase music
+
+    [Range((float)0.01, (float)0.5)] public float SpaceSwitchDamper = 0.8f;
+    [Range(0, 1)] private float RightSpaceValue = 0f;
+    [Range(0, 1)] public float LeftSpaceValue = 0f;
+    private float TargetSpaceValue = 0f;
+    private float CurrentSpaceValue = 0f;
+    private bool PreviousChasing = false;
     void Start()
     {
+        FMODUnity.RuntimeManager.StudioSystem.getParameterByName("SpaceOpen_Closed", out float v);
+        RightSpaceValue = v;
         PathFinding = FindAnyObjectByType<EnemyPathFindingRoute>();
         PatrolRoute = FindAnyObjectByType<EnemyRoute>()?.gameObject;
         Player = GameObject.FindWithTag("Player");
@@ -58,20 +71,45 @@ public class ChaseSceneDirector : MonoBehaviour
             if (EnterPosition.x - ExitPosition.x > 0 && PathFinding.enabled == false)
             {
                 IsPlayerInChasingArea = true;
+                TargetSpaceValue = LeftSpaceValue;
+                ChaseAreaMusic.Play();
+                ChaseAreaMusic.SetParameter("TenseFlag", 0);
             }
             //player get out of the chasing area when enemy is chasing, finish chasing and lock door
             else if (EnterPosition.x - ExitPosition.x < 0 && PathFinding.enabled == true)
             {
                 IsPlayerInChasingArea = false;
                 PathFinding.enabled = false;
+                TargetSpaceValue = RightSpaceValue;
                 StartCoroutine(RunDoorCloseRoutine(FindAnyObjectByType<ScreenTransition>(), TargetDoor));
+                ChaseAreaMusic.SetParameter("TenseFlag", 3);
             }
             //player get out of the chasing area when enemy is not chasing
             else if (EnterPosition.x - ExitPosition.x < 0 && PathFinding.enabled == false)
             {
                 IsPlayerInChasingArea = false;
+                TargetSpaceValue = RightSpaceValue;
             }
         }
+    }
+
+    void Update()
+    {
+        if (!PreviousChasing && PathFinding.enabled)
+        { 
+            ChaseAreaMusic.SetParameter("TenseFlag", 1);
+        }
+        
+        if (CurrentSpaceValue == TargetSpaceValue) return;
+        else
+        {
+            if (Mathf.Abs(CurrentSpaceValue - TargetSpaceValue) > 0.001f)
+            {
+                CurrentSpaceValue = CurrentSpaceValue + SpaceSwitchDamper * (TargetSpaceValue - CurrentSpaceValue);
+            }
+            else CurrentSpaceValue = TargetSpaceValue;
+        }
+        PreviousChasing = PathFinding.enabled;
     }
 
     private IEnumerator RunDoorCloseRoutine(ScreenTransition transition, GameObject Door)
