@@ -18,7 +18,6 @@ MonoBehaviour:
   - Find solace in my loving arms.
   - Unburden your anguish to find the answers you seek.'
   - '*A door has opened*'
-  data: []
   data:
   - dialogue: '*There is a plaque at the base of the statue*'
     spritePrefab: {fileID: 0}
@@ -33,6 +32,10 @@ MonoBehaviour:
     createSprite: 0
     removeSprite: 0
   - dialogue: Unburden your anguish to find the answers you seek.'
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: '*A door has opened*'
     spritePrefab: {fileID: 0}
     createSprite: 0
     removeSprite: 0
