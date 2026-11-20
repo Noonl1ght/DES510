@@ -58,7 +58,7 @@ public class DialogueScript : MonoBehaviour
 
     private IEnumerator StepThroughDialogueData(DialogueObject dialogueDataObject)
     {
-        foreach (DialogueData data in dialogueDataObject.data)
+        foreach (DialogueData data in dialogueDataObject.Data)
         {
             HandleSprite(data);
             yield return typeWriterEffect.Run(data.dialogue, textLabel);
@@ -69,16 +69,26 @@ public class DialogueScript : MonoBehaviour
     }
 
     private void HandleSprite(DialogueData dialogueData)
-    {
-        if (dialogueData.removeSprite)
+    {    
+        if(dialogueData.spriteAction == SpriteAction.DeleteSprite)
+        {
+            Destroy(currentSpritePrefab);
+            currentSpritePrefab = null;
+            return;
+        }
+
+        if (dialogueData.spritePrefab == null)
+        {
+            return;
+        }
+
+        if (currentSpritePrefab != null)
         {
             Destroy(currentSpritePrefab);
             currentSpritePrefab = null;
         }
-        if (dialogueData.createSprite)
-        {
-            currentSpritePrefab = Instantiate(dialogueData.spritePrefab, this.transform);
-        }
+
+        currentSpritePrefab = Instantiate(dialogueData.spritePrefab, this.transform);
     }
 
     //Closes Dialogue Box.
