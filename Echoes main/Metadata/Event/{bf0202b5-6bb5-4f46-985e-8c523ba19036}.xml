@@ -111,7 +111,7 @@
 	</object>
 	<object class="EventMixerMaster" id="{23ed32b9-cc49-4700-b080-803c9cc22b6d}">
 		<property name="volume">
-			<value>-7.5</value>
+			<value>-6.5</value>
 		</property>
 		<relationship name="modulators">
 			<destination>{0ed2fea2-b88c-403f-b030-6ffa9e716b87}</destination>
@@ -153,9 +153,6 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{8d3a461c-aae7-453a-bfb6-f93d287d8782}">
-		<property name="volume">
-			<value>-5</value>
-		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>

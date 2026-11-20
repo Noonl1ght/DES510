@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: Unlocked
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - Something something it's gone
+  - 'It disappeard? '
   - I should be able to explore further now
   data:
-  - dialogue: Something something it's gone
+  - dialogue: It fell apart?
     spritePrefab: {fileID: 0}
     createSprite: 0
     removeSprite: 0
