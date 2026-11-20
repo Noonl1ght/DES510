@@ -1759,11 +1759,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -34.5
+      value: -1.77
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -7.6
+      value: -23.78
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.z
@@ -61816,9 +61816,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   noKeyDialogueObject: {fileID: 11400000, guid: 7326f27d0f1704f4da8930efa0c176e1, type: 2}
   hasKeyDialogueObject: {fileID: 11400000, guid: 7284e97e72ea9a64f970cfd1372ad00d, type: 2}
+  UnlockedDialogueObject: {fileID: 0}
   buttonText: {fileID: 1855341414}
   Key: {fileID: 846390499}
-  DB: {fileID: 1630495167}
+  lockedDoorObject: {fileID: 0}
   transition: {fileID: 114439157}
 --- !u!61 &1692155896
 BoxCollider2D:
@@ -64308,6 +64309,7 @@ MonoBehaviour:
   textLabel: {fileID: 1194762743}
   dialogueBox: {fileID: 1630495167}
   cooldown: 2
+  useNewDialogueData: 1
 --- !u!114 &1820794218
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -68856,6 +68858,8 @@ MonoBehaviour:
   SpaceSwitchDamper: 0.176
   UpRightSpaceValue: 1
   DownLeftSpaceValue: 1
+  UpperAreaAmbienceLoopParameter: 0
+  LowerAreaAmbienceLoopParameter: 0
 --- !u!68 &2004426161
 EdgeCollider2D:
   m_ObjectHideFlags: 0

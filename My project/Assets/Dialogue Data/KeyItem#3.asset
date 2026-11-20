@@ -19,3 +19,22 @@ MonoBehaviour:
     as a scream. '
   - "What was he to do but steal away into the dark and leave it all behind.\u2019"
   - 'He had to save himself. '
+  data:
+  - dialogue: "\u2018Those in town called the wolf a \u2018man\u2019 and the boy
+      knew he would find no courage but his own to face it."
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'But its fangs were too sharp, its claws as long as knives and its
+      howl as savage as a scream. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: "What was he to do but steal away into the dark and leave it all behind.\u2019"
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'He had to save himself. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

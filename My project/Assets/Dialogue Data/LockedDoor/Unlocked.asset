@@ -15,3 +15,12 @@ MonoBehaviour:
   dialogue:
   - Something something it's gone
   - I should be able to explore further now
+  data:
+  - dialogue: Something something it's gone
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: I should be able to explore further now
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

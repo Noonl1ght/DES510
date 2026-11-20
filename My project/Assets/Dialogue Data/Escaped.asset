@@ -14,3 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
   - ...Finally
+  data:
+  - dialogue: ...Finally
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

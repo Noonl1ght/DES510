@@ -14,3 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
   - 'Heath Reeves 100mg twice a day -  Avoid alcoholic drinks WARNING MAY CAUSE DROWSINESS '
+  data:
+  - dialogue: 'Heath Reeves 100mg twice a day -  Avoid alcoholic drinks WARNING MAY
+      CAUSE DROWSINESS '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
