@@ -11515,7 +11515,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TypewriterEffect
   typeWriterSpeed: 50
   isPlayingAudio: 0
-  freqLevel: 12
+  freqLevel: 10
 --- !u!114 &1820794217
 MonoBehaviour:
   m_ObjectHideFlags: 0

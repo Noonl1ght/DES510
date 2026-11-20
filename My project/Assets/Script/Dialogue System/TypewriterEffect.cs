@@ -11,9 +11,9 @@ public class TypeWriterEffect : MonoBehaviour
     [SerializeField] private float typeWriterSpeed = 50f;
     [SerializeField] private bool isPlayingAudio;
     FMOD.Studio.EventInstance beepSpeech;
-    //[SerializeField] int beepSpacing = 6;
+    
     [Range(1,12)]
-    [SerializeField] private int freqLevel = 5;
+    [SerializeField] private int freqLevel = 3;
     
 
 
@@ -28,8 +28,7 @@ public class TypeWriterEffect : MonoBehaviour
 
         if (charIndex % freqLevel == 0)
         {
-            //beepSpeech.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
-            //beepSpeech.release();
+            
             beepSpeech = FMODUnity.RuntimeManager.CreateInstance("event:/SpeakBeep 2");
             beepSpeech.start();
             beepSpeech.release(); // Auto release the instance after it has finished playing            
@@ -58,7 +57,7 @@ public class TypeWriterEffect : MonoBehaviour
             t += Time.deltaTime * typeWriterSpeed;
             charIndex = Mathf.FloorToInt(t);
             charIndex = Mathf.Clamp(value: charIndex, min: 0, max: textToType.Length);
-            //beepSpeech.start();
+            
 
 
             textLabel.text = textToType.Substring(startIndex: 0, length: charIndex);
