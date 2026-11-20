@@ -12,26 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: hasKey
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - "*A half rotted cow head*\t"
-  - "*A torn page from a picture book rests in the creature's mouth*\t"
-  - "I should be able to read it now. \t"
-  - "*You insert the other half of the page*\t"
   data:
   - dialogue: "*A half rotted cow head*\t"
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: "*A torn page from a picture book rests in the creature's mouth, matching
       the one you found earlier*\t"
     spritePrefab: {fileID: 1574875372272315170, guid: 6ec3e4803c7202b45abedcf81b9a5bcf, type: 3}
-    createSprite: 1
-    removeSprite: 0
-  - dialogue: "I should be able to read it now. \t"
-    spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: "*You insert the other half of the page*\t"
     spritePrefab: {fileID: 2655388066307145548, guid: 79e2290f925f0a14386d87e1f2f3defc, type: 3}
-    createSprite: 1
-    removeSprite: 1
+    spriteAction: 0
+  - dialogue: "I should be able to read it now. \t"
+    spritePrefab: {fileID: 6325574158487298204, guid: 01760d6a0ddf12448bf892770544bd92, type: 3}
+    spriteAction: 0
+  - dialogue: "'The man choked from the tightness around his throat, but try as he
+      might, he could not loosen the phantom grasp of the wolf. \t"
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: "An ugly reminder\u2013one that marked him different from the rest,
+      their judgement branded as a collar around his neck.\t"
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: "It was easier to stumble into bottle after bottle until his body was
+      as numb as his heart.'\t"
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
