@@ -14,3 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
   - It's locked
+  data:
+  - dialogue: It's locked
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

@@ -22,5 +22,37 @@ MonoBehaviour:
   - 'Did I write this? '
   - ' Strange, I can''t remember a single thing. '
   - 'Maybe this ''Heath'' will have answers.  '
-  id: 
-  icon: {fileID: 0}
+  data:
+  - dialogue: 'Where am I? '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: God, my throat is on fire and my head is killing me.
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'There''s something in my pocket.  '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: ' A letter? '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: ' "Heath, -that night you left. - looking for you. - do to make it
+      right. I''m sorry."'
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'Did I write this? '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: ' Strange, I can''t remember a single thing. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'Maybe this ''Heath'' will have answers.  '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
