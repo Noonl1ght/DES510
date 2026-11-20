@@ -5,8 +5,6 @@ using System.Collections.Generic;
 [CreateAssetMenu(menuName = "Dialogue/DialogueObject")]
 public class DialogueObject : ScriptableObject
 {
-    [SerializeField][TextArea] private string[] dialogue;
-    public List<DialogueData> data;
-
-    public string[] Dialogue => dialogue;
+    [SerializeField] private List<DialogueData> data;
+    public List<DialogueData> Data => data;
 }

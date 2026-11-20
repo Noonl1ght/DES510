@@ -5,6 +5,12 @@ public class DialogueData
 {
     public string dialogue;
     public GameObject spritePrefab;
-    public bool createSprite;
-    public bool removeSprite;
+
+    public SpriteAction spriteAction;
+}
+
+public enum SpriteAction
+{
+    Default,
+    DeleteSprite,
 }
