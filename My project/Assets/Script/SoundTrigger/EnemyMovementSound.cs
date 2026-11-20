@@ -10,6 +10,7 @@ public class EnemyMovementSound : MonoBehaviour
     public FMODUnity.StudioEventEmitter EnemyMove;
     public FMODUnity.StudioEventEmitter EnemyRotate;
     public FOV_2 FOV;
+    private EnemyPatrol EnemyPatrol;
     private bool Moving = false;
     private bool WasMoving = false;
     private bool Rotating = false;
@@ -19,12 +20,19 @@ public class EnemyMovementSound : MonoBehaviour
     private float LastY = 0f;
     private float Rotation = 0f;
     private float LastRotation = 0f;
+
+    void Start()
+    {
+        EnemyPatrol = GetComponent<EnemyPatrol>();
+    }
     void Update()
     {
         var CurrentX = transform.position.x;
         var CurrentY = transform.position.y;
 
-        Moving = (CurrentX != LastX) || (CurrentY != LastY);
+        Moving =
+            EnemyPatrol.WaitTime <= 0; //&&
+            //((Vector2)EnemyPatrol.transform.position - (EnemyPatrol.NextWaypoint)).sqrMagnitude > 0;
 
         if (Moving != WasMoving) {
             if (Moving) 
