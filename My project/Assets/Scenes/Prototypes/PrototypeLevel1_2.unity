@@ -64757,7 +64757,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3543842652753907067, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
       propertyPath: m_Size.y
-      value: 0.9634628
+      value: 1.0457714
       objectReference: {fileID: 0}
     - target: {fileID: 3543842652753907067, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
       propertyPath: m_Enabled
@@ -64765,7 +64765,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3543842652753907067, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
       propertyPath: m_Offset.y
-      value: -0.018268585
+      value: -0.05942294
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 4656088112390301536, guid: bb1d73ef2dff70949a52ac4f163b8cfb, type: 3}
@@ -66917,9 +66917,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 300e3424d3a17e94fa1d8fe3116b22fd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DestroyBody
-  key: {fileID: 846390499}
   blood: {fileID: 2118923504}
   body: {fileID: 1527760317}
+  keyItem: {fileID: 846390501}
 --- !u!50 &1909631968
 Rigidbody2D:
   serializedVersion: 5
