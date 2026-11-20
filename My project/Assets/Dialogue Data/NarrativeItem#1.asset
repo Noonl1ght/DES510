@@ -18,5 +18,24 @@ MonoBehaviour:
   - ' ''Heath''s first day working with Papa'''
   - 'Must be Heath as a kid. '
   - These people...why do I feel so uneasy?
-  id: 
-  icon: {fileID: 0}
+  data:
+  - dialogue: '*A family photo*'
+    spritePrefab: {fileID: 9104907401449934048, guid: f31d9325212cb1a4abfdf66882ab3829, type: 3}
+    createSprite: 1
+    removeSprite: 0
+  - dialogue: ' ''Ellen, Heath, Morgan 1973'''
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: ' ''Heath''s first day working with Papa'''
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'Must be Heath as a kid. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: These people...why do I feel so uneasy?
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

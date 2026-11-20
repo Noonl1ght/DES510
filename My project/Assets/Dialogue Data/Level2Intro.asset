@@ -15,3 +15,12 @@ MonoBehaviour:
   dialogue:
   - 'I''ve got to find a way out of here. '
   - Heath has to be around here somewhere.
+  data:
+  - dialogue: 'I''ve got to find a way out of here. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: Heath has to be around here somewhere.
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

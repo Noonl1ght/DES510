@@ -19,3 +19,16 @@ MonoBehaviour:
   - 'I feel drawn to it.
 
 '
+  data:
+  - dialogue: 'What is that?
+
+'
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'I feel drawn to it.
+
+'
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

@@ -7,7 +7,6 @@ using static TypeWriterEffect;
 
 public class DialogueScript : MonoBehaviour
 {
-
     //public TextMeshProUGUI textComponent;
     public TMP_Text textLabel;
     [SerializeField] private GameObject dialogueBox;
@@ -21,7 +20,6 @@ public class DialogueScript : MonoBehaviour
     float cooldownTimer;
 
     private GameObject currentSpritePrefab;
-    [SerializeField] bool useNewDialogueData = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created.
     void Start()
@@ -42,18 +40,11 @@ public class DialogueScript : MonoBehaviour
         {
             IsOpen = true;
             dialogueBox.SetActive(true);
-            if (useNewDialogueData) //Test new dialogue data script is here
-            {
-                StartCoroutine(routine: StepThroughDialogueData(dialogueObject));
-            }
-            else
-            {
-                StartCoroutine(routine: StepThroughDialogue(dialogueObject));
-            }
+            StartCoroutine(routine: StepThroughDialogueData(dialogueObject));
         }    
     }
 
-    //Skips Dialogue on button press.
+    /*//Skips Dialogue on button press.
     private IEnumerator StepThroughDialogue(DialogueObject dialogueObject)
     {
         foreach (string dialogue in dialogueObject.Dialogue)
@@ -63,7 +54,7 @@ public class DialogueScript : MonoBehaviour
 
         }
         CloseDialogueBox(dialogueObject);
-    }
+    }*/
 
     private IEnumerator StepThroughDialogueData(DialogueObject dialogueDataObject)
     {
@@ -98,6 +89,8 @@ public class DialogueScript : MonoBehaviour
         textLabel.text = string.Empty;
         cooldownTimer = cooldown;
 
+        Destroy(currentSpritePrefab);
+        currentSpritePrefab = null;
         GameEventsManager.instance.dialogueEvents.FinishedDialogue(dialogueObject);
     }
 

@@ -15,3 +15,12 @@ MonoBehaviour:
   dialogue:
   - ' Uburden myself? '
   - The pages...
+  data:
+  - dialogue: ' Uburden myself? '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: The pages...
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

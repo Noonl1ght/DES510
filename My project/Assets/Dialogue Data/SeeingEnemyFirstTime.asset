@@ -17,5 +17,20 @@ MonoBehaviour:
   - 'Oh hell.  '
   - 'I must be in a nightmare. '
   - 'I can''t let that thing see me. '
-  id: 
-  icon: {fileID: 0}
+  data:
+  - dialogue: 'What! What is that? '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'Oh hell.  '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'I must be in a nightmare. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'I can''t let that thing see me. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

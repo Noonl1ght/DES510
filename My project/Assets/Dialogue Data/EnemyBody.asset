@@ -14,3 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
   - Is that a body?
+  data:
+  - dialogue: Is that a body?
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

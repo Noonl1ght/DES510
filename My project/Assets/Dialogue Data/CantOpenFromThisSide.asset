@@ -14,3 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
   - I can't open it from this side.
+  data:
+  - dialogue: I can't open it from this side.
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
