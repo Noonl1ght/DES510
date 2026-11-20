@@ -20,3 +20,29 @@ MonoBehaviour:
   - "The Beast\u2019s grip tightened."
   - " It's too-sharp claws bit into his shoulder and the boy dug his nails into his
     palm to hide his pain.\u2019"
+  data:
+  - dialogue: '*A page from a picture book*'
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: "\u2018The boy stared into large eyes, so similar to his own.  "
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: His hand trembled in anticipation of what was to happen next.
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: "\u201CWhat are you waiting for?\u201D"
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: "The Beast\u2019s grip tightened."
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: " It's too-sharp claws bit into his shoulder and the boy dug his nails
+      into his palm to hide his pain.\u2019"
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

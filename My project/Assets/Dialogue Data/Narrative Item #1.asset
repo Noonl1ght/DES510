@@ -13,3 +13,4 @@ MonoBehaviour:
   m_Name: Narrative Item #1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue: []
+  data: []

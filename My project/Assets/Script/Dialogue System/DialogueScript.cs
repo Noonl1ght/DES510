@@ -7,7 +7,6 @@ using static TypeWriterEffect;
 
 public class DialogueScript : MonoBehaviour
 {
-
     //public TextMeshProUGUI textComponent;
     public TMP_Text textLabel;
     [SerializeField] private GameObject dialogueBox;
@@ -19,6 +18,8 @@ public class DialogueScript : MonoBehaviour
 
     [SerializeField] float cooldown = 0;
     float cooldownTimer;
+
+    private GameObject currentSpritePrefab;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created.
     void Start()
@@ -39,11 +40,11 @@ public class DialogueScript : MonoBehaviour
         {
             IsOpen = true;
             dialogueBox.SetActive(true);
-            StartCoroutine(routine: StepThroughDialogue(dialogueObject));
+            StartCoroutine(routine: StepThroughDialogueData(dialogueObject));
         }    
     }
 
-    //Skips Dialogue on button press.
+    /*//Skips Dialogue on button press.
     private IEnumerator StepThroughDialogue(DialogueObject dialogueObject)
     {
         foreach (string dialogue in dialogueObject.Dialogue)
@@ -53,6 +54,31 @@ public class DialogueScript : MonoBehaviour
 
         }
         CloseDialogueBox(dialogueObject);
+    }*/
+
+    private IEnumerator StepThroughDialogueData(DialogueObject dialogueDataObject)
+    {
+        foreach (DialogueData data in dialogueDataObject.data)
+        {
+            HandleSprite(data);
+            yield return typeWriterEffect.Run(data.dialogue, textLabel);
+            yield return new WaitUntil(() => _IAPickup.IsPressed());
+
+        }
+        CloseDialogueBox(dialogueDataObject);
+    }
+
+    private void HandleSprite(DialogueData dialogueData)
+    {
+        if (dialogueData.removeSprite)
+        {
+            Destroy(currentSpritePrefab);
+            currentSpritePrefab = null;
+        }
+        if (dialogueData.createSprite)
+        {
+            currentSpritePrefab = Instantiate(dialogueData.spritePrefab, this.transform);
+        }
     }
 
     //Closes Dialogue Box.
@@ -63,6 +89,8 @@ public class DialogueScript : MonoBehaviour
         textLabel.text = string.Empty;
         cooldownTimer = cooldown;
 
+        Destroy(currentSpritePrefab);
+        currentSpritePrefab = null;
         GameEventsManager.instance.dialogueEvents.FinishedDialogue(dialogueObject);
     }
 

@@ -18,3 +18,18 @@ MonoBehaviour:
   - "Yet his small hands held tightly to the softness of her dress, desperate to
     savor the strange feeling.\u2019"
   - 'I was all alone. '
+  data:
+  - dialogue: "\u2018The woman turned away, as if her ignorance would save the boy
+      from the wolf\u2019s wrath. "
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: "Yet his small hands held tightly to the softness of her dress, desperate
+      to savor the strange feeling.\u2019"
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'I was all alone. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

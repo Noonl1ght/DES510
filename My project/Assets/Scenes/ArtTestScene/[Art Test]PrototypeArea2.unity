@@ -21102,6 +21102,51 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1520992028767569009, guid: a6df53ed44cf82443bcf0500cc08777c, type: 3}
   m_PrefabInstance: {fileID: 981085174}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &986002306
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 986002308}
+  - component: {fileID: 986002307}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &986002307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986002306}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afaa290c5e9537f4d810fb3c441a7985, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DataCopy
+  dialogues: []
+--- !u!4 &986002308
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 986002306}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -31.42003, y: 10.26055, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &988876045
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22123,6 +22168,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7ccd99a8bb69de4b91840ab7dc5d7d7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChaseSceneDirector
+  TargetEnemy: {fileID: 0}
+  TargetDoor: {fileID: 0}
+  EscapedDialogue: {fileID: 0}
+  dialogueScript: {fileID: 0}
+  ChaseAreaMusic: {fileID: 0}
+  SpaceSwitchDamper: 0.8
+  LeftSpaceValue: 0
 --- !u!1001 &1034998351
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22978,6 +23030,8 @@ MonoBehaviour:
   SpaceSwitchDamper: 0.05
   UpRightSpaceValue: 0.955
   DownLeftSpaceValue: 0
+  UpperAreaAmbienceLoopParameter: 0
+  LowerAreaAmbienceLoopParameter: 0
 --- !u!68 &1079932109
 EdgeCollider2D:
   m_ObjectHideFlags: 0
@@ -43143,8 +43197,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FinaleMachine
   dialogueObject: {fileID: 11400000, guid: 70a861023aac6d446a25ad45b8a6cbed, type: 2}
+  scaleDialogueBehaviour: {fileID: 0}
+  scaleDialogueCompletedBehaviour: {fileID: 0}
   DB: {fileID: 666107387}
   buttonText: {fileID: 996884271}
+  Pages: []
   DoorToOpen:
   - {fileID: 1969965052}
 --- !u!61 &1653125218
@@ -62664,6 +62721,7 @@ MonoBehaviour:
   textLabel: {fileID: 881410581}
   dialogueBox: {fileID: 666107387}
   cooldown: 2
+  useNewDialogueData: 0
 --- !u!114 &1937838723
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -86314,3 +86372,4 @@ SceneRoots:
   - {fileID: 428665074}
   - {fileID: 1656944278}
   - {fileID: 947586759}
+  - {fileID: 986002308}
