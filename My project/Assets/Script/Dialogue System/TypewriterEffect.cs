@@ -19,7 +19,7 @@ public class TypeWriterEffect : MonoBehaviour
 
     void Start()
     {
-        beepSpeech = FMODUnity.RuntimeManager.CreateInstance("event:/SpeakBeep 2");
+
     }
 
     private void PlayBeepSound(int charIndex)
@@ -30,9 +30,9 @@ public class TypeWriterEffect : MonoBehaviour
         {
             //beepSpeech.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
             //beepSpeech.release();
-            
+            beepSpeech = FMODUnity.RuntimeManager.CreateInstance("event:/SpeakBeep 2");
             beepSpeech.start();
-            
+            beepSpeech.release(); // Auto release the instance after it has finished playing            
             //Debug.Log("Beep start, char index :" + charIndex);
 
         }
