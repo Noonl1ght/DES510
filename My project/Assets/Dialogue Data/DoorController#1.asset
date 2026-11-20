@@ -17,6 +17,8 @@ MonoBehaviour:
   - '''Pain weighs heavy upon the soul when borne alone.'
   - Find solace in my loving arms.
   - Unburden your anguish to find the answers you seek.'
+  - '*A door has opened*'
+  data: []
   data:
   - dialogue: '*There is a plaque at the base of the statue*'
     spritePrefab: {fileID: 0}
