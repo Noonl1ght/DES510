@@ -6,7 +6,7 @@ public class ItemDestruction : MonoBehaviour,IInteractable
 {
     private InputAction _IAPickup;
 
-    [SerializeField] private DialogueObject dialogueObject;
+    [SerializeField] public DialogueObject dialogueObject;
     [SerializeField] private GameObject DB;
 
     [SerializeField] private GameObject buttonText;
