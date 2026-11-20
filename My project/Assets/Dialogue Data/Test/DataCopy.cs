@@ -9,7 +9,7 @@ public class DataCopy : MonoBehaviour
 {
     [SerializeField] List<DialogueObject> dialogues;
 
-
+    /*
     private void Start()
     {
         dialogues = FindAllScriptableObjectsOfType<DialogueObject>("t:DialogueObject", "Assets/Dialogue Data");
@@ -37,4 +37,5 @@ public class DataCopy : MonoBehaviour
             .Select(guid => AssetDatabase.LoadAssetAtPath<T>(AssetDatabase.GUIDToAssetPath(guid)))
             .ToList();
     }
+    */
 }
