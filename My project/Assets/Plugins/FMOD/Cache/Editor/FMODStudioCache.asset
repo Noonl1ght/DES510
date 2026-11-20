@@ -286,10 +286,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639307661941422198
+  lastModified: 639307696551942619
   FileSizes:
   - Name: Desktop
-    Value: 7534656
+    Value: 7545888
   Exists: 1
 --- !u!114 &-5036733715900455360
 MonoBehaviour:
@@ -519,10 +519,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639307661941477932
+  lastModified: 639307696551972775
   FileSizes:
   - Name: Desktop
-    Value: 3220
+    Value: 3266
   Exists: 1
 --- !u!114 &-2453818229656338379
 MonoBehaviour:
@@ -798,6 +798,7 @@ MonoBehaviour:
   - {fileID: -2453818229656338379}
   - {fileID: -8287072511182104}
   - {fileID: -6288374152443191637}
+  - {fileID: 935127881504328705}
   EditorParameters:
   - {fileID: 507849394409745411}
   MasterBanks:
@@ -805,7 +806,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639307661941477932
+  cacheTime: 639307696551972775
   SerializableEventsDict:
   - key: event:/ItemSelect
     index: 0
@@ -893,6 +894,8 @@ MonoBehaviour:
     index: 41
   - key: event:/Ambience2D
     index: 42
+  - key: event:/cowFall
+    index: 43
 --- !u!114 &155609263026990727
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -971,6 +974,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 22000
+--- !u!114 &935127881504328705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/cowFall
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/cowFall
+  Guid:
+    Data1: 1075405252
+    Data2: 1297545744
+    Data3: 2013342653
+    Data4: -1070867653
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 950
 --- !u!114 &1363407923154654654
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1431,7 +1461,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 2204
+  Length: 3304
 --- !u!114 &6033367783303661668
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -13,7 +13,7 @@ public class TypeWriterEffect : MonoBehaviour
     FMOD.Studio.EventInstance beepSpeech;
     //[SerializeField] int beepSpacing = 6;
     [Range(1,12)]
-    [SerializeField] private int freqLevel = 3;
+    [SerializeField] private int freqLevel = 5;
     
 
 

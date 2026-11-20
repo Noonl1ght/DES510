@@ -138,6 +138,9 @@
 	</object>
 	<object class="MixerBusPanner" id="{138d60ec-b840-4339-bef5-f033b1353a8a}" />
 	<object class="EventSound" id="{367e98dc-7141-49d3-b0cb-c7312c51110f}">
+		<property name="isCutoff">
+			<value>true</value>
+		</property>
 		<property name="length">
 			<value>17.5</value>
 		</property>
@@ -166,12 +169,16 @@
 		</relationship>
 	</object>
 	<object class="EventSound" id="{8432e4fd-75c5-41e6-af91-cdfca93b1d74}">
+		<property name="isCutoff">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>15.5</value>
 		</property>
 		<property name="length">
 			<value>26.5</value>
 		</property>
+		<property name="name" />
 		<relationship name="fadeInCurve">
 			<destination>{feef5271-2030-4ff7-ae6f-b0c889479d9f}</destination>
 		</relationship>
@@ -211,6 +218,9 @@
 		</relationship>
 	</object>
 	<object class="EventSound" id="{3eb19e65-6f66-41e5-8c6e-74f137c9e220}">
+		<property name="isCutoff">
+			<value>true</value>
+		</property>
 		<property name="start">
 			<value>40</value>
 		</property>
