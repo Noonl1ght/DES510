@@ -18,3 +18,18 @@ MonoBehaviour:
   - "The man\u2019s head pounds something fierce and yet he laughs and laughs and
     laughs until her voice fades into the static of the TV.\u2019"
   - 'I never wanted it to be that way.  '
+  data:
+  - dialogue: "\u2018\u201CNo matter what you always say, you\u2019re just like your
+      bastard father,\u201D the woman screams. "
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: "The man\u2019s head pounds something fierce and yet he laughs and
+      laughs and laughs until her voice fades into the static of the TV.\u2019"
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'I never wanted it to be that way.  '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

@@ -16,3 +16,16 @@ MonoBehaviour:
   - '*A torn page from a picture book*'
   - 'I can''t read it like this. '
   - 'Maybe the other half is nearby. '
+  data:
+  - dialogue: '*A torn page from a picture book*'
+    spritePrefab: {fileID: 1120782615080565571, guid: 0f654c92b2147994ebfc654cdb7015db, type: 3}
+    createSprite: 1
+    removeSprite: 0
+  - dialogue: 'I can''t read it like this. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'Maybe the other half is nearby. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

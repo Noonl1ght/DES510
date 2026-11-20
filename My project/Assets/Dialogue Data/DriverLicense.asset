@@ -21,3 +21,24 @@ MonoBehaviour:
     374 N Walnut Dr, KY 37809'
   - "DOB: 08/13/1973 \r\nISS: 03/22/2010"
   - 'Heath. Maybe he''s inside '
+  data:
+  - dialogue: '*a driver license*'
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'Kentucky
+
+      Reeves, Heath
+
+      374 N Walnut Dr, KY 37809'
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: "DOB: 08/13/1973 \r\nISS: 03/22/2010"
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'Heath. Maybe he''s inside '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
