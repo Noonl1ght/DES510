@@ -93,10 +93,14 @@ public class LockedDoor : MonoBehaviour,IInteractable
 
     IEnumerator PlayDisappearAnimation()
     {
+        FMODUnity.RuntimeManager.PlayOneShot("event:/cowSeeSquish");
+
         transition.TransitionOut();
         yield return new WaitForSeconds(1);
         lockedDoorObject.SetActive(false);
-        FMODUnity.RuntimeManager.PlayOneShot("event:/cowSeeSquish");
+
+        FMODUnity.RuntimeManager.PlayOneShot("event:/cowFall");
+
         transition.TransitionIn();
         yield return new WaitForSeconds(2);
         ShowUnlockedDialogue();

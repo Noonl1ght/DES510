@@ -617,7 +617,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.49823612, y: 0.15469451}
-    oldSize: {x: 5.6825395, y: 2.1193275}
+    oldSize: {x: 7.16, y: 2.6703527}
     newSize: {x: 5.6825395, y: 2.1193275}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -7157,7 +7157,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.49823612, y: 0.15469451}
-    oldSize: {x: 5.6825395, y: 2.1193275}
+    oldSize: {x: 7.16, y: 2.6703527}
     newSize: {x: 5.6825395, y: 2.1193275}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -12424,7 +12424,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.4987405, y: 0.33447278}
-    oldSize: {x: 14.13492, y: 7.493054}
+    oldSize: {x: 17.81, y: 9.441248}
     newSize: {x: 14.13492, y: 7.493054}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -12470,7 +12470,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.4987405, y: 0.33447278}
-    oldSize: {x: 14.13492, y: 7.493054}
+    oldSize: {x: 17.81, y: 9.441248}
     newSize: {x: 14.13492, y: 7.493054}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -12516,7 +12516,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.4987405, y: 0.33447278}
-    oldSize: {x: 14.13492, y: 7.493054}
+    oldSize: {x: 17.81, y: 9.441248}
     newSize: {x: 14.13492, y: 7.493054}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -12562,7 +12562,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.4987405, y: 0.33447278}
-    oldSize: {x: 14.13492, y: 7.493054}
+    oldSize: {x: 17.81, y: 9.441248}
     newSize: {x: 14.13492, y: 7.493054}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -17239,7 +17239,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TypewriterEffect
   typeWriterSpeed: 50
   isPlayingAudio: 0
-  freqLevel: 3
+  freqLevel: 2
 --- !u!114 &1820794217
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -44436,7 +44436,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.49823612, y: 0.15469451}
-    oldSize: {x: 5.6825395, y: 2.1193275}
+    oldSize: {x: 7.16, y: 2.6703527}
     newSize: {x: 5.6825395, y: 2.1193275}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -44856,7 +44856,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.49823612, y: 0.15469451}
-    oldSize: {x: 5.6825395, y: 2.1193275}
+    oldSize: {x: 7.16, y: 2.6703527}
     newSize: {x: 5.6825395, y: 2.1193275}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -45467,7 +45467,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -30.98
+      value: -30.18
       objectReference: {fileID: 0}
     - target: {fileID: 710933928922960465, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: m_LocalPosition.z
