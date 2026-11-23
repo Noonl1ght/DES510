@@ -53,7 +53,7 @@
 			<destination>{1aa3bf00-9f77-4b89-8bff-22f2151254d1}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{b217f454-69f7-44eb-be82-a358683fd92a}</destination>
+			<destination>{80e98148-1412-4deb-80e1-e041bf117a2e}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{a1adc38e-d4cf-4604-90a6-595d5b3ed90d}" />
@@ -101,7 +101,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{19929a5a-4a5b-4a31-a4e0-a6a9d90577d3}">
 		<property name="volume">
-			<value>-4</value>
+			<value>-11.5</value>
 		</property>
 		<property name="name">
 			<value>Audio 1</value>
@@ -140,7 +140,7 @@
 	<object class="MixerBusFader" id="{e8dbc9a1-0345-46b2-b6ad-19236ba36248}" />
 	<object class="AutomationPoint" id="{33214064-d428-44a9-8e80-4457b0d54a79}">
 		<property name="position">
-			<value>0.80000000000000004</value>
+			<value>0.44</value>
 		</property>
 		<property name="value">
 			<value>1</value>

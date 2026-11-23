@@ -4847,8 +4847,9 @@ GameObject:
   - component: {fileID: 710933928922960465}
   - component: {fileID: 4893911795987935091}
   - component: {fileID: 1529208980115109083}
-  - component: {fileID: 663130320537550881}
+  - component: {fileID: 9065193214566576330}
   - component: {fileID: 630054612092007796}
+  - component: {fileID: 4193797865089667955}
   m_Layer: 8
   m_Name: Heath
   m_TagString: Player
@@ -4887,8 +4888,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movement
   dialogueScript: {fileID: 0}
+  Inventory: {fileID: 0}
   animator: {fileID: 4271516024014355190}
   movSpeed: 3
+  startingDirection: 0
 --- !u!50 &1529208980115109083
 Rigidbody2D:
   serializedVersion: 5
@@ -4916,8 +4919,8 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!61 &663130320537550881
-BoxCollider2D:
+--- !u!70 &9065193214566576330
+CapsuleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4950,18 +4953,9 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.0035951734}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0, y: 0}
-    oldSize: {x: 0, y: 0}
-    newSize: {x: 0, y: 0}
-    adaptiveTilingThreshold: 0
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 0.5639361, y: 0.39358175}
-  m_EdgeRadius: 0
+  m_Offset: {x: 0, y: 0}
+  m_Size: {x: 0.46, y: 0.27}
+  m_Direction: 1
 --- !u!114 &630054612092007796
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5075,11 +5069,28 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 88afd077-ee8c-4eb8-9dcd-5f412ef60827
+    m_ActionName: 'Player/Menu[/Keyboard/x]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!210 &4193797865089667955
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3221617635676471718}
+  m_Enabled: 1
+  m_SortingLayerID: 1496818177
+  m_SortingLayer: 3
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
 --- !u!1 &5159618158800633855
 GameObject:
   m_ObjectHideFlags: 0
@@ -5144,7 +5155,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a45ebc979fc0aae498f58c4c51177daf, type: 2}
+  - {fileID: 2100000, guid: b1512ad4ce14f7642899d02f3bbf7152, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -10308,7 +10319,7 @@ ParticleSystemRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 1496818177
   m_SortingLayer: 3
-  m_SortingOrder: 1
+  m_SortingOrder: 0
   m_MaskInteraction: 0
   m_RenderMode: 0
   m_MeshDistribution: 0

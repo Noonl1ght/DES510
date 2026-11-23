@@ -1,5 +1,7 @@
+using NUnit.Framework;
 using TMPro;
 using UnityEngine;
+using System.Collections.Generic;
 
 public class UIManager : MonoBehaviour
 {
@@ -29,7 +31,12 @@ public class UIManager : MonoBehaviour
     {
         itemDescription.text = "";
 
-        string[] temp = itemData.Dialogue;
+        List<string> temp = new List<string>();
+
+        foreach (DialogueData data in itemData.Data) //extracting string from each data object
+        {
+            temp.Add(data.dialogue);
+        }
 
         foreach (string text in temp)
         {

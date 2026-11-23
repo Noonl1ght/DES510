@@ -13,7 +13,19 @@ MonoBehaviour:
   m_Name: noKey
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - A grotesque cow-plant... thing?
-  - I feel like it's missing something.
-  id: 
-  icon: {fileID: 0}
+  - "*A half rotted cow head*\t\n"
+  - '*A torn page from a picture book rests in the creature''s mouth*'
+  - 'It''s been ripped in half. '
+  data:
+  - dialogue: "*A half rotted cow head*\t\n"
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: '*A torn page from a picture book rests in the creature''s mouth*'
+    spritePrefab: {fileID: 1574875372272315170, guid: 6ec3e4803c7202b45abedcf81b9a5bcf, type: 3}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'It''s been ripped in half. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

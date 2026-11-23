@@ -1,20 +1,31 @@
 using System.Collections;
 using UnityEngine;
+using FMODUnity;
 
 public class LockedDoor : MonoBehaviour,IInteractable
 {
     [SerializeField] private DialogueObject noKeyDialogueObject;
     [SerializeField] private DialogueObject hasKeyDialogueObject;
+    [SerializeField] private DialogueObject UnlockedDialogueObject;
 
     [SerializeField] private GameObject buttonText;
-
     [SerializeField] private GameObject Key;
-
-    [SerializeField] private GameObject DB;
+    [SerializeField] private GameObject lockedDoorObject; 
 
     [SerializeField] ScreenTransition transition;
-    bool isTransition = false;
-    private bool InRange;
+
+    bool hasKey = false;
+    Movement playerMovement;
+
+    private void OnEnable()
+    {
+        GameEventsManager.instance.dialogueEvents.onFinishedDialogue += FinishedDialogue;
+    }
+
+    private void OnDisable()
+    {
+        GameEventsManager.instance.dialogueEvents.onFinishedDialogue -= FinishedDialogue;
+    }
 
     void Awake()
     {
@@ -26,7 +37,6 @@ public class LockedDoor : MonoBehaviour,IInteractable
     {
         if (other.CompareTag("Player") && other.TryGetComponent(out Movement movement))
         {
-            InRange = true;
             buttonText.SetActive(true);
             movement.Interactable = this;
         }
@@ -34,11 +44,9 @@ public class LockedDoor : MonoBehaviour,IInteractable
 
     void FixedUpdate()
     {
-        if (Key == null && DB.activeSelf && !isTransition && InRange)
+        if(Key == null)
         {
-            isTransition = true;
-            StartCoroutine(WaitForTransition());
-            transition.TransitionOut();
+            hasKey = true;
         }
     }
 
@@ -47,33 +55,54 @@ public class LockedDoor : MonoBehaviour,IInteractable
     {
         if (other.CompareTag("Player") && other.TryGetComponent(out Movement movement))
         {
-            if (movement.Interactable is LockedDoor lockedDoor && lockedDoor == this)
-            {
-                InRange = false;
-                movement.Interactable = null;
-                buttonText.SetActive(false);
-            }
+            movement.Interactable = null;
+            buttonText.SetActive(false);
         }
     }
 
     //Referencing movment and Dialogue Script to interact with object.
     public void Interact(Movement movement)
     {
-        if (Key == null)
-        {
-            movement.DialogueScript.ShowDialogue(hasKeyDialogueObject);
-        }
-        else
-        {
-            movement.DialogueScript.ShowDialogue(noKeyDialogueObject);
+        playerMovement = movement;
 
+        if (!hasKey)
+        {
+            playerMovement.DialogueScript.ShowDialogue(noKeyDialogueObject);
+            return;
+        }
+
+        playerMovement.DialogueScript.ShowDialogue(hasKeyDialogueObject);
+    }
+
+    private void FinishedDialogue(DialogueObject dialogueObject)
+    {
+        if(dialogueObject == hasKeyDialogueObject)
+        {
+            StartCoroutine(PlayDisappearAnimation());
+        }
+        if(dialogueObject == UnlockedDialogueObject)
+        {
+            this.gameObject.SetActive(false);
         }
     }
 
-    IEnumerator WaitForTransition()
+    private void ShowUnlockedDialogue()
     {
+        playerMovement.DialogueScript.ShowDialogue(UnlockedDialogueObject);
+    }
+
+    IEnumerator PlayDisappearAnimation()
+    {
+        FMODUnity.RuntimeManager.PlayOneShot("event:/cowSeeSquish");
+
+        transition.TransitionOut();
         yield return new WaitForSeconds(1);
-        gameObject.SetActive(false);
+        lockedDoorObject.SetActive(false);
+
+        FMODUnity.RuntimeManager.PlayOneShot("event:/cowFall");
+
         transition.TransitionIn();
+        yield return new WaitForSeconds(2);
+        ShowUnlockedDialogue();
     }
 }

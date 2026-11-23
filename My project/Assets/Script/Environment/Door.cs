@@ -19,7 +19,7 @@ public class Door : MonoBehaviour, IInteractable
     bool HasPlayed;
     private InputAction _IAPickup;
 
-    private bool InRange;
+    //private bool InRange;
 
     void Awake()
     {
@@ -36,7 +36,7 @@ public class Door : MonoBehaviour, IInteractable
     {
         if (other.CompareTag("Player") && other.TryGetComponent(out Movement movement))
         {
-            InRange = true;
+            //InRange = true;
             buttonText.SetActive(true);
             movement.Interactable = this;
         }
@@ -48,7 +48,7 @@ public class Door : MonoBehaviour, IInteractable
         {
             if (movement.Interactable is ItemDestruction itemDestruction && itemDestruction == this)
             {
-                InRange = false;
+                //InRange = false;
                 movement.Interactable = null;
                 buttonText.SetActive(false);
             }

@@ -13,4 +13,22 @@ MonoBehaviour:
   m_Name: MachineRoom
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   dialogue:
-  - Seems the controller is in there
+  - 'What is that?
+
+'
+  - 'I feel drawn to it.
+
+'
+  data:
+  - dialogue: 'What is that?
+
+'
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: 'I feel drawn to it.
+
+'
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0

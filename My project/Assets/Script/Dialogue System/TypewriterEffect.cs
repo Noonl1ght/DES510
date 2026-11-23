@@ -3,6 +3,7 @@ using System.Collections;
 using TMPro;
 using FMODUnity;
 using System.Runtime.CompilerServices;
+using Unity.VisualScripting;
 
 public class TypeWriterEffect : MonoBehaviour
 {
@@ -10,14 +11,15 @@ public class TypeWriterEffect : MonoBehaviour
     [SerializeField] private float typeWriterSpeed = 50f;
     [SerializeField] private bool isPlayingAudio;
     FMOD.Studio.EventInstance beepSpeech;
-    //[SerializeField] int beepSpacing = 6;
+    
     [Range(1,12)]
     [SerializeField] private int freqLevel = 3;
+    
 
 
     void Start()
     {
-        beepSpeech = FMODUnity.RuntimeManager.CreateInstance("event:/SpeakBeep 2");
+
     }
 
     private void PlayBeepSound(int charIndex)
@@ -26,11 +28,11 @@ public class TypeWriterEffect : MonoBehaviour
 
         if (charIndex % freqLevel == 0)
         {
-            beepSpeech.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
-            //beepSpeech.release();
-
+            
+            beepSpeech = FMODUnity.RuntimeManager.CreateInstance("event:/SpeakBeep 2");
             beepSpeech.start();
-            Debug.Log("Beep start, char index :" + charIndex);
+            beepSpeech.release(); // Auto release the instance after it has finished playing            
+            //Debug.Log("Beep start, char index :" + charIndex);
 
         }
     }
@@ -55,7 +57,7 @@ public class TypeWriterEffect : MonoBehaviour
             t += Time.deltaTime * typeWriterSpeed;
             charIndex = Mathf.FloorToInt(t);
             charIndex = Mathf.Clamp(value: charIndex, min: 0, max: textToType.Length);
-            //beepSpeech.start();
+            
 
 
             textLabel.text = textToType.Substring(startIndex: 0, length: charIndex);

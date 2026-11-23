@@ -17,3 +17,20 @@ MonoBehaviour:
   - "'The Boy and the Beast'\n "
   - ' It seems there is a small note at the bottom. '
   - ' "Seek the truth within the missing pages." '
+  data:
+  - dialogue: '*Cover of a children''s picture book* '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: "'The Boy and the Beast'\n "
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: ' It seems there is a small note at the bottom. '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
+  - dialogue: ' "Seek the truth within the missing pages." '
+    spritePrefab: {fileID: 0}
+    createSprite: 0
+    removeSprite: 0
