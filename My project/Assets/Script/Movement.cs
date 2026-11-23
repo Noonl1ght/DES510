@@ -11,7 +11,8 @@ public class Movement : MonoBehaviour
 {
     //referencing UI dialogue box
     [SerializeField] private DialogueScript dialogueScript;
-    [SerializeField] private GameObject Inventory;
+    [SerializeField] private GameObject UI_Inventory;
+    private Inventory inventory;
 
     //getter
     public DialogueScript DialogueScript => dialogueScript;
@@ -47,6 +48,7 @@ public class Movement : MonoBehaviour
         SaveObject saveObject = JsonUtility.FromJson<SaveObject>(json);
         Debug.Log(saveObject.position);*/
 
+        inventory = new Inventory();
     }
 
     private void Start()
@@ -72,7 +74,7 @@ public class Movement : MonoBehaviour
                 Time.timeScale = 1;
             }
 
-            Inventory.SetActive(!Inventory.activeSelf);
+            UI_Inventory.SetActive(!UI_Inventory.activeSelf);
         }
     }
 

@@ -10,6 +10,21 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameObject UnknownItemInventory;
     [SerializeField] private GameObject TargetItem;
 
+    private Inventory inventory;
+    private Transform itemSlotContainer;
+    private Transform itemSlotTemplate;
+
+    private void Awake()
+    {
+        itemSlotContainer = transform.Find("itemSlotContainer");
+        itemSlotTemplate = itemSlotContainer.Find("itemSlotTemplate");
+    }
+
+    public void SetInventory(Inventory inventory)
+    {
+        this.inventory = inventory;
+    }
+
     public void OnItemPress()
     {
         itemDescription.text = "";
