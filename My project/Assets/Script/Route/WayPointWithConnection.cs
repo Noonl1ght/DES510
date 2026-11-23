@@ -15,7 +15,7 @@ public class WayPointWithConnections : MonoBehaviour
     }
     void OnTriggerEnter2D(Collider2D other)
     {
-        Debug.Log($"{name}: {other.name} entered way point");
+        //Debug.Log($"{name}: {other.name} entered way point");
         var ep = other.GetComponent<EnemyPatrol>();
         if (ep == null) return;
         if (ep != route.enemy) return;
