@@ -11,6 +11,7 @@ public class ChaseSceneDirector : MonoBehaviour
     [SerializeField] private EnemyResetPlayer Reset;
     [SerializeField] private GameObject TargetEnemy;// Reference to the specific enemy that should reset when the player respawns
     [SerializeField] private GameObject TargetDoor;// Reference to the specific door that should close when the player exits the chasing area
+    [SerializeField] private GameObject GetOut;
 
     private Vector2 EnterPosition;
     private Vector2 ExitPosition;
@@ -122,6 +123,7 @@ public class ChaseSceneDirector : MonoBehaviour
         yield return new WaitForSeconds(1f);
         //yield return new WaitForSeconds(transition.FadeOutDuration); 
         transition.TransitionIn();
+        Player.transform.position = GetOut.transform.position;
         if (Door != null) Door.SetActive(true);
         PatrolRoute.SetActive(true);
         dialogueScript.ShowDialogue(EscapedDialogue);
