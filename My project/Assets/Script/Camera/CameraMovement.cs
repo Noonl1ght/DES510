@@ -1,4 +1,5 @@
-using UnityEngine;
+﻿using UnityEngine;
+using System.Collections.Generic;
 
 public class CameraMovement : MonoBehaviour
 {
@@ -9,90 +10,119 @@ public class CameraMovement : MonoBehaviour
 
     [Header("Boundaries")]
     public Collider2D[] boundaries;
+    private Collider2D[] verticalBoundaries;
+    private Collider2D[] horizontalBoundaries;
 
-    [Header("Out Of View")]
-    public float tolerence = 0.5f;
-
+    private Vector2 desired;
     private Vector2 velocity;
     private Camera cam;
     private float fixedZ;
 
     void Awake()
     {
-        target = GameObject.FindGameObjectWithTag("Player").transform;
+        if (target == null)
+        {
+            var player = GameObject.FindGameObjectWithTag("Player");
+            if (player != null) target = player.transform;
+        }
         cam = GetComponent<Camera>();
         fixedZ = transform.position.z;
+
+        // init boundaries
+        ClassifyBoundaries();
+    }
+
+    private void ClassifyBoundaries()
+    {
+        if (boundaries == null || boundaries.Length == 0)
+        {
+            verticalBoundaries = new Collider2D[0];
+            horizontalBoundaries = new Collider2D[0];
+            return;
+        }
+
+        List<Collider2D> vList = new List<Collider2D>();
+        List<Collider2D> hList = new List<Collider2D>();
+
+        foreach (var col in boundaries)
+        {
+            if (col == null) continue;
+            Bounds b = col.bounds;
+
+            if (b.size.y >= b.size.x) vList.Add(col);
+
+            if (b.size.x >= b.size.y) hList.Add(col);
+        }
+
+        verticalBoundaries = vList.ToArray();
+        horizontalBoundaries = hList.ToArray();
     }
 
     void FixedUpdate()
     {
         if (target == null) return;
 
-        // 1. target follow point = target + offset
-        Vector2 followTarget = (Vector2)target.position + offset;
+        Vector2 playerPos = target.position;
+        desired = playerPos + offset;
 
-        // 2. target out of view? (tolerence)
-        bool outOfView = IsOutOfView(followTarget);
-
-        // 3. push out of boundaries, get final target
-        Vector2 finalTarget = outOfView ? followTarget : PushOutOfBoundaries(followTarget);
-
-        // 4. final smooth damp
-        Vector2 current = transform.position;
-        Vector2 smoothed = Vector2.SmoothDamp(current, finalTarget, ref velocity, smoothTime);
-
-        transform.position = new Vector3(smoothed.x, smoothed.y, fixedZ);
-    }
-
-    private bool IsOutOfView(Vector2 followTarget)
-    {
+        float halfW = cam.orthographicSize * cam.aspect;
         float halfH = cam.orthographicSize;
-        float halfW = halfH * cam.aspect;
-        Vector2 camPos = transform.position;
 
-        return followTarget.x < camPos.x - halfW - tolerence
-            || followTarget.x > camPos.x + halfW + tolerence
-            || followTarget.y < camPos.y - halfH - tolerence
-            || followTarget.y > camPos.y + halfH + tolerence;
-    }
+        float minX = float.NegativeInfinity, maxX = float.PositiveInfinity;
+        float minY = float.NegativeInfinity, maxY = float.PositiveInfinity;
 
-    private Vector2 PushOutOfBoundaries(Vector2 pos)
-    {
-        if (boundaries == null || boundaries.Length == 0) return pos;
-
-        float halfH = cam.orthographicSize;
-        float halfW = halfH * cam.aspect;
-
-        foreach (var col in boundaries)
+        if (verticalBoundaries != null)
         {
-            if (col == null) continue;
+            foreach (var col in verticalBoundaries)
+            {
+                if (col == null) continue;
+                Bounds b = col.bounds;
 
-            Bounds b = col.bounds;
+                // 1. if player is in range
+                bool playerInYRange = playerPos.y > b.min.y && playerPos.y < b.max.y;
 
-            float camMinX = pos.x - halfW, camMaxX = pos.x + halfW;
-            float camMinY = pos.y - halfH, camMaxY = pos.y + halfH;
+                // 2. if camera is overlaping
+                bool yOverlap = (transform.position.y + halfH > b.min.y) && (transform.position.y - halfH < b.max.y);
 
-            // not intersecting, skip
-            if (camMaxX <= b.min.x || camMinX >= b.max.x ||
-                camMaxY <= b.min.y || camMinY >= b.max.y)
-                continue;
-
-            // minimum penetration direction, push fully (damping handled by final SmoothDamp)
-            float pushLeft = b.min.x - camMaxX;
-            float pushRight = b.max.x - camMinX;
-            float pushDown = b.min.y - camMaxY;
-            float pushUp = b.max.y - camMinY;
-
-            float minPush = Mathf.Min(
-                Mathf.Abs(pushLeft), Mathf.Abs(pushRight),
-                Mathf.Abs(pushDown), Mathf.Abs(pushUp));
-
-            if (minPush == Mathf.Abs(pushLeft)) pos.x += pushLeft;
-            else if (minPush == Mathf.Abs(pushRight)) pos.x += pushRight;
-            else if (minPush == Mathf.Abs(pushDown)) pos.y += pushDown;
-            else pos.y += pushUp;
+                if (playerInYRange && yOverlap) // if both condition met, adjust camera on this axis
+                {
+                    if (playerPos.x <= b.center.x)
+                        maxX = Mathf.Min(maxX, b.min.x - halfW);
+                    else
+                        minX = Mathf.Max(minX, b.max.x + halfW);
+                }
+            }
         }
 
-        return pos;
+        if (horizontalBoundaries != null)
+        {
+            foreach (var col in horizontalBoundaries)
+            {
+                if (col == null) continue;
+                Bounds b = col.bounds;
+
+                // 1. if player is in range
+                bool playerInXRange = playerPos.x > b.min.x && playerPos.x < b.max.x;
+
+                // 2. if camera is overlaping
+                bool xOverlap = (transform.position.x + halfW > b.min.x) && (transform.position.x - halfW < b.max.x);
+
+                if (playerInXRange && xOverlap) // if both condition met, adjust camera on this axis
+                {
+                    if (playerPos.y <= b.center.y)
+                        maxY = Mathf.Min(maxY, b.min.y - halfH);
+                    else
+                        minY = Mathf.Max(minY, b.max.y + halfH);
+                }
+            }
+        }
+
+        // apply
+        desired.x = Mathf.Clamp(desired.x, minX, maxX);
+        desired.y = Mathf.Clamp(desired.y, minY, maxY);
+
+        // smooth
+        Vector2 smoothed = Vector2.SmoothDamp(transform.position, desired, ref velocity, smoothTime);
+        transform.position = new Vector3(smoothed.x, smoothed.y, fixedZ);
     }
 }
