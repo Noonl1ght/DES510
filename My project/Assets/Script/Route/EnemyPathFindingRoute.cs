@@ -43,7 +43,8 @@ public class EnemyPathFindingRoute : MonoBehaviour
     private void Awake()
     {
         target = GameObject.FindGameObjectWithTag("Player")?.transform;
-        targetclear = target;
+        var shadow = new GameObject("TargetClearShadow");
+        targetclear = shadow.transform;
         List<Vector2[]> obstaclePolygons = new();
         AgentRadius = GetAgentRadius();
         InflateCollidersOnMap();
