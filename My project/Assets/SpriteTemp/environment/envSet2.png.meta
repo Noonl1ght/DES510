@@ -210,6 +210,58 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
@@ -393,9 +445,9 @@ TextureImporter:
       name: envSet2_10
       rect:
         serializedVersion: 2
-        x: 605
+        x: 581
         y: 883
-        width: 32
+        width: 79
         height: 382
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -503,9 +555,9 @@ TextureImporter:
       name: envSet2_16
       rect:
         serializedVersion: 2
-        x: 1434
+        x: 1398
         y: 697
-        width: 75
+        width: 146
         height: 541
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -591,9 +643,9 @@ TextureImporter:
       name: envSet2_25
       rect:
         serializedVersion: 2
-        x: 82
+        x: 61
         y: 678
-        width: 37
+        width: 76
         height: 193
       alignment: 9
       pivot: {x: 0.59520245, y: 0.2724717}
@@ -613,12 +665,12 @@ TextureImporter:
       name: envSet2_26
       rect:
         serializedVersion: 2
-        x: 245
-        y: 507
-        width: 33
-        height: 376
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 229
+        y: 493
+        width: 67
+        height: 390
+      alignment: 9
+      pivot: {x: 0.5074627, y: 0.51794875}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -636,11 +688,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 392
-        y: 715
-        width: 54
-        height: 156
+        y: 710
+        width: 83
+        height: 161
       alignment: 9
-      pivot: {x: 0.71377224, y: 0.10389631}
+      pivot: {x: 0.4698795, y: 0.14906833}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -723,9 +775,9 @@ TextureImporter:
       name: envSet2_32
       rect:
         serializedVersion: 2
-        x: 151
+        x: 131
         y: 517
-        width: 36
+        width: 71
         height: 224
       alignment: 9
       pivot: {x: 0.54572976, y: 0.093332835}
