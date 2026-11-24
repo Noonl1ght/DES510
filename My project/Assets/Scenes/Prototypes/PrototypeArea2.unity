@@ -45576,7 +45576,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d7e10687f0e8b449b15b72f93c296c2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FinaleMachine
-  dialogueObject: {fileID: 11400000, guid: 70a861023aac6d446a25ad45b8a6cbed, type: 2}
+  DialogueObject: {fileID: 11400000, guid: 70a861023aac6d446a25ad45b8a6cbed, type: 2}
   scaleDialogueBehaviour: {fileID: 1653125220}
   scaleDialogueCompletedBehaviour: {fileID: 1653125219}
   DB: {fileID: 666107387}
