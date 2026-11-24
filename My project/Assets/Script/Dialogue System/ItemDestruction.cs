@@ -11,7 +11,16 @@ public class ItemDestruction : MonoBehaviour,IInteractable
 
     [SerializeField] private GameObject buttonText;
 
-    private bool InRange;
+
+    private void OnEnable()
+    {
+        GameEventsManager.instance.dialogueEvents.onStartingDialogue += DestroyItem;
+    }
+
+    private void OnDisable()
+    {
+        GameEventsManager.instance.dialogueEvents.onStartingDialogue -= DestroyItem;
+    }
 
     void Awake()
     {
@@ -28,15 +37,14 @@ public class ItemDestruction : MonoBehaviour,IInteractable
     {
         if (other.CompareTag("Player") && other.TryGetComponent(out Movement movement))
         {
-            InRange = true;
             buttonText.SetActive(true);
             movement.Interactable = this;
         }
     }
 
-    private void Update()
+    void DestroyItem(DialogueObject dialogue)
     {
-        if (DB.activeSelf && InRange) 
+        if(dialogue == dialogueObject)
         {
             Destroy(this.gameObject);
         }
@@ -49,7 +57,6 @@ public class ItemDestruction : MonoBehaviour,IInteractable
         {
             if (movement.Interactable is ItemDestruction itemDestruction && itemDestruction == this)
             {
-                InRange = false;
                 movement.Interactable = null;
                 buttonText.SetActive(false);
             }
