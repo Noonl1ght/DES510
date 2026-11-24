@@ -720,9 +720,9 @@ TextureImporter:
       name: envTemp_24
       rect:
         serializedVersion: 2
-        x: 688
+        x: 687
         y: 1318
-        width: 152
+        width: 153
         height: 159
       alignment: 9
       pivot: {x: 0.5118143, y: 0.46047303}
@@ -787,9 +787,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1035
-        y: 1244
-        width: 111
-        height: 175
+        y: 1128
+        width: 196
+        height: 291
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -852,9 +852,9 @@ TextureImporter:
       name: envTemp_33
       rect:
         serializedVersion: 2
-        x: 1765
+        x: 1756
         y: 1350
-        width: 68
+        width: 84
         height: 22
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -984,9 +984,9 @@ TextureImporter:
       name: envTemp_44
       rect:
         serializedVersion: 2
-        x: 1713
+        x: 1704
         y: 1143
-        width: 197
+        width: 213
         height: 69
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -1006,12 +1006,12 @@ TextureImporter:
       name: envTemp_45
       rect:
         serializedVersion: 2
-        x: 2286
+        x: 2283
         y: 1075
-        width: 142
-        height: 105
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 145
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5235149, y: 0.463835}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1050,10 +1050,10 @@ TextureImporter:
       name: envTemp_47
       rect:
         serializedVersion: 2
-        x: 2103
-        y: 1083
-        width: 68
-        height: 46
+        x: 2082
+        y: 1071
+        width: 102
+        height: 71
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1160,12 +1160,12 @@ TextureImporter:
       name: envTemp_56
       rect:
         serializedVersion: 2
-        x: 211
+        x: 209
         y: 657
-        width: 368
-        height: 360
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 380
+        height: 419
+      alignment: 9
+      pivot: {x: 0.48863122, y: 0.42390415}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1295,7 +1295,7 @@ TextureImporter:
         x: 2294
         y: 744
         width: 195
-        height: 130
+        height: 134
       alignment: 9
       pivot: {x: 0.5906838, y: 0.27806067}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1358,12 +1358,12 @@ TextureImporter:
       name: envTemp_74
       rect:
         serializedVersion: 2
-        x: 1916
+        x: 1866
         y: 514
-        width: 132
+        width: 244
         height: 173
       alignment: 9
-      pivot: {x: 0.5655989, y: 0.21398856}
+      pivot: {x: 0.50811917, y: 0.2335713}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1402,12 +1402,12 @@ TextureImporter:
       name: envTemp_76
       rect:
         serializedVersion: 2
-        x: 2910
-        y: 432
-        width: 367
-        height: 235
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 2886
+        y: 397
+        width: 391
+        height: 270
+      alignment: 9
+      pivot: {x: 0.53351283, y: 0.54313964}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1446,9 +1446,9 @@ TextureImporter:
       name: envTemp_78
       rect:
         serializedVersion: 2
-        x: 296
+        x: 252
         y: 446
-        width: 110
+        width: 195
         height: 201
       alignment: 9
       pivot: {x: 0.50988907, y: 0.21858132}
@@ -1512,10 +1512,10 @@ TextureImporter:
       name: envTemp_83
       rect:
         serializedVersion: 2
-        x: 2215
-        y: 496
-        width: 101
-        height: 121
+        x: 2213
+        y: 492
+        width: 104
+        height: 129
       alignment: 9
       pivot: {x: 0.41706228, y: 0.21540214}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1601,9 +1601,9 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1403
-        y: 421
+        y: 415
         width: 173
-        height: 154
+        height: 166
       alignment: 9
       pivot: {x: 0.5185201, y: 0.27250445}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1644,12 +1644,12 @@ TextureImporter:
       name: envTemp_90
       rect:
         serializedVersion: 2
-        x: 2010
+        x: 1969
         y: 402
-        width: 237
-        height: 74
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        width: 308
+        height: 84
+      alignment: 9
+      pivot: {x: 0.50414646, y: 0.42604938}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -1724,28 +1724,6 @@ TextureImporter:
       bones: []
       spriteID: 9895994c9f3c5704dbd617398a5cf891
       internalID: 683688453
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: envTemp_21
-      rect:
-        serializedVersion: 2
-        x: 3007
-        y: 1264
-        width: 4
-        height: 8
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: e1dd63f9e7569074ab388e3933cd5ab9
-      internalID: 1840932094
       vertices: []
       indices: 
       edges: []
@@ -2040,12 +2018,12 @@ TextureImporter:
       name: envTemp_96
       rect:
         serializedVersion: 2
-        x: 2645
-        y: 133
-        width: 45
-        height: 40
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 2637
+        y: 125
+        width: 60
+        height: 61
+      alignment: 9
+      pivot: {x: 0.5228231, y: 0.4550894}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -2065,7 +2043,7 @@ TextureImporter:
         x: 3040
         y: 70
         width: 88
-        height: 115
+        height: 103
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
