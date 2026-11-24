@@ -581,7 +581,8 @@ public class EnemyPathFindingRoute : MonoBehaviour
     {
         Vector2 c = GetEnemyCenter();
         Vector2 d = p - c;
-        return Mathf.Atan2(d.x, d.y) * Mathf.Rad2Deg;
+        float deg = Mathf.Atan2(d.x, d.y) * Mathf.Rad2Deg;
+        return Mathf.Repeat(deg, 360f);
     }
 
 
