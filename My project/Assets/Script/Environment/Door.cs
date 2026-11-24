@@ -46,12 +46,8 @@ public class Door : MonoBehaviour, IInteractable
     {
         if (other.CompareTag("Player") && other.TryGetComponent(out Movement movement))
         {
-            if (movement.Interactable is ItemDestruction itemDestruction && itemDestruction == this)
-            {
-                //InRange = false;
-                movement.Interactable = null;
-                buttonText.SetActive(false);
-            }
+            movement.Interactable = null;
+            buttonText.SetActive(false);
         }
     }
 
