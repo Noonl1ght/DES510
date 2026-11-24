@@ -12,11 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: NarrativeItem#3
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - 'Heath Reeves 100mg twice a day -  Avoid alcoholic drinks WARNING MAY CAUSE DROWSINESS '
   data:
-  - dialogue: 'Heath Reeves 100mg twice a day -  Avoid alcoholic drinks WARNING MAY
-      CAUSE DROWSINESS '
+  - dialogue: '*A bottle of pills*'
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
+  - dialogue: '''Heath Reeves 100mg twice a day '
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: Avoid alcoholic drinks WARNING MAY CAUSE DROWSINESS '
+    spritePrefab: {fileID: 0}
+    spriteAction: 0

@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: SoundInside
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - There's some creepy noise coming from in there. I'm not going in.
   data:
-  - dialogue: There's some creepy noise coming from in there. I'm not going in.
+  - dialogue: '*You hear a ghoulish wailing coming from within*'
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
+  - dialogue: No way I'm going in there.
+    spritePrefab: {fileID: 0}
+    spriteAction: 0

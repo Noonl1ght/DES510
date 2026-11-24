@@ -57,7 +57,7 @@ public class ChaseTrigger : MonoBehaviour
         Time.timeScale = minimumScale;// freeze game
 
         Debug.Log("⚠Enemy will start chase!");
-        // audio logic
+        FMODUnity.RuntimeManager.PlayOneShot("event:/Seen");
         yield return new WaitForSecondsRealtime(pauseBeforeChase);
 
         // ---- speed up ----
