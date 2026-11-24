@@ -216,6 +216,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-6980474749219403916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/gateDoor
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/gateDoor
+  Guid:
+    Data1: -683886304
+    Data2: 1132247360
+    Data3: -1954901603
+    Data4: 1017960511
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1455
 --- !u!114 &-6609716034431805460
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -286,10 +313,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639310190227264520
+  lastModified: 639311320807740761
   FileSizes:
   - Name: Desktop
-    Value: 7537280
+    Value: 7554720
   Exists: 1
 --- !u!114 &-5036733715900455360
 MonoBehaviour:
@@ -519,10 +546,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639310190227294558
+  lastModified: 639311320807765877
   FileSizes:
   - Name: Desktop
-    Value: 3266
+    Value: 3322
   Exists: 1
 --- !u!114 &-2453818229656338379
 MonoBehaviour:
@@ -633,6 +660,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-945895675085496244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Pills_temp
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Pills_temp
+  Guid:
+    Data1: -175821597
+    Data2: 1141173670
+    Data3: 865200827
+    Data4: -37342551
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 263
 --- !u!114 &-645607828241317767
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -787,7 +841,6 @@ MonoBehaviour:
   - {fileID: -7945587934517391861}
   - {fileID: 3168699296438382144}
   - {fileID: -7597889926249537516}
-  - {fileID: 1363407923154654654}
   - {fileID: -5036733715900455360}
   - {fileID: -3451728457233043853}
   - {fileID: 7074032699045253605}
@@ -799,6 +852,8 @@ MonoBehaviour:
   - {fileID: -8287072511182104}
   - {fileID: -6288374152443191637}
   - {fileID: 935127881504328705}
+  - {fileID: -6980474749219403916}
+  - {fileID: -945895675085496244}
   EditorParameters:
   - {fileID: 507849394409745411}
   MasterBanks:
@@ -806,7 +861,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639310190227294558
+  cacheTime: 639311320807765877
   SerializableEventsDict:
   - key: event:/ItemSelect
     index: 0
@@ -1001,33 +1056,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 950
---- !u!114 &1363407923154654654
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/Ambience2ndLvl
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/Ambience2ndLvl
-  Guid:
-    Data1: -260510299
-    Data2: 1268381748
-    Data3: 586898304
-    Data4: 651196360
-  Banks:
-  - {fileID: -5856015754189144188}
-  IsStream: 1
-  Is3D: 0
-  IsOneShot: 0
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 39300
 --- !u!114 &1847860187530486678
 MonoBehaviour:
   m_ObjectHideFlags: 0

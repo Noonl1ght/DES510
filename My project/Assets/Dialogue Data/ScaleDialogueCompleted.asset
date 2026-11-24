@@ -12,15 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: ScaleDialogueCompleted
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - '*All pages have been collected*'
-  - Maybe I can finally get out of this nightmare.
   data:
-  - dialogue: '*All pages have been collected*'
+  - dialogue: '*Each page rests upon a scale*'
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
+  - dialogue: '*You feel as though a tightness in your chest has been released*'
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
   - dialogue: Maybe I can finally get out of this nightmare.
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
