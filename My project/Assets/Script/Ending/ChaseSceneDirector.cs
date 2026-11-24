@@ -8,13 +8,15 @@ public class ChaseSceneDirector : MonoBehaviour
     private GameObject PatrolRoute;
     private GameObject Player;
     private bool HasReset;
-    private EnemyResetPlayer Reset;
+    [SerializeField] private EnemyResetPlayer Reset;
     [SerializeField] private GameObject TargetEnemy;// Reference to the specific enemy that should reset when the player respawns
     [SerializeField] private GameObject TargetDoor;// Reference to the specific door that should close when the player exits the chasing area
+    [SerializeField] private GameObject GetOut;
+
     private Vector2 EnterPosition;
     private Vector2 ExitPosition;
     private bool IsPlayerInChasingArea;
-    private Vector2 InitialPosition;// Store the initial position of the enemy
+    [SerializeField] private Vector2 InitialPosition;// Store the initial position of the enemy
 
     [SerializeField] private DialogueObject EscapedDialogue;
     [SerializeField] private DialogueScript dialogueScript;
@@ -36,14 +38,17 @@ public class ChaseSceneDirector : MonoBehaviour
         PatrolRoute = FindAnyObjectByType<EnemyRoute>()?.gameObject;
         Player = GameObject.FindWithTag("Player");
         InitialPosition = TargetEnemy.transform.position; // Store the initial position of the enemy
-        Reset = FindAnyObjectByType<EnemyResetPlayer>();
-        Reset.OnPlayerRespawned += HandleRespawned;
     }
 
+    private void OnEnable()
+    {
+        Reset.OnPlayerRespawned += HandleRespawned;
+    }
     void HandleRespawned(EnemyResetPlayer source)
     {
-        if (source.gameObject != TargetEnemy) return;
         Debug.Log("Player has respawned. Resetting enemy behavior.");
+        if (source.gameObject != TargetEnemy) return;
+        Debug.Log("The enemy is the target enemy. Reset enemy!");
         ResetEnemy();
     }
     void ResetEnemy()
@@ -118,9 +123,18 @@ public class ChaseSceneDirector : MonoBehaviour
         yield return new WaitForSeconds(1f);
         //yield return new WaitForSeconds(transition.FadeOutDuration); 
         transition.TransitionIn();
+        Player.transform.position = GetOut.transform.position;
         if (Door != null) Door.SetActive(true);
         PatrolRoute.SetActive(true);
         dialogueScript.ShowDialogue(EscapedDialogue);
         gameObject.SetActive(false);
+    }
+    void OnDrawGizmosSelected() //visual debug
+    {
+        Gizmos.color = Color.cyan;
+        {
+            Gizmos.DrawSphere(InitialPosition, 0.12f);
+        }
+
     }
 }

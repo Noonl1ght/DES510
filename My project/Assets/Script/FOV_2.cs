@@ -33,7 +33,7 @@ public class FOV_2 : MonoBehaviour
     [SerializeField] private Sprite downSprite;
     [SerializeField] private Sprite rightSprite;
     [SerializeField] private Sprite leftSprite;
-
+    [SerializeField] private SpriteRenderer SpriteRenderer;
     [Header("Origin")]
     public Collider2D Origin;//shadow origin, used to get the origin position for the FOV
     private Vector2 OriginPosition;
@@ -133,7 +133,7 @@ public class FOV_2 : MonoBehaviour
 
     private void UpdateSprite()
     {
-        SpriteRenderer sr = GetComponent<SpriteRenderer>();
+        SpriteRenderer sr = SpriteRenderer;
         Sprite sprite = ViewDirectionCurrent switch //switch sprite based on current view direction
         {
             < 45f or >= 315f => upSprite,

@@ -55,6 +55,7 @@ public class EnemyResetPlayer : MonoBehaviour
                 PlayerMovement.enabled = true;
                 transition.TransitionIn();
                 OnPlayerRespawned?.Invoke(this);
+                Debug.Log("OnPlayerRespawned sent. the enemy is" + (this));
             }
         }
 
@@ -62,7 +63,7 @@ public class EnemyResetPlayer : MonoBehaviour
     void ResetPlayer()
     {
         transition.TransitionOut();
-        ResetTimer = (float)(RespawnTime + 0.2);
+        ResetTimer = (float)(RespawnTime + 0.5);
         RespawnTimer = RespawnTime;
         Camera.target = enemyCollider.transform;
         EnemySeenSound.Play();
