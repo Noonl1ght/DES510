@@ -7,7 +7,7 @@ using FMODUnity;
 
 public class FinaleMachine : MonoBehaviour,IInteractable
 {
-    [SerializeField] private DialogueObject dialogueObject;
+    [SerializeField] private DialogueObject DialogueObject;
     [SerializeField] private MonoBehaviour scaleDialogueBehaviour;
     [SerializeField] private MonoBehaviour scaleDialogueCompletedBehaviour;
     private IInteractable ScaleDialogue;
@@ -30,17 +30,18 @@ public class FinaleMachine : MonoBehaviour,IInteractable
         ScaleDialogueCompleted = scaleDialogueCompletedBehaviour as IInteractable;
         transition = Object.FindAnyObjectByType<ScreenTransition>();
         FinalGate = GameObject.FindGameObjectWithTag("FinalGateGroup");
+        GameEventsManager.instance.dialogueEvents.onFinishedDialogue += TriggerDoorOpen;
     }
 
     void Update()
     {
         if (DB.activeSelf && InRange && !HasOpened)
         {
-            foreach (GameObject door in DoorToOpen)
+            /*foreach (GameObject door in DoorToOpen)
             {
                 if (door != null) door.SetActive(false);
             }
-            HasOpened = true;
+            HasOpened = true;*/
             OneShotSoundTrack.Play();
         }
         // when player is reading the finale dialogue
@@ -65,6 +66,20 @@ public class FinaleMachine : MonoBehaviour,IInteractable
         }
     }
 
+    void TriggerDoorOpen(DialogueObject dialogueObject)
+    {
+        if (dialogueObject == DialogueObject && !HasOpened)
+        {
+            foreach (GameObject door in DoorToOpen)
+            {
+                if (door != null) door.SetActive(false);
+            }
+            HasOpened = true;
+            Debug.Log("Player finished first dialogue. Open first door activated.");
+
+        }
+
+    }
     bool CheckPages() // Check if all pages are null or inactive
     {
         return Pages.All(p => p == null || !p.activeSelf);
@@ -122,7 +137,7 @@ public class FinaleMachine : MonoBehaviour,IInteractable
 
     public void Interact(Movement movement)
     {
-        movement.DialogueScript.ShowDialogue(dialogueObject);
+        movement.DialogueScript.ShowDialogue(DialogueObject);
     }
 
 }
