@@ -16,7 +16,7 @@ MonoBehaviour:
   - dialogue: '*A bottle of pills*'
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: '''Heath Reeves 100mg twice a day '
+  - dialogue: '''Heath Reeves 100mg twice a day. '
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: Avoid alcoholic drinks WARNING MAY CAUSE DROWSINESS '
