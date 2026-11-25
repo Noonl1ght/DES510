@@ -49,7 +49,7 @@ ParticleSystem:
   ringBufferLoopRange: {x: 0, y: 1}
   emitterVelocityMode: 1
   looping: 1
-  prewarm: 0
+  prewarm: 1
   playOnAwake: 1
   useUnscaledTime: 0
   autoRandomSeed: 1
@@ -4888,10 +4888,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Movement
   dialogueScript: {fileID: 0}
-  Inventory: {fileID: 0}
+  UI_Inventory: {fileID: 0}
   animator: {fileID: 4271516024014355190}
   movSpeed: 3
-  startingDirection: 0
+  startingDirection: 3
 --- !u!50 &1529208980115109083
 Rigidbody2D:
   serializedVersion: 5
