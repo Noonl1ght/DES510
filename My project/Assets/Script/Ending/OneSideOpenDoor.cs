@@ -1,4 +1,5 @@
 using UnityEngine;
+using FMODUnity;
 
 public class OneSideOpenDoor : MonoBehaviour
 {
@@ -34,6 +35,7 @@ public class OneSideOpenDoor : MonoBehaviour
             transition.TransitionOut();
             OpenTimer = OpenTime;
             hasopened = true;
+            FMODUnity.RuntimeManager.PlayOneShot("event:/gateDoor");
             return;
         }
         Debug.LogError("Non-player object entered the trigger.");

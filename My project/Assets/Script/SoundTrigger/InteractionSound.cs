@@ -27,10 +27,10 @@ public class InteractionSound : MonoBehaviour
     {
         if (!HasPlayed) 
         {
-            
+
             if (DB.activeSelf && IsPlayerTouchingItem())///replace with interacting sign
             {
-
+                Debug.Log("Now playing interaction sound");
                 InteractSound.Play();
                 Soundtrack.Play();
                 HasPlayed = true;
@@ -52,6 +52,7 @@ public class InteractionSound : MonoBehaviour
             Debug.Log("player or item has no collider");
             return false;
         }
+
         return playerCol.IsTouching(itemCol);
     }
 }
