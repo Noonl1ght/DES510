@@ -27,7 +27,7 @@ MonoBehaviour:
     spritePrefab: {fileID: 6325574158487298204, guid: 01760d6a0ddf12448bf892770544bd92, type: 3}
     spriteAction: 0
   - dialogue: "'The man choked from the tightness around his throat, but try as he
-      might, he could not loosen the phantom grasp of the wolf. \t"
+      might, he could not loosen the phantom grasp of the Beast. \t"
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: "An ugly reminder\u2013one that marked him different from the rest,
