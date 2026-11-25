@@ -93,10 +93,10 @@
 	<object class="MixerBusPanner" id="{01aa2f39-d9bd-43a4-ac39-91bf9072ef4b}" />
 	<object class="SingleSound" id="{9e327068-9dac-464a-97ab-bbfb35333477}">
 		<property name="length">
-			<value>1.4550566893424037</value>
+			<value>2.0577609040897227</value>
 		</property>
 		<property name="pitch">
-			<value>-3.4000001</value>
+			<value>-6</value>
 		</property>
 		<relationship name="modulators">
 			<destination>{db2c3274-6a73-433d-95da-6fb39a71168e}</destination>
@@ -131,7 +131,7 @@
 			<value>pitch</value>
 		</property>
 		<property name="amount">
-			<value>3.5</value>
+			<value>6.5</value>
 		</property>
 	</object>
 	<object class="MixerBusEffectChain" id="{752ab0b7-b345-4a66-a08c-04a59813a505}">

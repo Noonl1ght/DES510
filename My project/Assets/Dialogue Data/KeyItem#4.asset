@@ -12,24 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: KeyItem#4
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - "\u2018The woman turned away, as if her ignorance would save the boy from the
-    wolf\u2019s wrath. "
-  - "Yet his small hands held tightly to the softness of her dress, desperate to
-    savor the strange feeling.\u2019"
-  - 'I was all alone. '
   data:
-  - dialogue: "\u2018The woman turned away, as if her ignorance would save the boy
-      from the wolf\u2019s wrath. "
+  - dialogue: '*A page from a picture book* '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
+  - dialogue: "\u2018The woman turned away, as if her ignorance would save the boy
+      from the Beast\u2019s wrath. "
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
   - dialogue: "Yet his small hands held tightly to the softness of her dress, desperate
       to savor the strange feeling.\u2019"
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'I was all alone. '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0

@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
+  m_Name: FinalNarrativeItem
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
+  data:
+  - dialogue: '*A faded letter*'
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: 'This is the same one I found in my pocket. '
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: 'I can read it now. '
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: 'Heath, '
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: 'They said you were supposed to be a gift to me but you took the one
+      thing I truly loved the most in this world that night you walked out the door. '
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: Your mama didn't last too long after that, her heart was never the
+      same.
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: I don't think mine was either.
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: They say dying changes a man but I think it's the regret that does
+      all the changing.
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: I pray you ended up nothing like me.'
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: Morgan Reeves.
+    spritePrefab: {fileID: 0}
+    spriteAction: 0

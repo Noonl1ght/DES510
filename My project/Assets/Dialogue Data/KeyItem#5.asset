@@ -12,24 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: KeyItem#5
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - "\u2018\u201CNo matter what you always say, you\u2019re just like your bastard
-    father,\u201D the woman screams. "
-  - "The man\u2019s head pounds something fierce and yet he laughs and laughs and
-    laughs until her voice fades into the static of the TV.\u2019"
-  - 'I never wanted it to be that way.  '
   data:
+  - dialogue: '*A page from a picture book* '
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
   - dialogue: "\u2018\u201CNo matter what you always say, you\u2019re just like your
       bastard father,\u201D the woman screams. "
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: "The man\u2019s head pounds something fierce and yet he laughs and
       laughs and laughs until her voice fades into the static of the TV.\u2019"
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'I never wanted it to be that way.  '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
