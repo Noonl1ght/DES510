@@ -12,37 +12,23 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: KeyItem#2
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - '*A page from a picture book*'
-  - "\u2018The boy stared into large eyes, so similar to his own.  "
-  - His hand trembled in anticipation of what was to happen next.
-  - "\u201CWhat are you waiting for?\u201D"
-  - "The Beast\u2019s grip tightened."
-  - " It's too-sharp claws bit into his shoulder and the boy dug his nails into his
-    palm to hide his pain.\u2019"
   data:
   - dialogue: '*A page from a picture book*'
-    spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spritePrefab: {fileID: 970710931244843780, guid: 8794a2639097e7645b239d6907a23d56, type: 3}
+    spriteAction: 0
   - dialogue: "\u2018The boy stared into large eyes, so similar to his own.  "
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: His hand trembled in anticipation of what was to happen next.
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: "\u201CWhat are you waiting for?\u201D"
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: "The Beast\u2019s grip tightened."
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: " It's too-sharp claws bit into his shoulder and the boy dug his nails
       into his palm to hide his pain.\u2019"
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
