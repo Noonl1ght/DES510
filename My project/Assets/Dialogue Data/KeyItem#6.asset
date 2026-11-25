@@ -27,6 +27,6 @@ MonoBehaviour:
       animals as well.'' '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: 
+  - dialogue: I lost myself.
     spritePrefab: {fileID: 0}
     spriteAction: 0

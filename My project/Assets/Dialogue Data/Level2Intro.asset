@@ -12,15 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: Level2Intro
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - 'I''ve got to find a way out of here. '
-  - Heath has to be around here somewhere.
   data:
   - dialogue: 'I''ve got to find a way out of here. '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
-  - dialogue: Heath has to be around here somewhere.
-    spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
