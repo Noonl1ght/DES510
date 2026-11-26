@@ -7,15 +7,17 @@ using FMODUnity;
 
 public class FinaleMachine : MonoBehaviour,IInteractable
 {
-    [SerializeField] private DialogueObject dialogueObject;
-    [SerializeField] private MonoBehaviour scaleDialogueBehaviour;
-    [SerializeField] private MonoBehaviour scaleDialogueCompletedBehaviour;
+    [SerializeField] private DialogueObject firstInteractDialogue;
+    [SerializeField] private DialogueObject hasInterectedDialogue;
+    [SerializeField] private DialogueObject finalDialogue;
+
+
     private IInteractable ScaleDialogue;
     private IInteractable ScaleDialogueCompleted;
     [SerializeField] private GameObject DB;
     [SerializeField] private GameObject buttonText;
     [SerializeField] private GameObject[] Pages;
-    private GameObject FinalGate;
+    [SerializeField ]private GameObject FinalGate;
     public GameObject[] DoorToOpen;
     private bool InRange;
     private bool HasOpened = false;
@@ -23,13 +25,23 @@ public class FinaleMachine : MonoBehaviour,IInteractable
     private bool finaleHaveSeen = false;
     private ScreenTransition transition;
     private StudioEventEmitter OneShotSoundTrack;
+
+
+    private void OnEnable()
+    {
+        GameEventsManager.instance.dialogueEvents.onFinishedDialogue += FinishedDialogue;
+        GameEventsManager.instance.dialogueEvents.onFinishedDialogue += FinishedDialogue;
+    }
+
+    private void OnDisable()
+    {
+        
+    }
     void Start()
     {
         OneShotSoundTrack = GetComponent<StudioEventEmitter>();
-        ScaleDialogue = scaleDialogueBehaviour as IInteractable;
-        ScaleDialogueCompleted = scaleDialogueCompletedBehaviour as IInteractable;
+
         transition = Object.FindAnyObjectByType<ScreenTransition>();
-        FinalGate = GameObject.FindGameObjectWithTag("FinalGateGroup");
     }
 
     void Update()
@@ -48,7 +60,7 @@ public class FinaleMachine : MonoBehaviour,IInteractable
         && HasOpened
         && InRange
         && CheckPages()
-        && DB.activeSelf)
+       && DB.activeSelf)
         {
             finaleHaveSeen = true;
         }
@@ -65,6 +77,15 @@ public class FinaleMachine : MonoBehaviour,IInteractable
         }
     }
 
+    void StartedDialogue(DialogueObject dialogueObject)
+    {
+
+    }
+    void FinishedDialogue(DialogueObject dialogueObject)
+    {
+
+    }
+
     bool CheckPages() // Check if all pages are null or inactive
     {
         return Pages.All(p => p == null || !p.activeSelf);
@@ -73,24 +94,8 @@ public class FinaleMachine : MonoBehaviour,IInteractable
     {
         if (other.CompareTag("Player") && other.TryGetComponent(out Movement movement))
         {
-            if(!HasOpened && !CheckPages())//Open the door when player first enters and show full dialogue
-            {
-                InRange = true;
-                buttonText.SetActive(true);
-                movement.Interactable = this;
-            }
-            if(HasOpened && !CheckPages())//If door has been opened and player enters without all pages, show the scale dialogue
-            {
-                InRange = true;
-                buttonText.SetActive(true);
-                movement.Interactable = ScaleDialogue;
-            }
-            if(HasOpened && CheckPages())//If door has been opened and player enters with all pages, show the scale dialogue completed
-            {
-                InRange = true;
-                buttonText.SetActive(true);
-                movement.Interactable = ScaleDialogueCompleted;
-            }
+            InRange = true;
+            buttonText.SetActive(true);
         }
     }
 
@@ -98,15 +103,9 @@ public class FinaleMachine : MonoBehaviour,IInteractable
     {
         if (other.CompareTag("Player") && other.TryGetComponent(out Movement movement))
         {
-            if (movement.Interactable == (IInteractable)this ||
-                movement.Interactable == ScaleDialogue ||
-                movement.Interactable == ScaleDialogueCompleted
-                )
-            {
-                InRange = false;
-                movement.Interactable = null;
-                buttonText.SetActive(false);
-            }
+            InRange = false;
+            movement.Interactable = null;
+            buttonText.SetActive(false);
         }
     }
 
@@ -122,7 +121,18 @@ public class FinaleMachine : MonoBehaviour,IInteractable
 
     public void Interact(Movement movement)
     {
-        movement.DialogueScript.ShowDialogue(dialogueObject);
+        if (!HasOpened && !CheckPages())//Open the door when player first enters and show full dialogue
+        {
+            movement.DialogueScript.ShowDialogue(firstInteractDialogue);
+        }
+        if (HasOpened && !CheckPages())//If door has been opened and player enters without all pages, show the scale dialogue
+        {
+            movement.DialogueScript.ShowDialogue(hasInterectedDialogue);
+        }
+        if (HasOpened && CheckPages())//If door has been opened and player enters with all pages, show the scale dialogue completed
+        {
+            movement.DialogueScript.ShowDialogue(finalDialogue);
+        }
     }
 
 }

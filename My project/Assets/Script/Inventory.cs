@@ -1,27 +1,37 @@
 using NUnit.Framework;
 using System.Collections.Generic;
+using System;
 using UnityEditor.Search;
 using UnityEngine;
+using UnityEngine.Rendering;
+using Unity.VisualScripting;
 
-public class Inventory
+[RequireComponent(typeof(Collider))]
+public class Inventory : MonoBehaviour
 {
-    private List<Item> itemList;
+    [Header("Prefab")]
+    [SerializeField] GameObject uiItemPrefab;
 
-    public Inventory()
+    [Header("References")]
+    [SerializeField] Inventory inventory;
+    [SerializeField] Transform uiInvenotryParent;
+
+    [Header("State")]
+    [Header("SerializeField")]
+    SerializedDictionary<string, GameObject> invenotoryUI = new();
+
+    /*public void AddUIItem(string inventoryId, Item item)
     {
-        itemList = new List<Item>();
-
-        AddItem(new Item { itemType = Item.ItemType.NarrativeItem1, amount = 1 });
-        Debug.Log(itemList.Count);
+        var itemUI = Instantiate(uiItemPrefab).GetComponent<ItemUI>();
+        itemUI.transform.SetParent(uiInvenotryParent);
+        inventory.Add(inventoryId, item.gameObject);
+        itemUI.Initialize(inventoryId, item, inventory.DropItem);
+        itemUI.Initialize(inventoryId, item, inventory.DropItem);
     }
 
-    public void AddItem(Item item)
+    public void RemoveUIItem(string inventoryId)
     {
-        itemList.Add(item);
-    }
-
-    public List<Item> GetItemsList()
-    {
-        return itemList;
-    }
+        var itemUI = inventory.GetValueOrDefault(inventoryId);
+        inventory.remove(inventoryId);
+    }*/
 }
