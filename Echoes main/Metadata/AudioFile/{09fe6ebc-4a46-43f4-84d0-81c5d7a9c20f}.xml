@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="AudioFile" id="{09fe6ebc-4a46-43f4-84d0-81c5d7a9c20f}">
 		<property name="assetPath">
-			<value>DoorCreakO.wav</value>
+			<value>DoorCreakO.</value>
 		</property>
 		<property name="frequencyInKHz">
 			<value>44.0999985</value>

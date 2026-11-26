@@ -12,29 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: KeyItem#3
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - "\u2018Those in town called the wolf a \u2018man\u2019 and the boy knew he would
-    find no courage but his own to face it."
-  - 'But its fangs were too sharp, its claws as long as knives and its howl as savage
-    as a scream. '
-  - "What was he to do but steal away into the dark and leave it all behind.\u2019"
-  - 'He had to save himself. '
   data:
-  - dialogue: "\u2018Those in town called the wolf a \u2018man\u2019 and the boy
+  - dialogue: '*A page from a picture book* '
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: "\u2018Those in town called the Beast a \u2018man\u2019 and the boy
       knew he would find no courage but his own to face it."
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'But its fangs were too sharp, its claws as long as knives and its
       howl as savage as a scream. '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: "What was he to do but steal away into the dark and leave it all behind.\u2019"
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'He had to save himself. '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0

@@ -18296,7 +18296,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1045335904
 RectTransform:
   m_ObjectHideFlags: 0
@@ -18407,15 +18407,31 @@ PrefabInstance:
       value: 0.5188679
       objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1185982338}
+    - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OnItemPress
       objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UIManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
       value: UIManager, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 2284129777992344318, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}

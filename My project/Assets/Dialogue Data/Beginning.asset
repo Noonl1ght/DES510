@@ -12,47 +12,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: Beginning
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - 'Where am I? '
-  - God, my throat is on fire and my head is killing me.
-  - 'There''s something in my pocket.  '
-  - ' A letter? '
-  - ' "Heath, -that night you left. - looking for you. - do to make it right. I''m
-    sorry."'
-  - 'Did I write this? '
-  - ' Strange, I can''t remember a single thing. '
-  - 'Maybe this ''Heath'' will have answers.  '
   data:
   - dialogue: 'Where am I? '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: God, my throat is on fire and my head is killing me.
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'There''s something in my pocket.  '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: ' A letter? '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
-  - dialogue: ' "Heath, -that night you left. - looking for you. - do to make it
-      right. I''m sorry."'
+    spriteAction: 0
+  - dialogue: " 'Heath.  \u2014night you walked out the door.  \u2014don't think
+      mine was either.  \u2014nothing like me. Mo \u2014' "
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'Did I write this? '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: ' Strange, I can''t remember a single thing. '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'Maybe this ''Heath'' will have answers.  '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0

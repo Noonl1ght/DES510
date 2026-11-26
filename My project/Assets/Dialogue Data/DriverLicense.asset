@@ -12,33 +12,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: DriverLicense
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - '*a driver license*'
-  - 'Kentucky
-
-    Reeves, Heath
-
-    374 N Walnut Dr, KY 37809'
-  - "DOB: 08/13/1973 \r\nISS: 03/22/2010"
-  - 'Heath. Maybe he''s inside '
   data:
-  - dialogue: '*a driver license*'
+  - dialogue: '*A driver license*'
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'Kentucky
 
       Reeves, Heath
 
       374 N Walnut Dr, KY 37809'
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: "DOB: 08/13/1973 \r\nISS: 03/22/2010"
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
-  - dialogue: 'Heath. Maybe he''s inside '
+    spriteAction: 0
+  - dialogue: 'Heath. Maybe he''s inside. '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
