@@ -313,10 +313,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639312157579087707
+  lastModified: 639312959556552077
   FileSizes:
   - Name: Desktop
-    Value: 7554720
+    Value: 7555520
   Exists: 1
 --- !u!114 &-5036733715900455360
 MonoBehaviour:
@@ -546,10 +546,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639312157579147846
+  lastModified: 639312959556585904
   FileSizes:
   - Name: Desktop
-    Value: 3322
+    Value: 3376
   Exists: 1
 --- !u!114 &-2453818229656338379
 MonoBehaviour:
@@ -854,6 +854,7 @@ MonoBehaviour:
   - {fileID: 935127881504328705}
   - {fileID: -6980474749219403916}
   - {fileID: -945895675085496244}
+  - {fileID: 2901739393113307593}
   EditorParameters:
   - {fileID: 507849394409745411}
   MasterBanks:
@@ -861,7 +862,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639312157579147846
+  cacheTime: 639312959556585904
   SerializableEventsDict:
   - key: event:/ItemSelect
     index: 0
@@ -953,6 +954,8 @@ MonoBehaviour:
     index: 43
   - key: event:/Pills_temp
     index: 44
+  - key: snapshot:/Lvl2TileRoom
+    index: 45
 --- !u!114 &155609263026990727
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1301,6 +1304,33 @@ MonoBehaviour:
   - Two
   - Three
   Exists: 1
+--- !u!114 &2901739393113307593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: snapshot:/Lvl2TileRoom
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: snapshot:/Lvl2TileRoom
+  Guid:
+    Data1: -246562157
+    Data2: 1321454494
+    Data3: -435181175
+    Data4: 562694243
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
 --- !u!114 &3168699296438382144
 MonoBehaviour:
   m_ObjectHideFlags: 0
