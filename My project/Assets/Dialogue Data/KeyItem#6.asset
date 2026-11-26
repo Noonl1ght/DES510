@@ -16,7 +16,7 @@ MonoBehaviour:
   - dialogue: '*A page from a picture book* '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: '''It became easier with time. The boy knew he has no choice.'
+  - dialogue: '''It became easier with time. The boy knew he had no choice.'
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: 'As he grew older, he came to understand that the Beast saw him no

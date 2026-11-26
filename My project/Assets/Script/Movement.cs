@@ -6,6 +6,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using TMPro;
 using UnityEngine.UIElements;
+using FMODUnity;
 
 public class Movement : MonoBehaviour
 {
@@ -71,10 +72,12 @@ public class Movement : MonoBehaviour
             if (Time.timeScale == 1)
             {
                 Time.timeScale = 0;
+                FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Open");
             }
             else
             {
                 Time.timeScale = 1;
+                FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Close");
             }
 
             UI_Inventory.SetActive(!UI_Inventory.activeSelf);
