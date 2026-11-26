@@ -3,6 +3,7 @@
 	<object class="SnapshotList" id="{fde5bd69-66f8-413b-b272-858bbab690f5}">
 		<relationship name="items">
 			<destination>{2adbd01e-b1d8-4be3-985a-46d377d1de51}</destination>
+			<destination>{f14dc293-cb9e-4ec3-89a9-0fe663088a21}</destination>
 		</relationship>
 		<relationship name="mixer">
 			<destination>{56aca6eb-ed3b-4af9-81c1-647c6705484a}</destination>
