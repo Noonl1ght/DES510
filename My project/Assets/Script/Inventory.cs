@@ -1,6 +1,5 @@
 using NUnit.Framework;
 using System.Collections.Generic;
-using System;
 using UnityEditor.Search;
 using UnityEngine;
 using UnityEngine.Rendering;
@@ -9,29 +8,23 @@ using Unity.VisualScripting;
 [RequireComponent(typeof(Collider))]
 public class Inventory : MonoBehaviour
 {
-    [Header("Prefab")]
-    [SerializeField] GameObject uiItemPrefab;
+    private List<Item> itemList;
 
-    [Header("References")]
-    [SerializeField] Inventory inventory;
-    [SerializeField] Transform uiInvenotryParent;
-
-    [Header("State")]
-    [Header("SerializeField")]
-    SerializedDictionary<string, GameObject> invenotoryUI = new();
-
-    /*public void AddUIItem(string inventoryId, Item item)
+    public Inventory()
     {
-        var itemUI = Instantiate(uiItemPrefab).GetComponent<ItemUI>();
-        itemUI.transform.SetParent(uiInvenotryParent);
-        inventory.Add(inventoryId, item.gameObject);
-        itemUI.Initialize(inventoryId, item, inventory.DropItem);
-        itemUI.Initialize(inventoryId, item, inventory.DropItem);
+        itemList = new List<Item>();
+
+        AddItem(new Item { itemType = Item.ItemType.NarrativeItem1, amount = 1 });
+        Debug.Log(itemList.Count);
     }
 
-    public void RemoveUIItem(string inventoryId)
+    public void AddItem(Item item)
     {
-        var itemUI = inventory.GetValueOrDefault(inventoryId);
-        inventory.remove(inventoryId);
-    }*/
+        itemList.Add(item);
+    }
+
+    public List<Item> GetItemsList()
+    {
+        return itemList;
+    }
 }

@@ -1,22 +1,18 @@
-using System;
 using UnityEngine;
-using UnityEngine.UI;
 
-[RequireComponent(typeof(Button))]
-public class Item : MonoBehaviour 
+public class Item
 {
-    [Header("References")]
-    [SerializeField] Image image;
-    [SerializeField] Button button;
-
-    public void Initialize(string invenotryId, Item item, Action<string> removeItemAction)
+    [SerializeField] private ScriptableObject NarrativeItem1;
+    
+    public enum ItemType
     {
-       // image.sprite = item.icon;
-        button.onClick.AddListener(() => removeItemAction.Invoke(invenotryId));
-
-        /*void OnDestory()
-        {
-            button.onClick.RemoveAllListeners();
-        }*/
+        NarrativeItem1,
+        NarrativeItem2,
+        NarrativeItem3,
+        NarrativeItem4,
+        NarrativeItem5,
     }
+
+    public ItemType itemType;
+    public int amount;
 }
