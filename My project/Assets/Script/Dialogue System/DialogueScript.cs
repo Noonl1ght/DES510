@@ -41,6 +41,7 @@ public class DialogueScript : MonoBehaviour
             IsOpen = true;
             dialogueBox.SetActive(true);
             StartCoroutine(routine: StepThroughDialogueData(dialogueObject));
+            GameEventsManager.instance.dialogueEvents.StartingDialogue(dialogueObject);
         }    
     }
 

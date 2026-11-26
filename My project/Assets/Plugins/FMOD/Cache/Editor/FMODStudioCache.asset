@@ -216,6 +216,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-6980474749219403916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/gateDoor
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/gateDoor
+  Guid:
+    Data1: -683886304
+    Data2: 1132247360
+    Data3: -1954901603
+    Data4: 1017960511
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2057
 --- !u!114 &-6609716034431805460
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -286,10 +313,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639307705244609893
+  lastModified: 639312959556552077
   FileSizes:
   - Name: Desktop
-    Value: 7537280
+    Value: 7555520
   Exists: 1
 --- !u!114 &-5036733715900455360
 MonoBehaviour:
@@ -519,10 +546,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639307705244635354
+  lastModified: 639312959556585904
   FileSizes:
   - Name: Desktop
-    Value: 3266
+    Value: 3376
   Exists: 1
 --- !u!114 &-2453818229656338379
 MonoBehaviour:
@@ -633,6 +660,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-945895675085496244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Pills_temp
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Pills_temp
+  Guid:
+    Data1: -175821597
+    Data2: 1141173670
+    Data3: 865200827
+    Data4: -37342551
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 263
 --- !u!114 &-645607828241317767
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -787,7 +841,6 @@ MonoBehaviour:
   - {fileID: -7945587934517391861}
   - {fileID: 3168699296438382144}
   - {fileID: -7597889926249537516}
-  - {fileID: 1363407923154654654}
   - {fileID: -5036733715900455360}
   - {fileID: -3451728457233043853}
   - {fileID: 7074032699045253605}
@@ -799,6 +852,9 @@ MonoBehaviour:
   - {fileID: -8287072511182104}
   - {fileID: -6288374152443191637}
   - {fileID: 935127881504328705}
+  - {fileID: -6980474749219403916}
+  - {fileID: -945895675085496244}
+  - {fileID: 2901739393113307593}
   EditorParameters:
   - {fileID: 507849394409745411}
   MasterBanks:
@@ -806,7 +862,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639307705244635354
+  cacheTime: 639312959556585904
   SerializableEventsDict:
   - key: event:/ItemSelect
     index: 0
@@ -872,30 +928,34 @@ MonoBehaviour:
     index: 30
   - key: event:/AAPickup
     index: 31
-  - key: event:/Ambience2ndLvl
-    index: 32
   - key: event:/SpeakBeep 2
-    index: 33
+    index: 32
   - key: event:/BeginningAmbienceLoop
-    index: 34
+    index: 33
   - key: event:/Respawn
-    index: 35
+    index: 34
   - key: event:/FirstDoorOpen
-    index: 36
+    index: 35
   - key: event:/SFX_test_beep2D
-    index: 37
+    index: 36
   - key: event:/BodyDrag
-    index: 38
+    index: 37
   - key: event:/PaperPickup
-    index: 39
+    index: 38
   - key: event:/LockedDoor
-    index: 40
+    index: 39
   - key: event:/DLPickup
-    index: 41
+    index: 40
   - key: event:/Ambience2D
-    index: 42
+    index: 41
   - key: event:/cowFall
+    index: 42
+  - key: event:/gateDoor
     index: 43
+  - key: event:/Pills_temp
+    index: 44
+  - key: snapshot:/Lvl2TileRoom
+    index: 45
 --- !u!114 &155609263026990727
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1001,33 +1061,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 950
---- !u!114 &1363407923154654654
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/Ambience2ndLvl
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/Ambience2ndLvl
-  Guid:
-    Data1: -260510299
-    Data2: 1268381748
-    Data3: 586898304
-    Data4: 651196360
-  Banks:
-  - {fileID: -5856015754189144188}
-  IsStream: 1
-  Is3D: 0
-  IsOneShot: 0
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 39300
 --- !u!114 &1847860187530486678
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1271,6 +1304,33 @@ MonoBehaviour:
   - Two
   - Three
   Exists: 1
+--- !u!114 &2901739393113307593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: snapshot:/Lvl2TileRoom
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: snapshot:/Lvl2TileRoom
+  Guid:
+    Data1: -246562157
+    Data2: 1321454494
+    Data3: -435181175
+    Data4: 562694243
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 0
+  MaxDistance: 0
+  Length: 0
 --- !u!114 &3168699296438382144
 MonoBehaviour:
   m_ObjectHideFlags: 0

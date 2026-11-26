@@ -21,6 +21,7 @@ public class FinaleMachine : MonoBehaviour,IInteractable
     public GameObject[] DoorToOpen;
     private bool InRange;
     private bool HasOpened = false;
+    private bool HasPlayed = false;
     private bool finaleStarted = false;
     private bool finaleHaveSeen = false;
     private ScreenTransition transition;
@@ -46,13 +47,14 @@ public class FinaleMachine : MonoBehaviour,IInteractable
 
     void Update()
     {
-        if (DB.activeSelf && InRange && !HasOpened)
+        if (DB.activeSelf && InRange && !HasPlayed)
         {
-            foreach (GameObject door in DoorToOpen)
+            /*foreach (GameObject door in DoorToOpen)
             {
                 if (door != null) door.SetActive(false);
             }
-            HasOpened = true;
+            HasOpened = true;*/
+            HasPlayed = true;
             OneShotSoundTrack.Play();
         }
         // when player is reading the finale dialogue

@@ -12,20 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: NarrativeItem#4
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - '*Several one to two month AA chips*'
-  - 'So many.  '
-  - 'Whoever these belonged to couldn''t seem to stay sober. '
   data:
-  - dialogue: '*Several one to two month AA chips*'
+  - dialogue: '*Several one and two month AA chips*'
     spritePrefab: {fileID: 7705043574321412230, guid: 00eeececda261364f8c5f53811d695ad, type: 3}
-    createSprite: 1
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'So many.  '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'Whoever these belonged to couldn''t seem to stay sober. '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0

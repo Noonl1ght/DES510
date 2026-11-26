@@ -80,6 +80,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{23ed32b9-cc49-4700-b080-803c9cc22b6d}">
+		<property name="volume">
+			<value>-2</value>
+		</property>
 		<relationship name="modulators">
 			<destination>{0ed2fea2-b88c-403f-b030-6ffa9e716b87}</destination>
 		</relationship>
@@ -197,10 +200,7 @@
 			<value>4200</value>
 		</property>
 		<property name="wetLevel">
-			<value>-2</value>
-		</property>
-		<property name="dryLevel">
-			<value>-1.5</value>
+			<value>-8</value>
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{39451252-5c08-46c2-a6bc-0945d2c9a824}" />
