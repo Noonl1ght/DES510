@@ -15,6 +15,7 @@ public class ChaseTrigger : MonoBehaviour
     private void OnEnable()
     {
         Camera = GameObject.FindWithTag("MainCamera");
+        TargetDialogue = Collectable.GetComponent<ItemDestruction>().dialogueObject;
         GameEventsManager.instance.dialogueEvents.onFinishedDialogue += TriggerChase;
     }
 
