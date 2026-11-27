@@ -2,8 +2,11 @@ using NUnit.Framework;
 using System.Collections.Generic;
 using UnityEditor.Search;
 using UnityEngine;
+using UnityEngine.Rendering;
+using Unity.VisualScripting;
 
-public class Inventory
+[RequireComponent(typeof(Collider))]
+public class Inventory : MonoBehaviour
 {
     private List<Item> itemList;
 

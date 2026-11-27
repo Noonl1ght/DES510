@@ -1,10 +1,11 @@
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class DialogueActivator : MonoBehaviour,IInteractable
 {
     //referencing UI text to print in dialogue box.
+    [Header("References")]
     [SerializeField] private DialogueObject dialogueObject;
-
     [SerializeField] private GameObject buttonText;
 
     void Awake()

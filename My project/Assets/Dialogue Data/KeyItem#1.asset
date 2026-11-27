@@ -12,20 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: KeyItem#1
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - '*A torn page from a picture book*'
-  - 'I can''t read it like this. '
-  - 'Maybe the other half is nearby. '
   data:
   - dialogue: '*A torn page from a picture book*'
     spritePrefab: {fileID: 1120782615080565571, guid: 0f654c92b2147994ebfc654cdb7015db, type: 3}
-    createSprite: 1
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'I can''t read it like this. '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
   - dialogue: 'Maybe the other half is nearby. '
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
+  id: 0
+  icon: {fileID: 4243202811063861302, guid: 2d610b5d374dd4449853242dee297fc1, type: 3}
+  prefab: {fileID: 1120782615080565571, guid: 0f654c92b2147994ebfc654cdb7015db, type: 3}
