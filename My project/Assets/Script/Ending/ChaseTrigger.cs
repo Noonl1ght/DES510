@@ -1,6 +1,7 @@
 ﻿using UnityEditor.Analytics;
 using UnityEngine;
 using System.Collections;
+using Unity.Cinemachine;
 
 public class ChaseTrigger : MonoBehaviour
 {
@@ -14,6 +15,9 @@ public class ChaseTrigger : MonoBehaviour
 
     public bool HasTriggered = false;
     private GameObject Camera;
+    private CamerasManager camerasManager;
+    [SerializeField]private CinemachineCamera killCam;
+    [SerializeField]private CinemachineCamera previousCamera;
     private void OnEnable()
     {
         Camera = GameObject.FindWithTag("MainCamera");
@@ -24,6 +28,11 @@ public class ChaseTrigger : MonoBehaviour
     private void OnDisable()
     {
         GameEventsManager.instance.dialogueEvents.onFinishedDialogue -= TriggerChase;
+    }
+
+    private void Start()
+    {
+        camerasManager = FindAnyObjectByType<CamerasManager>();
     }
 
     void TriggerChase(DialogueObject dialogueObject)
@@ -44,7 +53,11 @@ public class ChaseTrigger : MonoBehaviour
         EnemyPathFindingRoute.enabled = true;
         var minimumScale = 0f;
         var cameraMovement = Camera.GetComponent<CameraMovement>();
-        cameraMovement.target = enemy.transform;
+
+        //cameraMovement.target = enemy.transform;/////////////////////////////
+        previousCamera = camerasManager.activeCamera;
+        camerasManager.SwitchCamera(killCam);//switch to using cinemachine
+
         yield return new WaitForSecondsRealtime(0.5f);
 
         // ---- slow down ----
@@ -75,7 +88,11 @@ public class ChaseTrigger : MonoBehaviour
             Time.timeScale = Mathf.SmoothStep(minimumScale, originalTimeScale, p);
             yield return null;
         }
-        cameraMovement.target = player.transform;
+
+        //cameraMovement.target = player.transform;////////////////////////////
+        camerasManager.SwitchCamera(previousCamera);//switch to using cinemachine
+        previousCamera = null;
+
         Time.timeScale = originalTimeScale;// recover
         HasTriggered = true;
     }

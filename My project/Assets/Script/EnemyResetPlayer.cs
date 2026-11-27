@@ -20,9 +20,9 @@ public class EnemyResetPlayer : MonoBehaviour
     private float RespawnTimer = 0f; //Timer to count down to respawn
     private ScreenTransition transition;
 
-    private CamerasManager camerasManager;
-    private CinemachineCamera killCam;
-    private CinemachineCamera previousCamera;
+    [SerializeField]private CamerasManager camerasManager;
+    [SerializeField]private CinemachineCamera killCam;
+    [SerializeField]private CinemachineCamera previousCamera;
     void Start()
     {
         transition = Object.FindAnyObjectByType<ScreenTransition>();
