@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &1120782615080565571
+--- !u!1 &970710931244843780
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,23 +8,23 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 5407574081298750195}
-  - component: {fileID: 1515987658357946943}
-  - component: {fileID: 5993729292129334748}
+  - component: {fileID: 5877618216801215071}
+  - component: {fileID: 6430633582896247596}
+  - component: {fileID: 8035670046395299616}
   m_Layer: 5
-  m_Name: KeyItemHalf1
+  m_Name: Page2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &5407574081298750195
+--- !u!224 &5877618216801215071
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1120782615080565571}
+  m_GameObject: {fileID: 970710931244843780}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -35,23 +35,23 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 317, y: 200}
+  m_SizeDelta: {x: 429, y: 416}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &1515987658357946943
+--- !u!222 &6430633582896247596
 CanvasRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1120782615080565571}
+  m_GameObject: {fileID: 970710931244843780}
   m_CullTransparentMesh: 1
---- !u!114 &5993729292129334748
+--- !u!114 &8035670046395299616
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1120782615080565571}
+  m_GameObject: {fileID: 970710931244843780}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -1576223942, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
+  m_Sprite: {fileID: -827612987, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

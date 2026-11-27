@@ -5,7 +5,7 @@ using Unity.Cinemachine;
 public class CamerasManager : MonoBehaviour
 {
     [SerializeField] List<CinemachineCamera> cameras = new List<CinemachineCamera>();
-    [SerializeField] CinemachineCamera activeCamera;
+    public CinemachineCamera activeCamera;
 
     public void SwitchCamera(CinemachineCamera newCamera)
     {
@@ -19,5 +19,15 @@ public class CamerasManager : MonoBehaviour
                 cam.Priority = 0;
             }
         }
+    }
+
+    public void RegisterCamera(CinemachineCamera addCamera)
+    {
+        cameras.Add(addCamera);
+    }
+
+    public void UnregisterCamera(CinemachineCamera removeCamera)
+    {
+        cameras.Add(removeCamera);
     }
 }

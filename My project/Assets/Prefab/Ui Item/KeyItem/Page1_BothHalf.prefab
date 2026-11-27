@@ -85,7 +85,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4205678371684293561}
   m_Layer: 5
-  m_Name: twohalf
+  m_Name: Page1_BothHalf
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
