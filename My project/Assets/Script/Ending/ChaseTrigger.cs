@@ -10,7 +10,9 @@ public class ChaseTrigger : MonoBehaviour
     [SerializeField] private float pauseBeforeChase = 1.5f;
     [SerializeField] private GameObject player;
     [SerializeField] private GameObject enemy;
-    private bool HasTriggered = false;
+    [SerializeField] private ChaseSceneDirector ChaseSceneDirector;
+
+    public bool HasTriggered = false;
     private GameObject Camera;
     private void OnEnable()
     {
@@ -38,6 +40,7 @@ public class ChaseTrigger : MonoBehaviour
 
     private IEnumerator ChaseRoutine()
     {
+        ChaseSceneDirector.ChaseAreaMusic.Stop();
         EnemyPathFindingRoute.enabled = true;
         var minimumScale = 0f;
         var cameraMovement = Camera.GetComponent<CameraMovement>();
@@ -62,6 +65,7 @@ public class ChaseTrigger : MonoBehaviour
         yield return new WaitForSecondsRealtime(pauseBeforeChase);
 
         // ---- speed up ----
+        ChaseSceneDirector.ChaseAreaRunMusic.Play();
         const float speedUpDuration = 0.8f;
         t = 0f;
         while (t < speedUpDuration)

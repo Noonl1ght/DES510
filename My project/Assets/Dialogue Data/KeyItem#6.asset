@@ -30,6 +30,9 @@ MonoBehaviour:
   - dialogue: I lost myself.
     spritePrefab: {fileID: 0}
     spriteAction: 0
+  - dialogue: '*...Something has noticed YOU*'
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
   id: 
   icon: {fileID: 0}
   prefab: {fileID: 0}
