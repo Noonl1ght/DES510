@@ -3,6 +3,7 @@ using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using FMODUnity;
 using System.Collections;
+using Unity.Cinemachine;
 
 public class Door : MonoBehaviour, IInteractable
 {
@@ -11,6 +12,10 @@ public class Door : MonoBehaviour, IInteractable
     [SerializeField] private GameObject DB;
     [SerializeField] private GameObject buttonText;
     [SerializeField] StudioEventEmitter InteractSound;
+    [SerializeField] CamerasManager camerasManager;
+    [SerializeField] CinemachineCamera wideCamera;
+    CinemachineCamera previousCamera;
+    
 
     [Header("Config")] 
     [SerializeField] int sceneIndex;
@@ -24,6 +29,7 @@ public class Door : MonoBehaviour, IInteractable
     void Awake()
     {
         buttonText.SetActive(false);
+        camerasManager = FindAnyObjectByType<CamerasManager>();
     }
 
     void Start()
@@ -39,6 +45,9 @@ public class Door : MonoBehaviour, IInteractable
             //InRange = true;
             buttonText.SetActive(true);
             movement.Interactable = this;
+
+            previousCamera = camerasManager.activeCamera;
+            camerasManager.SwitchCamera(wideCamera);
         }
     }
 
@@ -48,6 +57,7 @@ public class Door : MonoBehaviour, IInteractable
         {
             movement.Interactable = null;
             buttonText.SetActive(false);
+            camerasManager.SwitchCamera(previousCamera);
         }
     }
 
