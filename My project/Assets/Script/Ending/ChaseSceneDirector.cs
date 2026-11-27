@@ -22,7 +22,8 @@ public class ChaseSceneDirector : MonoBehaviour
     [SerializeField] private DialogueScript dialogueScript;
 
     [Header("Sounds")]
-    [SerializeField] private StudioEventEmitter ChaseAreaMusic;// Reference to the FMOD Studio Event Emitter for the chase music
+    public StudioEventEmitter ChaseAreaMusic;// Reference to the FMOD Studio Event Emitter for the chase music, exposed for chase trigger
+    public StudioEventEmitter ChaseAreaRunMusic;// Reference to the FMOD Studio Event Emitter for the chase Run music, exposed for chase trigger
 
     [Range((float)0.01, (float)0.5)] public float SpaceSwitchDamper = 0.8f;
     [Range(0, 1)] private float RightSpaceValue = 0f;
@@ -78,7 +79,7 @@ public class ChaseSceneDirector : MonoBehaviour
                 IsPlayerInChasingArea = true;
                 TargetSpaceValue = LeftSpaceValue;
                 ChaseAreaMusic.Play();
-                ChaseAreaMusic.SetParameter("TenseFlag", 0);
+                //ChaseAreaMusic.SetParameter("TenseFlag", 0);
             }
             //player get out of the chasing area when enemy is chasing, finish chasing and lock door
             else if (EnterPosition.x - ExitPosition.x < 0 && PathFinding.enabled == true)
@@ -86,8 +87,9 @@ public class ChaseSceneDirector : MonoBehaviour
                 IsPlayerInChasingArea = false;
                 PathFinding.enabled = false;
                 TargetSpaceValue = RightSpaceValue;
+                ChaseAreaRunMusic.Stop();
                 StartCoroutine(RunDoorCloseRoutine(FindAnyObjectByType<ScreenTransition>(), TargetDoor));
-                ChaseAreaMusic.SetParameter("TenseFlag", 3);
+                //ChaseAreaMusic.SetParameter("TenseFlag", 3);
             }
             //player get out of the chasing area when enemy is not chasing
             else if (EnterPosition.x - ExitPosition.x < 0 && PathFinding.enabled == false)
