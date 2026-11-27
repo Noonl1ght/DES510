@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   data:
   - dialogue: '*A page from a picture book* '
-    spritePrefab: {fileID: 0}
+    spritePrefab: {fileID: 1845878885661585848, guid: 51bfda3be062c2d42b8f5032441e4b0a, type: 3}
     spriteAction: 0
   - dialogue: '''It became easier with time. The boy knew he had no choice.'
     spritePrefab: {fileID: 0}
@@ -30,3 +30,6 @@ MonoBehaviour:
   - dialogue: I lost myself.
     spritePrefab: {fileID: 0}
     spriteAction: 0
+  id: 
+  icon: {fileID: 0}
+  prefab: {fileID: 0}

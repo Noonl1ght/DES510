@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   data:
   - dialogue: '*A page from a picture book* '
-    spritePrefab: {fileID: 0}
+    spritePrefab: {fileID: 2118093678318309016, guid: 4c825292fb6bff941bd9b1ceaf5b5d6e, type: 3}
     spriteAction: 0
   - dialogue: "\u2018The woman turned away, as if her ignorance would save the boy
       from the Beast\u2019s wrath. "
@@ -27,3 +27,6 @@ MonoBehaviour:
   - dialogue: 'I was all alone. '
     spritePrefab: {fileID: 0}
     spriteAction: 0
+  id: 
+  icon: {fileID: 0}
+  prefab: {fileID: 0}
