@@ -5316,6 +5316,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
+--- !u!4 &380229628 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8490420607757189078, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
+  m_PrefabInstance: {fileID: 2134150399}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &414785773
 GameObject:
   m_ObjectHideFlags: 0
@@ -42279,7 +42284,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1398436113559415587, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 13.910002
+      value: 15.219002
       objectReference: {fileID: 0}
     - target: {fileID: 2302242673469296130, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: m_Name
@@ -42291,7 +42296,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4218235238478423508, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: m_Size.y
-      value: 15.828247
+      value: 14.570988
       objectReference: {fileID: 0}
     - target: {fileID: 4218235238478423508, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: m_Enabled
@@ -42303,12 +42308,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4218235238478423508, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: m_Offset.y
-      value: 0
+      value: -0.6286297
       objectReference: {fileID: 0}
     - target: {fileID: 5828098750540276489, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: Target.TrackingTarget
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 380229628}
     - target: {fileID: 6023624533386419117, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: m_LocalPosition.x
       value: -1.2
@@ -58670,7 +58675,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1398436113559415587, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.3300896
+      value: -0.021089554
       objectReference: {fileID: 0}
     - target: {fileID: 2302242673469296130, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: m_Name
@@ -58691,7 +58696,7 @@ PrefabInstance:
     - target: {fileID: 5828098750540276489, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: Target.TrackingTarget
       value: 
-      objectReference: {fileID: 25752506}
+      objectReference: {fileID: 380229628}
     - target: {fileID: 6023624533386419117, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.01184082
