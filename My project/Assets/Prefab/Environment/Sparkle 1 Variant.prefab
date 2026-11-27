@@ -8,13 +8,17 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1579054679867251023, guid: 9b80e8780f1b9684592b6b4f38b7e040, type: 3}
+      propertyPath: InitialModule.startSize.scalar
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 4816377983299136407, guid: 9b80e8780f1b9684592b6b4f38b7e040, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -1.11
       objectReference: {fileID: 0}
     - target: {fileID: 4816377983299136407, guid: 9b80e8780f1b9684592b6b4f38b7e040, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.32
       objectReference: {fileID: 0}
     - target: {fileID: 4816377983299136407, guid: 9b80e8780f1b9684592b6b4f38b7e040, type: 3}
       propertyPath: m_LocalPosition.z
@@ -50,7 +54,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7733300642677331918, guid: 9b80e8780f1b9684592b6b4f38b7e040, type: 3}
       propertyPath: m_Name
-      value: Sparkle 1
+      value: Sparkle 1 Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 8555395829592284975, guid: 9b80e8780f1b9684592b6b4f38b7e040, type: 3}
+      propertyPath: m_Intensity
+      value: 0.67
+      objectReference: {fileID: 0}
+    - target: {fileID: 8555395829592284975, guid: 9b80e8780f1b9684592b6b4f38b7e040, type: 3}
+      propertyPath: m_FalloffIntensity
+      value: 0.71
+      objectReference: {fileID: 0}
+    - target: {fileID: 8555395829592284975, guid: 9b80e8780f1b9684592b6b4f38b7e040, type: 3}
+      propertyPath: m_PointLightInnerRadius
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8555395829592284975, guid: 9b80e8780f1b9684592b6b4f38b7e040, type: 3}
+      propertyPath: m_PointLightOuterRadius
+      value: 0.71
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
