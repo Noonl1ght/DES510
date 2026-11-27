@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   data:
   - dialogue: '*A page from a picture book* '
-    spritePrefab: {fileID: 0}
+    spritePrefab: {fileID: 7637598595115764642, guid: 8fccdebdc8e0bfb4490a84e3354dc456, type: 3}
     spriteAction: 0
   - dialogue: "\u2018Those in town called the Beast a \u2018man\u2019 and the boy
       knew he would find no courage but his own to face it."
@@ -30,3 +30,6 @@ MonoBehaviour:
   - dialogue: 'He had to save himself. '
     spritePrefab: {fileID: 0}
     spriteAction: 0
+  id: 
+  icon: {fileID: 0}
+  prefab: {fileID: 0}
