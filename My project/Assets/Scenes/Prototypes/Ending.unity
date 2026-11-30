@@ -265,7 +265,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce641d6435c84024e84747942bb7819c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ParallaxController
-  cameraPos: {fileID: 1747626208}
+  cameraPos: {fileID: 2122032109}
   parallaxEffect: 1
 --- !u!1 &443838616
 GameObject:
@@ -893,7 +893,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce641d6435c84024e84747942bb7819c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ParallaxController
-  cameraPos: {fileID: 1747626208}
+  cameraPos: {fileID: 2122032109}
   parallaxEffect: 0.93
 --- !u!1001 &574334440
 PrefabInstance:
@@ -1444,7 +1444,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce641d6435c84024e84747942bb7819c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ParallaxController
-  cameraPos: {fileID: 1747626208}
+  cameraPos: {fileID: 2122032109}
   parallaxEffect: 0.95
 --- !u!1001 &1178541063
 PrefabInstance:
@@ -1834,7 +1834,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce641d6435c84024e84747942bb7819c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ParallaxController
-  cameraPos: {fileID: 1747626208}
+  cameraPos: {fileID: 2122032109}
   parallaxEffect: 0.9
 --- !u!1 &1328427917
 GameObject:
@@ -1922,7 +1922,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7090355223842490515, guid: 3467e08599c1ebd4cb3e5ba14b77971f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 15.660759
+      value: -0.13786316
       objectReference: {fileID: 0}
     - target: {fileID: 7090355223842490515, guid: 3467e08599c1ebd4cb3e5ba14b77971f, type: 3}
       propertyPath: m_LocalPosition.y
@@ -5614,11 +5614,6 @@ Tilemap:
     e31: 0
     e32: 0
     e33: 1
---- !u!1 &1747626208 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8613507668361936054, guid: a9d1a1083cafd98469bf5c988cc221e4, type: 3}
-  m_PrefabInstance: {fileID: 1178541063}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1750811295
 GameObject:
   m_ObjectHideFlags: 0
@@ -9355,6 +9350,11 @@ MonoBehaviour:
       type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
         m_Cache: []
+--- !u!1 &2122032109 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2025975991522848196, guid: 3467e08599c1ebd4cb3e5ba14b77971f, type: 3}
+  m_PrefabInstance: {fileID: 1340594126}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1451493006678529034
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9501,3 +9501,4 @@ SceneRoots:
   - {fileID: 65071670}
   - {fileID: 1178541063}
   - {fileID: 1858794951659305785}
+  - {fileID: 1328427919}
