@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
-  m_Name: KeyItem#1
+  m_Name: KeyItem#1_Half
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   data:
   - dialogue: '*A torn page from a picture book*'
