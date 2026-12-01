@@ -13,9 +13,12 @@ MonoBehaviour:
   m_Name: SoundInside
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   data:
-  - dialogue: '*You hear a ghoulish wailing coming from within*'
+  - dialogue: '*You hear monstrous sounds coming from within*'
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: No way I'm going in there.
     spritePrefab: {fileID: 0}
     spriteAction: 0
+  id: 
+  icon: {fileID: 0}
+  prefab: {fileID: 0}
