@@ -16,6 +16,9 @@ MonoBehaviour:
   - dialogue: 'Uburden myself? '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: The pages...
+  - dialogue: The pages...one for each scale.
     spritePrefab: {fileID: 0}
     spriteAction: 0
+  id: 
+  icon: {fileID: 0}
+  prefab: {fileID: 0}

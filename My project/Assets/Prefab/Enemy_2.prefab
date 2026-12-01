@@ -528,6 +528,9 @@ MonoBehaviour:
   EnemySeenSound: {fileID: 8624445804441975345}
   linePrefab: {fileID: 0}
   lineDuration: 0.6
+  camerasManager: {fileID: 0}
+  killCam: {fileID: 0}
+  previousCamera: {fileID: 0}
 --- !u!114 &5258713632655884377
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -550,7 +553,7 @@ MonoBehaviour:
     Path: event:/Respawn
   Event: 
   EventPlayTrigger: 0
-  EventStopTrigger: 0
+  EventStopTrigger: 12
   AllowFadeout: 1
   TriggerOnce: 0
   Preload: 0
@@ -596,7 +599,7 @@ MonoBehaviour:
     Path: event:/Seen
   Event: 
   EventPlayTrigger: 0
-  EventStopTrigger: 0
+  EventStopTrigger: 12
   AllowFadeout: 1
   TriggerOnce: 0
   Preload: 0
@@ -627,7 +630,7 @@ MonoBehaviour:
     Path: event:/EnemyScan_Proto
   Event: 
   EventPlayTrigger: 0
-  EventStopTrigger: 0
+  EventStopTrigger: 12
   AllowFadeout: 1
   TriggerOnce: 0
   Preload: 0
