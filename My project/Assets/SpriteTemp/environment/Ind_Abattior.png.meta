@@ -158,12 +158,12 @@ TextureImporter:
       name: IMG_6390_0
       rect:
         serializedVersion: 2
-        x: 3602
-        y: 1543
-        width: 332
-        height: 962
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 3530
+        y: 1493
+        width: 491
+        height: 1012
+      alignment: 9
+      pivot: {x: 0.4852372, y: 0.52578443}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -181,11 +181,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 111
-        y: 884
+        y: 583
         width: 4337
-        height: 601
+        height: 902
       alignment: 9
-      pivot: {x: 0.49999994, y: 0.01575814}
+      pivot: {x: 0.50017005, y: 0.3429617}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
