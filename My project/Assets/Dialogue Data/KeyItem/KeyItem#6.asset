@@ -30,7 +30,10 @@ MonoBehaviour:
   - dialogue: I lost myself.
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: '*...Something has noticed YOU*'
+  - dialogue: '*Picking up the page has drawn the creatures attention*'
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: I have to run!
     spritePrefab: {fileID: 0}
     spriteAction: 0
   id: 

@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
   m_Name: Escaped
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
-  dialogue:
-  - ...Finally
   data:
-  - dialogue: ...Finally
+  - dialogue: It can't get me now.
     spritePrefab: {fileID: 0}
-    createSprite: 0
-    removeSprite: 0
+    spriteAction: 0
+  id: 
+  icon: {fileID: 0}
+  prefab: {fileID: 0}

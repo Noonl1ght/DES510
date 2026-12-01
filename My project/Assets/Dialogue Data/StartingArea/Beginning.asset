@@ -23,7 +23,7 @@ MonoBehaviour:
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: ' A letter? '
-    spritePrefab: {fileID: 0}
+    spritePrefab: {fileID: 3209488968811529046, guid: 8fd578017dd3d2a489768e1c970b78b3, type: 3}
     spriteAction: 0
   - dialogue: " 'Heath.  \u2014night you walked out the door.  \u2014don't think
       mine was either.  \u2014nothing like me. Mo \u2014' "
@@ -38,3 +38,6 @@ MonoBehaviour:
   - dialogue: 'Maybe this ''Heath'' will have answers.  '
     spritePrefab: {fileID: 0}
     spriteAction: 0
+  id: 
+  icon: {fileID: 0}
+  prefab: {fileID: 0}
