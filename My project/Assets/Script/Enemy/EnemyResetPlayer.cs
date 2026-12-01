@@ -1,13 +1,12 @@
 using System.Collections;
 using UnityEngine;
-
+using Unity.Cinemachine;
 public class EnemyResetPlayer : MonoBehaviour
 {
     public FOV_2 FOV;
     public GameObject Player;
     public GameObject RespawnPoint;
     public float RespawnTime = 2f;
-    public CameraMovement Camera;
     public Collider2D enemyCollider;
     private Collider2D playerCollider;
     public FMODUnity.StudioEventEmitter EnemyResetSound;
@@ -20,12 +19,17 @@ public class EnemyResetPlayer : MonoBehaviour
     private float ResetTimer = 0f; // Timer to prevent immediate re-reset
     private float RespawnTimer = 0f; //Timer to count down to respawn
     private ScreenTransition transition;
+
+    [SerializeField]private CamerasManager camerasManager;
+    [SerializeField]private CinemachineCamera killCam;
+    [SerializeField]private CinemachineCamera previousCamera;
     void Start()
     {
         transition = Object.FindAnyObjectByType<ScreenTransition>();
         Player = GameObject.FindGameObjectWithTag("Player");
         playerCollider = Player.GetComponent<Collider2D>();
-        
+        camerasManager = FindAnyObjectByType<CamerasManager>();
+        killCam = GetComponentInChildren<CinemachineCamera>();
     }
 
 
@@ -50,7 +54,11 @@ public class EnemyResetPlayer : MonoBehaviour
             {
                 Player.transform.position = RespawnPoint.transform.position;
                 EnemyResetSound.Play();
-                Camera.target = Player.transform;
+                //Camera.target = Player.transform;//////////////////////////////////
+
+                camerasManager.SwitchCamera(previousCamera);//switch to using cinemachine
+                previousCamera = null;
+
                 RespawnTimer = 0;
                 PlayerMovement.enabled = true;
                 transition.TransitionIn();
@@ -65,7 +73,11 @@ public class EnemyResetPlayer : MonoBehaviour
         transition.TransitionOut();
         ResetTimer = (float)(RespawnTime + 0.5);
         RespawnTimer = RespawnTime;
-        Camera.target = enemyCollider.transform;
+        //Camera.target = enemyCollider.transform;//////////////////
+
+        previousCamera = camerasManager.activeCamera;
+        camerasManager.SwitchCamera(killCam);//switch to using cinemachine
+
         EnemySeenSound.Play();
 
     }
