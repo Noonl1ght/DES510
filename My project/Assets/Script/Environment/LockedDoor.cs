@@ -11,6 +11,7 @@ public class LockedDoor : MonoBehaviour,IInteractable
     [SerializeField] private GameObject buttonText;
     [SerializeField] private GameObject Key;
     [SerializeField] private GameObject lockedDoorObject; 
+    [SerializeField] private GameObject doorRemains;
 
     [SerializeField] ScreenTransition transition;
 
@@ -30,6 +31,7 @@ public class LockedDoor : MonoBehaviour,IInteractable
     void Awake()
     {
         buttonText.SetActive(false);
+        doorRemains.SetActive(false);
     }
 
     //On entering trigger area around object allow player to interact with object.
@@ -78,11 +80,12 @@ public class LockedDoor : MonoBehaviour,IInteractable
     {
         if(dialogueObject == hasKeyDialogueObject)
         {
+            buttonText.SetActive(false);
             StartCoroutine(PlayDisappearAnimation());
         }
         if(dialogueObject == UnlockedDialogueObject)
         {
-            this.gameObject.SetActive(false);
+            this.enabled = false;
         }
     }
 
@@ -97,12 +100,15 @@ public class LockedDoor : MonoBehaviour,IInteractable
 
         transition.TransitionOut();
         yield return new WaitForSeconds(1);
+
         lockedDoorObject.SetActive(false);
+        doorRemains.SetActive(true);
 
         FMODUnity.RuntimeManager.PlayOneShot("event:/cowFall");
 
         transition.TransitionIn();
         yield return new WaitForSeconds(2);
+
         ShowUnlockedDialogue();
     }
 }
