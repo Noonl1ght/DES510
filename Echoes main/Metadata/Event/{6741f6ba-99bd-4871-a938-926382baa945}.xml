@@ -101,7 +101,7 @@
 	<object class="MixerBusPanner" id="{477608cb-dd05-464f-9ed5-8e3fe9aa41a8}" />
 	<object class="MultiSound" id="{359d6921-1b11-4635-932c-73e827999d52}">
 		<property name="startOffset">
-			<value>38.5</value>
+			<value>27.5</value>
 		</property>
 		<relationship name="modulators">
 			<destination>{9ab02ff6-707c-456b-a9cd-a30729337790}</destination>
