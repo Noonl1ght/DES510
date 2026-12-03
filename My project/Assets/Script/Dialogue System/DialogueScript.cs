@@ -71,6 +71,7 @@ public class DialogueScript : MonoBehaviour
 
     private void HandleSprite(DialogueData dialogueData)
     {    
+        //If the sprite action is delete sprite
         if(dialogueData.spriteAction == SpriteAction.DeleteSprite)
         {
             Destroy(currentSpritePrefab);
@@ -78,17 +79,20 @@ public class DialogueScript : MonoBehaviour
             return;
         }
 
+        //if sprite prefab is not there then return
         if (dialogueData.spritePrefab == null)
         {
             return;
         }
 
+        //if there is a old sprite delete old one
         if (currentSpritePrefab != null)
         {
             Destroy(currentSpritePrefab);
             currentSpritePrefab = null;
         }
 
+        //spawn new sprite
         currentSpritePrefab = Instantiate(dialogueData.spritePrefab, this.transform);
     }
 

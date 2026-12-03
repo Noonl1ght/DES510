@@ -13,7 +13,6 @@ public class Movement : MonoBehaviour
     //referencing UI dialogue box
     [SerializeField] private DialogueScript dialogueScript;
     [SerializeField] private GameObject UI_Inventory;
-    private Inventory inventory;
 
     //getter
     public DialogueScript DialogueScript => dialogueScript;
@@ -26,7 +25,7 @@ public class Movement : MonoBehaviour
     private InputAction _IAPickup;
     private InputAction _IAPMenu;
 
-    
+
     Rigidbody2D rb;
     Vector2 moveInput;
     private InputAction Interact;
@@ -51,13 +50,12 @@ public class Movement : MonoBehaviour
         string json = File.ReadAllText(Application.dataPath + "/Saves/saveFile.sav");
         SaveObject saveObject = JsonUtility.FromJson<SaveObject>(json);
         Debug.Log(saveObject.position);*/
-
-        inventory = new Inventory();
     }
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        dialogueScript = FindAnyObjectByType<DialogueScript>();
         //animator.SetFloat("velocityY", -5);
         _IAPickup = InputSystem.actions.FindAction("Interact");
         _IAPMenu = InputSystem.actions.FindAction("Menu");
