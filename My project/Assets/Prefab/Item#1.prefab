@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 2764101877460955620}
   - component: {fileID: 3812817307603116356}
   - component: {fileID: 1963550656675102649}
-  - component: {fileID: 3056467931395017840}
+  - component: {fileID: 699449333658541661}
   m_Layer: 5
   m_Name: Item#1
   m_TagString: Untagged
@@ -135,7 +135,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &3056467931395017840
+      - m_Target: {fileID: 11500000, guid: 0b67c59a5c22f5345a613dc2dfa547dc, type: 3}
+        m_TargetAssemblyTypeName: UIManager, Assembly-CSharp
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &699449333658541661
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -144,15 +156,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2284129777992344318}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b67c59a5c22f5345a613dc2dfa547dc, type: 3}
+  m_Script: {fileID: 11500000, guid: 2b46fa91c275f344f9d2e9fa9a8e6f78, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UIManager
-  activeItem: {fileID: 0}
-  itemDescription: {fileID: 0}
-  itemData: {fileID: 0}
-  KeyItemInventory: {fileID: 3691982523372900956}
-  UnknownItemInventory: {fileID: 4913921947906102265}
-  TargetItem: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSlot
+  m_icon: {fileID: 2159152450705604243}
+  m_Description: {fileID: 0}
 --- !u!1 &3691982523372900956
 GameObject:
   m_ObjectHideFlags: 0
