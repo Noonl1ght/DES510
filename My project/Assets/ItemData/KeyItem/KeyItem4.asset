@@ -10,10 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c860c0e37178e0949b50d9b4d1574584, type: 3}
-  m_Name: KeyItem2
+  m_Name: KeyItem4
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
-  id: cover
-  itemName: cover
-  icon: {fileID: 1882339784, guid: dd826573b80daca43b42bc9bed952500, type: 3}
+  id: KeyItem4
+  itemName: KeyItem4
+  icon: {fileID: 40586870, guid: dd826573b80daca43b42bc9bed952500, type: 3}
+  fullImage: {fileID: 199501273, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 1
-  Description: item2
+  Description: 
+  flavorText: 
