@@ -13,11 +13,11 @@ public class MonologueText : MonoBehaviour
     string dialogue;
     [SerializeField] float fadeInTime = 1;
     [SerializeField] float fadeOutTime = 1.5f;
-    [SerializeField] TypeWriterEffect typeWriterEffect;
+    [SerializeField] EndSpeak typeWriterEffect;
 
     private void Awake()
     {
-        typeWriterEffect = GetComponent<TypeWriterEffect>();
+        typeWriterEffect = GetComponent<EndSpeak>();
         textLabel = GetComponent<TMP_Text>();
         textLabel.alpha = 0;
         dialogue = textLabel.text;

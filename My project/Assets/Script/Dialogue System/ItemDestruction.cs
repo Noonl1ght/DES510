@@ -5,12 +5,19 @@ using UnityEngine.InputSystem;
 public class ItemDestruction : MonoBehaviour,IInteractable
 {
     private InputAction _IAPickup;
+    public ItemWorld itemWorld;
 
     [SerializeField] public DialogueObject dialogueObject;
     [SerializeField] private GameObject DB;
 
     [SerializeField] private GameObject buttonText;
 
+
+    private void Awake()
+    {
+        itemWorld = GetComponent<ItemWorld>();
+        buttonText.SetActive(false);
+    }
 
     private void OnEnable()
     {
@@ -20,11 +27,6 @@ public class ItemDestruction : MonoBehaviour,IInteractable
     private void OnDisable()
     {
         GameEventsManager.instance.dialogueEvents.onStartingDialogue -= DestroyItem;
-    }
-
-    void Awake()
-    {
-        buttonText.SetActive(false);
     }
 
     void Start()
@@ -46,7 +48,7 @@ public class ItemDestruction : MonoBehaviour,IInteractable
     {
         if(dialogue == dialogueObject)
         {
-            Destroy(this.gameObject);
+            itemWorld.OnHandlePickupItem();
         }
     }
 

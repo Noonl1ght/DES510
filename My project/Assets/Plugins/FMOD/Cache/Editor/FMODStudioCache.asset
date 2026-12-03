@@ -391,10 +391,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639317366776709996
+  lastModified: 639319092660057018
   FileSizes:
   - Name: Desktop
-    Value: 7865888
+    Value: 8097024
   Exists: 1
 --- !u!114 &-5036733715900455360
 MonoBehaviour:
@@ -675,10 +675,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639317366776766481
+  lastModified: 639319092660057018
   FileSizes:
   - Name: Desktop
-    Value: 3500
+    Value: 3538
   Exists: 1
 --- !u!114 &-2228166804850487513
 MonoBehaviour:
@@ -935,6 +935,7 @@ MonoBehaviour:
   - {fileID: -4543098375018943081}
   - {fileID: 8584874433451827783}
   - {fileID: 6176032940132745667}
+  - {fileID: 7411912521412866871}
   EditorParameters:
   - {fileID: 507849394409745411}
   MasterBanks:
@@ -942,104 +943,106 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639317366776766481
+  cacheTime: 639319092660057018
   SerializableEventsDict:
-  - key: event:/ItemSelect
-    index: 0
-  - key: event:/MUS_CantSee
-    index: 1
-  - key: event:/MUS_The Bandana-3
-    index: 2
   - key: event:/NO_Emitter
-    index: 3
+    index: 0
   - key: event:/Ambience
-    index: 4
+    index: 1
   - key: snapshot:/SmallRoom
-    index: 5
+    index: 2
   - key: event:/Footsteps_Left
-    index: 6
-  - key: event:/MUS_ChopTime
-    index: 7
+    index: 3
   - key: event:/SeeBody
-    index: 8
+    index: 4
   - key: event:/SeeEnemyFirst
-    index: 9
-  - key: event:/MUS_BitterReality-3
-    index: 10
+    index: 5
   - key: event:/UnlockDoor
-    index: 11
-  - key: event:/Draw_Emitter
-    index: 12
+    index: 6
   - key: event:/Footsteps_Right
-    index: 13
+    index: 7
   - key: event:/StopSound
-    index: 14
+    index: 8
   - key: event:/Ambience2LvlLoop
-    index: 15
-  - key: event:/cowSeeSquish
-    index: 16
-  - key: event:/BodySee
-    index: 17
+    index: 9
   - key: event:/BeginAmbience2D
-    index: 18
+    index: 10
   - key: event:/MonsterSounds2
-    index: 19
+    index: 11
   - key: event:/SFX_test_beep3D
-    index: 20
+    index: 12
   - key: event:/MonsterSound1
-    index: 21
+    index: 13
   - key: event:/Environment2D_Loop
-    index: 22
+    index: 14
   - key: event:/ScaleEmitterLoop
-    index: 23
-  - key: event:/MUS_Title-2
-    index: 24
+    index: 15
   - key: event:/EnemyScan_Proto
-    index: 25
+    index: 16
   - key: event:/Seen
-    index: 26
-  - key: event:/MenuSelect
-    index: 27
-  - key: event:/MUS_Haunting Past-2
-    index: 28
-  - key: event:/AAPickup
-    index: 29
+    index: 17
   - key: event:/SpeakBeep 2
-    index: 30
+    index: 18
   - key: event:/BeginningAmbienceLoop
-    index: 31
+    index: 19
   - key: event:/Respawn
-    index: 32
-  - key: event:/FirstDoorOpen
-    index: 33
+    index: 20
   - key: event:/SFX_test_beep2D
-    index: 34
-  - key: event:/BodyDrag
-    index: 35
-  - key: event:/PaperPickup
-    index: 36
-  - key: event:/LockedDoor
-    index: 37
-  - key: event:/DLPickup
-    index: 38
+    index: 21
   - key: event:/Ambience2D
-    index: 39
-  - key: event:/cowFall
-    index: 40
-  - key: event:/gateDoor
-    index: 41
-  - key: event:/Pills_temp
-    index: 42
+    index: 22
   - key: snapshot:/Lvl2TileRoom
-    index: 43
+    index: 23
   - key: event:/UI/UI_Close
-    index: 44
+    index: 24
   - key: event:/UI/UI_Open
-    index: 45
+    index: 25
   - key: event:/StoneCrumble
-    index: 46
+    index: 26
+  - key: event:/UI/ItemSelect
+    index: 27
+  - key: event:/UI/MenuSelect
+    index: 28
+  - key: event:/Pickups/AAPickup
+    index: 29
+  - key: event:/Pickups/PaperPickup
+    index: 30
+  - key: event:/Pickups/Pills_temp
+    index: 31
+  - key: event:/MUS_CantSee
+    index: 32
+  - key: event:/MUS_The Bandana-3
+    index: 33
+  - key: event:/gateDoor
+    index: 34
+  - key: event:/MUS_ChopTime
+    index: 35
+  - key: event:/MUS_BitterReality-3
+    index: 36
+  - key: event:/Draw_Emitter
+    index: 37
+  - key: event:/cowSeeSquish
+    index: 38
+  - key: event:/BodySee
+    index: 39
+  - key: event:/MUS_Title-2
+    index: 40
+  - key: event:/MUS_Haunting Past-2
+    index: 41
+  - key: event:/cowFall
+    index: 42
   - key: event:/MUS_BitterRealityRun
+    index: 43
+  - key: event:/FirstDoorOpen
+    index: 44
+  - key: event:/BodyDrag
+    index: 45
+  - key: event:/LockedDoor
+    index: 46
+  - key: event:/DLPickup
     index: 47
+  - key: event:/End_Speak
+    index: 48
 --- !u!114 &48482488093527960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1388,7 +1391,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 406
+  Length: 417
 --- !u!114 &4131024134511902065
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1632,6 +1635,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 10
   Length: 14894
+--- !u!114 &7411912521412866871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/End_Speak
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/End_Speak
+  Guid:
+    Data1: -1144033235
+    Data2: 1130895028
+    Data3: -151845717
+    Data4: -453767943
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3750
 --- !u!114 &7956546042687646123
 MonoBehaviour:
   m_ObjectHideFlags: 0
