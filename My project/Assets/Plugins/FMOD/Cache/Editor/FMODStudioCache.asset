@@ -391,10 +391,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639317298044520516
+  lastModified: 639318999431943397
   FileSizes:
   - Name: Desktop
-    Value: 7865888
+    Value: 8097024
   Exists: 1
 --- !u!114 &-5036733715900455360
 MonoBehaviour:
@@ -675,10 +675,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639317298044555644
+  lastModified: 639318999431989022
   FileSizes:
   - Name: Desktop
-    Value: 3500
+    Value: 3538
   Exists: 1
 --- !u!114 &-2228166804850487513
 MonoBehaviour:
@@ -935,6 +935,7 @@ MonoBehaviour:
   - {fileID: -4543098375018943081}
   - {fileID: 8584874433451827783}
   - {fileID: 6176032940132745667}
+  - {fileID: 7411912521412866871}
   EditorParameters:
   - {fileID: 507849394409745411}
   MasterBanks:
@@ -942,7 +943,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639317298044555644
+  cacheTime: 639318999431989022
   SerializableEventsDict:
   - key: event:/NO_Emitter
     index: 0
@@ -1040,6 +1041,8 @@ MonoBehaviour:
     index: 46
   - key: event:/DLPickup
     index: 47
+  - key: event:/End_Speak
+    index: 48
 --- !u!114 &48482488093527960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1388,7 +1391,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 406
+  Length: 417
 --- !u!114 &4131024134511902065
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1632,6 +1635,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 10
   Length: 14894
+--- !u!114 &7411912521412866871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/End_Speak
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/End_Speak
+  Guid:
+    Data1: -1144033235
+    Data2: 1130895028
+    Data3: -151845717
+    Data4: -453767943
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3750
 --- !u!114 &7956546042687646123
 MonoBehaviour:
   m_ObjectHideFlags: 0
