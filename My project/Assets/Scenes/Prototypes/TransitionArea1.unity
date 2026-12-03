@@ -16323,7 +16323,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bfeb304a08a3833438f21788e8cc6fed, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemWorld
-  referenceItem: {fileID: 11400000, guid: 02f380dbcbf4c0347b0d5d83157b9f1b, type: 2}
+  referenceItem: {fileID: 11400000, guid: 34afb9a9906ba8a4d84cdbd669d3d79f, type: 2}
 --- !u!1001 &1868872551
 PrefabInstance:
   m_ObjectHideFlags: 0
