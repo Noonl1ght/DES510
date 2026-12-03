@@ -10,7 +10,7 @@ public class HiddenAreaCover : MonoBehaviour
 
     private void Start()
     {
-        playerRef = GameObject.FindGameObjectWithTag("Player");
+        playerRef = GameObject.FindGameObjectWithTag("CameraTrack");
         animator = GetComponent<Animator>();
         childAreaCover = GetComponentInChildren<ChildAreaCover>();
     }

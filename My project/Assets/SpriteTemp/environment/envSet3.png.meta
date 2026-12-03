@@ -64,7 +64,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -376,6 +376,160 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: envSet3_0
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 1387
+        width: 431
+        height: 259
+      alignment: 9
+      pivot: {x: 0.47713035, y: 0.31041774}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1260c4875aacb6943a2b1acb2f1b34b2
+      internalID: -1490691395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envSet3_1
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 479
+        width: 42
+        height: 46
+      alignment: 9
+      pivot: {x: 0.50475055, y: 0.37419194}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5201e38c14fd30644af3df5874c1420d
+      internalID: 1292855923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envSet3_2
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 474
+        width: 46
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5039806, y: 0.33820787}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e97e00dcdfaa1145981a5231feaffae
+      internalID: 607467123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envSet3_3
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 482
+        width: 45
+        height: 24
+      alignment: 9
+      pivot: {x: 0.50000066, y: 0.43134436}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df77582f867e37745b746dbedfe89184
+      internalID: 1016445269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envSet3_4
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 477
+        width: 60
+        height: 31
+      alignment: 9
+      pivot: {x: 0.5, y: 0.40550676}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62fce0a0dea68be408b3d8b176430639
+      internalID: -1264765924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envSet3_5
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 438
+        width: 39
+        height: 29
+      alignment: 9
+      pivot: {x: 0.51653975, y: 0.36653507}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a32bc4ad7397a847846b1bd52b8df7b
+      internalID: -274777840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envSet3_6
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 439
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bc8d61925a9e0d48a79335355e83f49
+      internalID: -208716518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -400,6 +554,13 @@ TextureImporter:
       IMG_6354_7: 706040913249875429
       IMG_6354_8: -7737598792865286961
       IMG_6354_9: -3569773460518489449
+      envSet3_0: -1490691395
+      envSet3_1: 1292855923
+      envSet3_2: 607467123
+      envSet3_3: 1016445269
+      envSet3_4: -1264765924
+      envSet3_5: -274777840
+      envSet3_6: -208716518
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

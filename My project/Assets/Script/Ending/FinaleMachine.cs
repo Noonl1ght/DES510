@@ -45,14 +45,18 @@ public class FinaleMachine : MonoBehaviour,IInteractable
     void StartedDialogue(DialogueObject dialogueObject)
     {
         if(dialogueObject == firstInteractDialogue)
-        {
-            door.SetActive(false);
-            HasOpened = true;
+        {      
             OneShotSoundTrack.Play();
         }
     }
     void FinishedDialogue(DialogueObject dialogueObject)
     {
+        if(dialogueObject == firstInteractDialogue)
+        {
+            door.SetActive(false);
+            HasOpened = true;
+            FMODUnity.RuntimeManager.PlayOneShot("event:/gateDoor");
+        }
         if(dialogueObject == finalDialogue)
         {
             StartCoroutine(RunFinaleRoutine(transition, FinalGate));
@@ -96,6 +100,7 @@ public class FinaleMachine : MonoBehaviour,IInteractable
         transition.TransitionIn();
         if (finalGate != null) finalGate.SetActive(false);
         gameObject.SetActive(false);
+        FMODUnity.RuntimeManager.PlayOneShot("event:/StoneCrumble"); 
     }
 
     public void Interact(Movement movement)

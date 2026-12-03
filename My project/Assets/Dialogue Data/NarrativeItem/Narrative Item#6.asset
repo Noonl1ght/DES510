@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f04826acf3957374d89ab6a62bdba3fb, type: 3}
+  m_Name: Narrative Item#6
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
+  data:
+  - dialogue: '''Obituary for Morgan Reeves. 08/13/1942-06/08/2010'
+    spritePrefab: {fileID: 4906219303379796059, guid: 09ab4d04ba06a6241ad371bdb4590af1, type: 3}
+    spriteAction: 0
+  - dialogue: Morgan Reeves, aged 68, passed peacefully in his home on June 8th.
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: Reeve's business savvy led him to expand the family butchery to the
+      highly successful Reeve's slaughterhouse.
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: In 1969, he married Ellen Adams. The couple welcomed their son, Heath,
+      August 13th, 1973.'
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  id: 
+  icon: {fileID: 0}
+  prefab: {fileID: 0}
