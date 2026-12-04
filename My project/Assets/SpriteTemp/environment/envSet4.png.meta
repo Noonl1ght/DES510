@@ -563,6 +563,50 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: envSet4_3
+      rect:
+        serializedVersion: 2
+        x: 2126
+        y: 1087
+        width: 402
+        height: 305
+      alignment: 9
+      pivot: {x: 0.4933845, y: 0.38346168}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf38cd614f63e840ac4ba41a7a22c7e
+      internalID: -2170987136054500083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: envSet4_6
+      rect:
+        serializedVersion: 2
+        x: 2598
+        y: 1154
+        width: 1070
+        height: 352
+      alignment: 9
+      pivot: {x: 0.5068565, y: 0.16543822}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 519cb4eb577d6bb49b6fe882b04b3951
+      internalID: 3733022955864941614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
