@@ -16,6 +16,7 @@ public class FinaleMachine : MonoBehaviour,IInteractable
     [SerializeField] private GameObject buttonText;
     [SerializeField] private GameObject[] Pages;
     [SerializeField ]private GameObject FinalGate;
+    [SerializeField ]private GameObject BrokenGate;
     [SerializeField] GameObject door;
 
 
@@ -59,7 +60,7 @@ public class FinaleMachine : MonoBehaviour,IInteractable
         }
         if(dialogueObject == finalDialogue)
         {
-            StartCoroutine(RunFinaleRoutine(transition, FinalGate));
+            StartCoroutine(RunFinaleRoutine());
         }
     }
 
@@ -92,13 +93,14 @@ public class FinaleMachine : MonoBehaviour,IInteractable
         }
     }
 
-    private IEnumerator RunFinaleRoutine(ScreenTransition transition, GameObject finalGate)
+    private IEnumerator RunFinaleRoutine()
     {
         transition.TransitionOut();
         yield return new WaitForSeconds(1f);
         //yield return new WaitForSeconds(transition.FadeOutDuration); 
         transition.TransitionIn();
-        if (finalGate != null) finalGate.SetActive(false);
+        if (FinalGate != null) FinalGate.SetActive(false);
+        if (BrokenGate != null) BrokenGate.SetActive(true);
         gameObject.SetActive(false);
         FMODUnity.RuntimeManager.PlayOneShot("event:/StoneCrumble"); 
     }
