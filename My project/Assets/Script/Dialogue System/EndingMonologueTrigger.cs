@@ -33,7 +33,7 @@ public class EndingMonologueTrigger : MonoBehaviour
         {
             text.FadeOutDialogue();
         }
-        this.gameObject.SetActive(false);
+        this.enabled = false;
     }
 
     private IEnumerator RunDialogues()
