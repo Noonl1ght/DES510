@@ -7,18 +7,11 @@ using UnityEngine;
 
 public class UIManager : MonoBehaviour
 {
-    private Inventory inventory;
     private GameObject currentSpritePrefab;
 
     public void OnItemPress()
     {
         FMODUnity.RuntimeManager.PlayOneShot("event:/ItemSelect");
-        List<string> temp = new List<string>();
-    }
-
-    public void SetInventory(Inventory inventory)
-    {
-        this.inventory = inventory;
     }
 
 
