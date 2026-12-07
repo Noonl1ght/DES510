@@ -1,16 +1,33 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using Unity.VisualScripting;
 
 public class ItemSlot : MonoBehaviour
 {
     [SerializeField] private Image m_icon;
-    [SerializeField] private TextMeshProUGUI m_Description;
+    public ItemObject itemObject;
+    [SerializeField] private GameObject InventoryDescription;
+    [SerializeField] private GameObject ItemDescription;
+    [SerializeField] private GameObject ItemImage;
 
     public void Set(InventoryItem item)
     {
-        m_icon.sprite = item.data.icon;
+        itemObject = item.data;
+        Debug.Log(itemObject.name);
+        m_icon.sprite = itemObject.icon;
         m_icon.SetNativeSize();
-        m_Description.text = item.data.Description;
     }
+
+    public void OnItemPress()
+    {
+        Debug.Log(itemObject.name);
+        FMODUnity.RuntimeManager.PlayOneShot("event:/ItemSelect");
+        InventoryDescription.SetActive(true);
+        ItemDescription.GetComponent < TMP_Text >().text = itemObject.Description;
+        ItemImage.GetComponent<Image>().sprite = itemObject.fullImage;
+        ItemImage.GetComponent<Image>().SetNativeSize();
+    }
+
+
 }

@@ -8,8 +8,6 @@ public class ItemDestruction : MonoBehaviour,IInteractable
     public ItemWorld itemWorld;
 
     [SerializeField] public DialogueObject dialogueObject;
-    [SerializeField] private GameObject DB;
-
     [SerializeField] private GameObject buttonText;
 
 
