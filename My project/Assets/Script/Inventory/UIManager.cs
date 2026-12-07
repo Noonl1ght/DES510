@@ -14,9 +14,6 @@ public class UIManager : MonoBehaviour
         FMODUnity.RuntimeManager.PlayOneShot("event:/ItemSelect");
     }
 
-
-
-
     private void HandleSprite(DialogueData dialogueData)
     {
         if (dialogueData.spritePrefab == null)

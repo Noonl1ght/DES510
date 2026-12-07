@@ -228,8 +228,6 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5364549925185861412}
-  - {fileID: 215034693574826389}
-  - {fileID: 7753717670453355739}
   - {fileID: 2396582404259686965}
   - {fileID: 29875604444608273}
   m_Father: {fileID: 0}
@@ -382,7 +380,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6600006246308861204}
+  m_Father: {fileID: 2396582404259686965}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -612,12 +610,12 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 5381530975345059548}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 6600006246308861204}
+  m_Father: {fileID: 2396582404259686965}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -891,6 +889,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children:
+  - {fileID: 7753717670453355739}
   - {fileID: 5352829255600922297}
   - {fileID: 1203048465156084653}
   - {fileID: 7258532063622258547}
@@ -898,6 +897,7 @@ RectTransform:
   - {fileID: 3965306413544008263}
   - {fileID: 8538491353744788739}
   - {fileID: 3007731198210139403}
+  - {fileID: 215034693574826389}
   m_Father: {fileID: 6600006246308861204}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -1082,11 +1082,11 @@ PrefabInstance:
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 3082808973137536582}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 3082808973137536582}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OnItemPress
@@ -1282,17 +1282,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
---- !u!114 &3082808973137536582 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3056467931395017840, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
-  m_PrefabInstance: {fileID: 45765035767867958}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b67c59a5c22f5345a613dc2dfa547dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UIManager
 --- !u!224 &4734435325083609479 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4690077721512428465, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
@@ -1743,11 +1732,11 @@ PrefabInstance:
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 1136945330934796466}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 1136945330934796466}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OnItemPress
@@ -1947,17 +1936,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
---- !u!114 &1136945330934796466 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3056467931395017840, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
-  m_PrefabInstance: {fileID: 2715103927204060354}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b67c59a5c22f5345a613dc2dfa547dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UIManager
 --- !u!224 &7258532063622258547 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4690077721512428465, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
@@ -2014,11 +1992,11 @@ PrefabInstance:
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 2090392678451069634}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 2090392678451069634}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OnItemPress
@@ -2218,17 +2196,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
---- !u!114 &2090392678451069634 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3056467931395017840, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
-  m_PrefabInstance: {fileID: 3992529524885229234}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b67c59a5c22f5345a613dc2dfa547dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UIManager
 --- !u!224 &8538491353744788739 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 4690077721512428465, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
@@ -2285,11 +2252,11 @@ PrefabInstance:
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 8921164123776064620}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 8921164123776064620}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OnItemPress
@@ -2494,17 +2461,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4690077721512428465, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
   m_PrefabInstance: {fileID: 5882992914191994908}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &8921164123776064620 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3056467931395017840, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
-  m_PrefabInstance: {fileID: 5882992914191994908}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b67c59a5c22f5345a613dc2dfa547dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UIManager
 --- !u!1001 &7542151964777522874
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2556,11 +2512,11 @@ PrefabInstance:
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 4810365723966204618}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 4810365723966204618}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OnItemPress
@@ -2769,17 +2725,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4690077721512428465, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
   m_PrefabInstance: {fileID: 7542151964777522874}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &4810365723966204618 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3056467931395017840, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
-  m_PrefabInstance: {fileID: 7542151964777522874}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b67c59a5c22f5345a613dc2dfa547dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UIManager
 --- !u!1001 &8507609733206026742
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2835,11 +2780,11 @@ PrefabInstance:
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 6664158229113267590}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 6664158229113267590}
+      objectReference: {fileID: 0}
     - target: {fileID: 1963550656675102649, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: OnItemPress
@@ -3044,14 +2989,3 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4690077721512428465, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
   m_PrefabInstance: {fileID: 8507609733206026742}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &6664158229113267590 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3056467931395017840, guid: 1e3aa734a1a15034fbf3f29f123641ae, type: 3}
-  m_PrefabInstance: {fileID: 8507609733206026742}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0b67c59a5c22f5345a613dc2dfa547dc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::UIManager
