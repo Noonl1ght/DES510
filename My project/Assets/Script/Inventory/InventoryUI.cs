@@ -6,7 +6,6 @@ public class InventoryUI : MonoBehaviour
     [SerializeField] private GameObject m_slotPrefab;
     public List<ItemSlot> ItemSlot = new List<ItemSlot>();
     public List<ItemSlot> NarrativeItemSlot = new List<ItemSlot>();
-
     public void Start()
     {
         Inventory.current.OnInventoryChangedEvent += UpdateInventory;

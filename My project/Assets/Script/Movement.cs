@@ -17,6 +17,7 @@ public class Movement : MonoBehaviour
     [SerializeField] private GameObject DB;
     [SerializeField] private GameObject PauseMenu;
     [SerializeField] private GameObject SettingsMenu;
+    [SerializeField] private GameObject DescriptionUI;
 
     //getter
     public DialogueScript DialogueScript => dialogueScript;
@@ -86,10 +87,11 @@ public class Movement : MonoBehaviour
                 UI_Inventory.SetActive(!UI_Inventory.activeSelf);
                 FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Open");
             }
-            else if (Time.timeScale == 0)
+            else if (Time.timeScale == 0 && PauseMenu.activeSelf == false)
             {
                 Time.timeScale = 1;
                 UI_Inventory.SetActive(!UI_Inventory.activeSelf);
+                DescriptionUI.SetActive(false);
                 FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Close");
             }
         }
@@ -103,14 +105,20 @@ public class Movement : MonoBehaviour
                 Time.timeScale = 0;
                 PauseMenu.SetActive(!PauseMenu.activeSelf);
             }
-            else
+            else if (Time.timeScale == 0 && UI_Inventory.activeSelf == false)
             {
                 Time.timeScale = 1;
                 SettingsMenu.SetActive(false);
                 PauseMenu.SetActive(!PauseMenu.activeSelf);
             }
+            else if (Time.timeScale == 0 && UI_Inventory.activeSelf == true)
+            {
+                Time.timeScale = 0;
+                SettingsMenu.SetActive(false);
+                PauseMenu.SetActive(!PauseMenu.activeSelf);
+            }
         }
-        else if(PauseMenu.activeSelf == false)
+        else if(PauseMenu.activeSelf == false && UI_Inventory.activeSelf == false)
         {
             Time.timeScale = 1;
         }
