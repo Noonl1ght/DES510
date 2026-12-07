@@ -2948,7 +2948,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TransitionArea
   screenTransition: {fileID: 42053602}
-  sceneIndex: 2
+  sceneIndex: 3
   sceneTransitionTime: 1.5
 --- !u!4 &190219746
 Transform:

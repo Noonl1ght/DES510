@@ -10,16 +10,24 @@ public class MonologueText : MonoBehaviour
     //fade out after some distance or trigger
 
     [SerializeField] TMP_Text textLabel;
+    [SerializeField] SpriteRenderer backDrop;
     string dialogue;
     [SerializeField] float fadeInTime = 1;
     [SerializeField] float fadeOutTime = 1.5f;
     [SerializeField] EndSpeak typeWriterEffect;
 
+    float _backDropMaxAlpha;
+
     private void Awake()
     {
         typeWriterEffect = GetComponent<EndSpeak>();
         textLabel = GetComponent<TMP_Text>();
+        backDrop = GetComponentInChildren<SpriteRenderer>();
+        _backDropMaxAlpha = backDrop.color.a;
+
         textLabel.alpha = 0;
+        backDrop.color = SetAlpha(backDrop.color, 0);
+
         dialogue = textLabel.text;
     }
     public Coroutine FadeInDialogue()
@@ -40,7 +48,12 @@ public class MonologueText : MonoBehaviour
 
         while(elapsedTime  < fadeTime)
         {
-            textLabel.alpha = Mathf.Lerp(startingAlpha, targetAlpha, elapsedTime/fadeTime);
+            float _alpha = Mathf.Lerp(startingAlpha, targetAlpha, elapsedTime / fadeTime);
+            float _backDropAlpha = _alpha * _backDropMaxAlpha;
+
+            textLabel.alpha = _alpha;
+            backDrop.color = SetAlpha(backDrop.color, _backDropAlpha);
+
             elapsedTime += Time.deltaTime;
             yield return null;
         }
@@ -52,5 +65,12 @@ public class MonologueText : MonoBehaviour
     {
         yield return new WaitForSeconds(fadeOutTime);
         this.gameObject.SetActive(false);
+    }
+
+    private Color SetAlpha(Color inColor, float alpha)
+    {
+        Color outColor = inColor;
+        outColor.a = alpha;
+        return outColor;
     }
 }
