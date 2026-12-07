@@ -84,13 +84,13 @@ public class Movement : MonoBehaviour
             {
                 Time.timeScale = 0;
                 UI_Inventory.SetActive(!UI_Inventory.activeSelf);
-                FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Open");
+                FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Open");
             }
             else if (Time.timeScale == 0)
             {
                 Time.timeScale = 1;
                 UI_Inventory.SetActive(!UI_Inventory.activeSelf);
-                FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Close");
+                FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Close");
             }
         }
     }

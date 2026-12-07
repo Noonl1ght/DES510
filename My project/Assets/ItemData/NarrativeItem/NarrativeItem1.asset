@@ -17,5 +17,7 @@ MonoBehaviour:
   icon: {fileID: 1503681800, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -1016366185, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
   itemType: 0
-  Description: 
+  Description: 'A weathered, family photo. The woman gazes at the camera with a dull
+    stare. The man has a striking, red bandana around his neck. The son wears a sullen
+    expression across his face. '
   flavorText: 

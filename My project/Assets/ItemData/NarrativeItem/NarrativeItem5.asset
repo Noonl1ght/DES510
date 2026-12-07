@@ -17,5 +17,7 @@ MonoBehaviour:
   icon: {fileID: -1268476021, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 125978562, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 0
-  Description: 
+  Description: "A formal document that is mostly illegible due to a large, rust-colored
+    stain. It reads: 'Final Will and Testament of Morgan Ree\u2013 Property goes
+    to Heath R\u2013'"
   flavorText: 

@@ -391,10 +391,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639322378686942616
+  lastModified: 639322606492436448
   FileSizes:
   - Name: Desktop
-    Value: 8099136
+    Value: 8170112
   Exists: 1
 --- !u!114 &-5606723473088345188
 MonoBehaviour:
@@ -699,10 +699,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639322378686984072
+  lastModified: 639322606492471769
   FileSizes:
   - Name: Desktop
-    Value: 3672
+    Value: 3764
   Exists: 1
 --- !u!114 &-2228166804850487513
 MonoBehaviour:
@@ -960,6 +960,8 @@ MonoBehaviour:
   - {fileID: 8584874433451827783}
   - {fileID: 6176032940132745667}
   - {fileID: 7411912521412866871}
+  - {fileID: 1113817930591611236}
+  - {fileID: 4185480147437750980}
   EditorParameters:
   - {fileID: 507849394409745411}
   - {fileID: 4089020948863804457}
@@ -970,7 +972,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639322378686984072
+  cacheTime: 639322606492471769
   SerializableEventsDict:
   - key: event:/NO_Emitter
     index: 0
@@ -1028,7 +1030,7 @@ MonoBehaviour:
     index: 26
   - key: event:/UI/ItemSelect
     index: 27
-  - key: event:/UI/MenuSelect
+  - key: event:/UI/menuSelect
     index: 28
   - key: event:/Pickups/AAPickup
     index: 29
@@ -1070,6 +1072,10 @@ MonoBehaviour:
     index: 47
   - key: event:/End_Speak
     index: 48
+  - key: event:/UI/menuClick
+    index: 49
+  - key: event:/openingSound
+    index: 50
 --- !u!114 &48482488093527960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1176,6 +1182,33 @@ MonoBehaviour:
   IsGlobal: 1
   Labels: []
   Exists: 1
+--- !u!114 &1113817930591611236
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/menuClick
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/UI/menuClick
+  Guid:
+    Data1: -2143491544
+    Data2: 1098560903
+    Data3: -1358111054
+    Data4: -1257775344
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 203
 --- !u!114 &2222500546557024503
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1470,6 +1503,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 349
+--- !u!114 &4185480147437750980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/openingSound
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/openingSound
+  Guid:
+    Data1: -1095060084
+    Data2: 1107696014
+    Data3: 204395151
+    Data4: 1815882389
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 5591
 --- !u!114 &4443558315551058789
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1747,9 +1807,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/UI/MenuSelect
+  m_Name: event:/UI/menuSelect
   m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/UI/MenuSelect
+  Path: event:/UI/menuSelect
   Guid:
     Data1: 634039182
     Data2: 1134447909
