@@ -4315,7 +4315,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TransitionArea
   screenTransition: {fileID: 0}
-  sceneIndex: 3
+  sceneIndex: 4
   sceneTransitionTime: 1.5
 --- !u!61 &1007772413
 BoxCollider2D:

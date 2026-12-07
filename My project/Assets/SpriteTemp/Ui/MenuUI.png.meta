@@ -1,0 +1,474 @@
+fileFormatVersion: 2
+guid: 3f45b0704e9e350439b521c670ecf9c0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1201925041198991740
+    second: IMG_6427_0
+  - first:
+      213: -7823869846309107542
+    second: IMG_6427_1
+  - first:
+      213: -2497249703599539463
+    second: IMG_6427_2
+  - first:
+      213: 6054375179082218509
+    second: IMG_6427_3
+  - first:
+      213: 5404391928113389592
+    second: IMG_6427_4
+  - first:
+      213: -7662902004445781599
+    second: IMG_6427_5
+  - first:
+      213: -7427752525880513902
+    second: IMG_6427_6
+  - first:
+      213: -6502279106234060342
+    second: IMG_6427_7
+  - first:
+      213: -8909611640638579987
+    second: IMG_6427_8
+  - first:
+      213: -7371978734854658573
+    second: IMG_6427_9
+  - first:
+      213: -6287199254396029919
+    second: IMG_6427_10
+  - first:
+      213: 1644277897810446303
+    second: IMG_6427_11
+  - first:
+      213: 5891356022649917305
+    second: IMG_6427_12
+  - first:
+      213: -7552476754087069255
+    second: IMG_6427_13
+  - first:
+      213: -2085480492912940746
+    second: IMG_6427_14
+  - first:
+      213: -8586019975065166725
+    second: IMG_6427_15
+  - first:
+      213: 4193308028333604316
+    second: IMG_6427_16
+  - first:
+      213: 431084049158139164
+    second: IMG_6427_17
+  - first:
+      213: -5706813290211112401
+    second: IMG_6427_18
+  - first:
+      213: 6192482815326477122
+    second: IMG_6427_19
+  - first:
+      213: 6504337577149390806
+    second: IMG_6427_20
+  - first:
+      213: 1513897517933504743
+    second: IMG_6427_21
+  - first:
+      213: 1288179978694906053
+    second: IMG_6427_22
+  - first:
+      213: 7531297626733698686
+    second: IMG_6427_23
+  - first:
+      213: 1435786862023369865
+    second: IMG_6427_24
+  - first:
+      213: -6466672217851662248
+    second: IMG_6427_25
+  - first:
+      213: 4123386558941161973
+    second: IMG_6427_26
+  - first:
+      213: 955760144040137798
+    second: IMG_6427_27
+  - first:
+      213: 8022129012505886885
+    second: IMG_6427_28
+  - first:
+      213: -6057025482094998462
+    second: IMG_6427_29
+  - first:
+      213: 6754584557040504860
+    second: IMG_6427_30
+  - first:
+      213: 1399839272910141793
+    second: IMG_6427_31
+  - first:
+      213: -2920416974817332119
+    second: IMG_6427_32
+  - first:
+      213: 817339135857504562
+    second: IMG_6427_33
+  - first:
+      213: -4446906724806024155
+    second: IMG_6427_34
+  - first:
+      213: -5511739592019856214
+    second: IMG_6427_35
+  - first:
+      213: -1920236567323318853
+    second: IMG_6427_36
+  - first:
+      213: 6064814798488542375
+    second: IMG_6427_37
+  - first:
+      213: -2675629496885140451
+    second: IMG_6427_38
+  - first:
+      213: -6421238763815904731
+    second: IMG_6427_39
+  - first:
+      213: -140593476121982998
+    second: IMG_6427_40
+  - first:
+      213: -3882755875836985392
+    second: IMG_6427_41
+  - first:
+      213: 193295039252909765
+    second: IMG_6427_42
+  - first:
+      213: -8314312332811762481
+    second: IMG_6427_43
+  - first:
+      213: 4232277566275420402
+    second: IMG_6427_44
+  - first:
+      213: -5826780831726721511
+    second: IMG_6427_45
+  - first:
+      213: -2001804825361806411
+    second: IMG_6427_46
+  - first:
+      213: -5137085587386143673
+    second: IMG_6427_47
+  - first:
+      213: 7242928362776563060
+    second: IMG_6427_48
+  - first:
+      213: 9097758681795151896
+    second: IMG_6427_49
+  - first:
+      213: 2923336553567976904
+    second: IMG_6427_50
+  - first:
+      213: -5842038239267952182
+    second: IMG_6427_51
+  - first:
+      213: -2010219830289178001
+    second: IMG_6427_52
+  - first:
+      213: -4524686684863517143
+    second: IMG_6427_53
+  - first:
+      213: 5334964266130365153
+    second: IMG_6427_54
+  - first:
+      213: -7028925843409223256
+    second: IMG_6427_55
+  - first:
+      213: 8884039333116779354
+    second: IMG_6427_56
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MenuUI_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 778
+        width: 940
+        height: 295
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7efc7d83b9f54934c9df13a3391824c0
+      internalID: 908063519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuUI_1
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 668
+        width: 505
+        height: 97
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45906e39684d76844867285703e2991b
+      internalID: 1691221238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuUI_2
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 672
+        width: 348
+        height: 99
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f898a5b53f76494499c9699ed43a800
+      internalID: -1527493176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuUI_3
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 567
+        width: 348
+        height: 87
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d0bc7b7f2792ab488d7a210c867ee42
+      internalID: 1300039351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuUI_4
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 449
+        width: 265
+        height: 89
+      alignment: 9
+      pivot: {x: 0, y: 0.5809789}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1494f8c88133fde49bc2d131486ed0fe
+      internalID: -796868276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuUI_5
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 330
+        width: 218
+        height: 93
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb554e3b7aa133441baa1b24174f669a
+      internalID: -1821109184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuUI_6
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 202
+        width: 190
+        height: 99
+      alignment: 4
+      pivot: {x: 0, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92b777140acb3df46bd2ce870e8cb1ac
+      internalID: -1080617285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuUI_7
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 483
+        width: 112
+        height: 123
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 330f0ab9b5644c94b83f124952e8e6cd
+      internalID: 102471118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 342c60c5537175b4c838b9824ce68d6d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":1920.0,"y":1080.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      MenuUI_0: 908063519
+      MenuUI_1: 1691221238
+      MenuUI_2: -1527493176
+      MenuUI_3: 1300039351
+      MenuUI_4: -796868276
+      MenuUI_5: -1821109184
+      MenuUI_6: -1080617285
+      MenuUI_7: 102471118
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
