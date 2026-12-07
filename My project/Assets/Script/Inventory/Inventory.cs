@@ -25,12 +25,10 @@ public class Inventory : MonoBehaviour
     {
         if (m_itemDictionary.TryGetValue(referenceData, out InventoryItem value))
         {
-            Debug.Log("Item already exist, add to stack");
             value.AddtoStack();
         }
         else
         {
-            Debug.Log("Added Item: " +  referenceData.name);
             InventoryItem newItem = new InventoryItem(referenceData);
             
             if(referenceData.itemType == ItemType.KeyItem)
