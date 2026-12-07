@@ -13,6 +13,7 @@ public class Movement : MonoBehaviour
     //referencing UI dialogue box
     [SerializeField] private DialogueScript dialogueScript;
     [SerializeField] private GameObject UI_Inventory;
+    [SerializeField] private GameObject DB;
 
     //getter
     public DialogueScript DialogueScript => dialogueScript;
@@ -67,18 +68,18 @@ public class Movement : MonoBehaviour
 
         if (_IAPMenu.WasPressedThisFrame())
         {
-            if (Time.timeScale == 1)
+            if (Time.timeScale == 1 && DB.activeSelf == false)
             {
                 Time.timeScale = 0;
+                UI_Inventory.SetActive(!UI_Inventory.activeSelf);
                 FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Open");
             }
-            else
+            else if(Time.timeScale == 0)
             {
                 Time.timeScale = 1;
+                UI_Inventory.SetActive(!UI_Inventory.activeSelf);
                 FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Close");
             }
-
-            UI_Inventory.SetActive(!UI_Inventory.activeSelf);
         }
     }
 
