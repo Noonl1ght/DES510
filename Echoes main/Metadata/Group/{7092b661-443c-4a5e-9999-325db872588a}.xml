@@ -4,6 +4,9 @@
 		<property name="name">
 			<value>SFX</value>
 		</property>
+		<relationship name="automators">
+			<destination>{61768de5-ea49-45db-beb2-abb5672b6d83}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{7397f683-4226-4657-adcd-bd7822fa2cb1}</destination>
 		</relationship>
@@ -12,6 +15,14 @@
 		</relationship>
 		<relationship name="output">
 			<destination>{b217f454-69f7-44eb-be82-a358683fd92a}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{61768de5-ea49-45db-beb2-abb5672b6d83}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>volume</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{409002a5-754e-4651-b54b-0f5f0b6f15e7}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{7397f683-4226-4657-adcd-bd7822fa2cb1}">
@@ -23,6 +34,15 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{356b0f5e-67a6-48de-83a4-d096e5f3757d}" />
+	<object class="AutomationCurve" id="{409002a5-754e-4651-b54b-0f5f0b6f15e7}">
+		<relationship name="parameter">
+			<destination>{d2a79809-a5fb-4d4b-b875-67b45b85cd17}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{d3066d19-7fd6-4814-b4eb-888f2aa35c23}</destination>
+			<destination>{3c23f06c-396a-40e4-87c9-ffb1ff44d2ed}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusFader" id="{bca6d02c-a837-436b-ba98-a9259c47dd41}" />
 	<object class="SFXReverbEffect" id="{740f7431-e545-4db5-a087-f6664d2a446f}">
 		<property name="decayTime">
@@ -56,6 +76,22 @@
 	</object>
 	<object class="Sidechain" id="{d4d65232-b404-4f8d-8262-0bd96ef8ba3a}" />
 	<object class="Sidechain" id="{5ac6a941-2ab7-4bab-a906-84647f753103}" />
+	<object class="AutomationPoint" id="{d3066d19-7fd6-4814-b4eb-888f2aa35c23}">
+		<property name="position">
+			<value>0.98728813559322037</value>
+		</property>
+		<property name="value">
+			<value>3.81469727e-06</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{3c23f06c-396a-40e4-87c9-ffb1ff44d2ed}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+	</object>
 	<object class="Automator" id="{f239d233-64b9-4dc2-be6f-36b493471012}">
 		<property name="nameOfPropertyBeingAutomated">
 			<value>highCut</value>

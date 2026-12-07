@@ -8,6 +8,10 @@ public class DialogueForceActivator : MonoBehaviour
 
     private bool hasTriggered = false;
 
+    private void OnEnable()
+    {
+        dialogueScript = FindAnyObjectByType<DialogueScript>();
+    }
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (hasTriggered) return;

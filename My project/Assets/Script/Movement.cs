@@ -7,13 +7,16 @@ using UnityEngine.InputSystem;
 using TMPro;
 using UnityEngine.UIElements;
 using FMODUnity;
+using UnityEditor.Rendering;
 
 public class Movement : MonoBehaviour
 {
     //referencing UI dialogue box
     [SerializeField] private DialogueScript dialogueScript;
     [SerializeField] private GameObject UI_Inventory;
-    private Inventory inventory;
+    [SerializeField] private GameObject DB;
+    [SerializeField] private GameObject PauseMenu;
+    [SerializeField] private GameObject SettingsMenu;
 
     //getter
     public DialogueScript DialogueScript => dialogueScript;
@@ -25,8 +28,9 @@ public class Movement : MonoBehaviour
 
     private InputAction _IAPickup;
     private InputAction _IAPMenu;
+    private InputAction _IAPPause;
 
-    
+
     Rigidbody2D rb;
     Vector2 moveInput;
     private InputAction Interact;
@@ -51,36 +55,64 @@ public class Movement : MonoBehaviour
         string json = File.ReadAllText(Application.dataPath + "/Saves/saveFile.sav");
         SaveObject saveObject = JsonUtility.FromJson<SaveObject>(json);
         Debug.Log(saveObject.position);*/
-
-        inventory = new Inventory();
     }
 
     private void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        dialogueScript = FindAnyObjectByType<DialogueScript>();
         //animator.SetFloat("velocityY", -5);
+
+        //Input system actions.
         _IAPickup = InputSystem.actions.FindAction("Interact");
         _IAPMenu = InputSystem.actions.FindAction("Menu");
+        _IAPPause = InputSystem.actions.FindAction("Pause");
     }
 
 
     private void Update()
     {
+        OpenInventory();
+        OpenPauseMenu();
+    }
 
+    private void OpenInventory()
+    {
         if (_IAPMenu.WasPressedThisFrame())
+        {
+            if (Time.timeScale == 1 && DB.activeSelf == false && PauseMenu.activeSelf == false)
+            {
+                Time.timeScale = 0;
+                UI_Inventory.SetActive(!UI_Inventory.activeSelf);
+                FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Open");
+            }
+            else if (Time.timeScale == 0)
+            {
+                Time.timeScale = 1;
+                UI_Inventory.SetActive(!UI_Inventory.activeSelf);
+                FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Close");
+            }
+        }
+    }
+    private void OpenPauseMenu()
+    {
+        if (_IAPPause.WasPressedThisFrame())
         {
             if (Time.timeScale == 1)
             {
                 Time.timeScale = 0;
-                FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Open");
+                PauseMenu.SetActive(!PauseMenu.activeSelf);
             }
             else
             {
                 Time.timeScale = 1;
-                FMODUnity.RuntimeManager.PlayOneShot("event:/UI_Close");
+                SettingsMenu.SetActive(false);
+                PauseMenu.SetActive(!PauseMenu.activeSelf);
             }
-
-            UI_Inventory.SetActive(!UI_Inventory.activeSelf);
+        }
+        else if(PauseMenu.activeSelf == false)
+        {
+            Time.timeScale = 1;
         }
     }
 

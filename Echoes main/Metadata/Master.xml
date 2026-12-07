@@ -4,6 +4,9 @@
 		<property name="name">
 			<value>Master Bus</value>
 		</property>
+		<relationship name="automators">
+			<destination>{00d586c9-7747-4e4f-89f6-538534ae6039}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{6f0c67ef-f25a-4959-bfe3-ce56a0559b0b}</destination>
 		</relationship>
@@ -12,6 +15,14 @@
 		</relationship>
 		<relationship name="mixer">
 			<destination>{56aca6eb-ed3b-4af9-81c1-647c6705484a}</destination>
+		</relationship>
+	</object>
+	<object class="Automator" id="{00d586c9-7747-4e4f-89f6-538534ae6039}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>volume</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{5a122bc2-bc7b-488f-8dad-c50a4016007f}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{6f0c67ef-f25a-4959-bfe3-ce56a0559b0b}">
@@ -26,6 +37,15 @@
 		<property name="overridingOutputFormat">
 			<value>2</value>
 		</property>
+	</object>
+	<object class="AutomationCurve" id="{5a122bc2-bc7b-488f-8dad-c50a4016007f}">
+		<relationship name="parameter">
+			<destination>{1f153657-b0fc-4233-bda1-ca47c41c1468}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{5685b505-896f-4c86-ba1f-aef60af14514}</destination>
+			<destination>{2294922b-f3d8-4e51-ada0-2c935719a309}</destination>
+		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{02b47b56-0ea7-4efa-96ac-4bd9e9fbd1af}" />
 	<object class="MultibandDynamicsEffect" id="{ac04f39f-5baf-4ecb-aa04-b66d83080335}">
@@ -78,4 +98,20 @@
 		</property>
 	</object>
 	<object class="LoudnessMeter" id="{8010d2e9-20d2-413e-9c24-58f8fe4202d7}" />
+	<object class="AutomationPoint" id="{5685b505-896f-4c86-ba1f-aef60af14514}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{2294922b-f3d8-4e51-ada0-2c935719a309}">
+		<property name="position">
+			<value>1</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+	</object>
 </objects>
