@@ -4,6 +4,9 @@
 		<property name="name">
 			<value>UI</value>
 		</property>
+		<relationship name="automators">
+			<destination>{6c61c659-5993-4285-81e0-2eb29656ada0}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{43b84b3a-dd2b-4668-b719-079990e28a60}</destination>
 		</relationship>
@@ -14,6 +17,14 @@
 			<destination>{b217f454-69f7-44eb-be82-a358683fd92a}</destination>
 		</relationship>
 	</object>
+	<object class="Automator" id="{6c61c659-5993-4285-81e0-2eb29656ada0}">
+		<property name="nameOfPropertyBeingAutomated">
+			<value>volume</value>
+		</property>
+		<relationship name="automationCurves">
+			<destination>{22fca888-c8c9-42d8-b4bb-04d79cc13048}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusEffectChain" id="{43b84b3a-dd2b-4668-b719-079990e28a60}">
 		<relationship name="effects">
 			<destination>{5d7ea6ad-8e46-4542-aaef-b1a2c1983ba4}</destination>
@@ -21,6 +32,31 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{2e737afc-52a2-48ae-80ae-b95dda8f6dbd}" />
+	<object class="AutomationCurve" id="{22fca888-c8c9-42d8-b4bb-04d79cc13048}">
+		<relationship name="parameter">
+			<destination>{d2a79809-a5fb-4d4b-b875-67b45b85cd17}</destination>
+		</relationship>
+		<relationship name="automationPoints">
+			<destination>{8deb2720-beaa-4570-8108-c1f9971eb69e}</destination>
+			<destination>{a3c09fc1-2ca1-4317-96b6-7debdef34408}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusFader" id="{5d7ea6ad-8e46-4542-aaef-b1a2c1983ba4}" />
 	<object class="Sidechain" id="{c818685c-7f44-4b53-9432-a357c79cb3da}" />
+	<object class="AutomationPoint" id="{8deb2720-beaa-4570-8108-c1f9971eb69e}">
+		<property name="position">
+			<value>0.99858757062146897</value>
+		</property>
+		<property name="value">
+			<value>3.81469727e-06</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{a3c09fc1-2ca1-4317-96b6-7debdef34408}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>-80</value>
+		</property>
+	</object>
 </objects>
