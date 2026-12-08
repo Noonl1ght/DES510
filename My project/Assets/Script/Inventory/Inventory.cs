@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Inventory : MonoBehaviour
+public class Inventory: MonoBehaviour
 {
     private Dictionary<ItemObject, InventoryItem> m_itemDictionary = new Dictionary<ItemObject, InventoryItem>();
     public List<InventoryItem> keyInventory = new List<InventoryItem>();
@@ -11,14 +11,26 @@ public class Inventory : MonoBehaviour
     public static Inventory current;
     public event Action OnInventoryChangedEvent;
 
-
     private void Awake()
     {
+        DontDestroyOnLoad(this.gameObject);
+
+        if (!current)
+        {
+            Debug.Log("We HAVE NO CURRENT PANIC!");
+            current = this;
+            return;
+        }
+
+        keyInventory = current.keyInventory;
+        narrativeInventory = current.narrativeInventory;
+
+        Destroy(current.gameObject);
         current = this;
 
-        keyInventory = new List<InventoryItem>();
+        /*keyInventory = new List<InventoryItem>();
         narrativeInventory = new List<InventoryItem> ();
-        m_itemDictionary = new Dictionary<ItemObject, InventoryItem>();
+        m_itemDictionary = new Dictionary<ItemObject, InventoryItem>();*/
     }
 
 
