@@ -96,10 +96,17 @@
 	<object class="MixerBusEffectChain" id="{cfafacd8-837b-4cca-9983-83b1070e2b11}">
 		<relationship name="effects">
 			<destination>{d6e53013-3752-4102-a69e-7cc312e3188e}</destination>
+			<destination>{a0dc0e65-480b-47c1-94d9-cc0b2f6e0423}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{83692d68-09f5-415d-a15e-531a3d9ae63d}" />
 	<object class="SingleSound" id="{80bc5703-5a7c-41ca-b323-12cbbafe01a1}">
+		<property name="startOffset">
+			<value>10.5</value>
+		</property>
+		<property name="pitch">
+			<value>-1.60000002</value>
+		</property>
 		<relationship name="modulators">
 			<destination>{39bb1609-aae8-482a-9026-2b44f37d955a}</destination>
 		</relationship>
@@ -109,6 +116,17 @@
 	</object>
 	<object class="MixerBusFader" id="{e32cdaa0-26de-44e1-b72f-08c1494e4143}" />
 	<object class="MixerBusFader" id="{d6e53013-3752-4102-a69e-7cc312e3188e}" />
+	<object class="TremoloEffect" id="{a0dc0e65-480b-47c1-94d9-cc0b2f6e0423}">
+		<property name="frequency">
+			<value>3.60000014</value>
+		</property>
+		<property name="shape">
+			<value>0.639999986</value>
+		</property>
+		<property name="skew">
+			<value>0.0199999996</value>
+		</property>
+	</object>
 	<object class="RandomizerModulator" id="{39bb1609-aae8-482a-9026-2b44f37d955a}">
 		<property name="nameOfPropertyBeingModulated">
 			<value>pitch</value>

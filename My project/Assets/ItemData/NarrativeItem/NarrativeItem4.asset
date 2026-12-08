@@ -17,5 +17,7 @@ MonoBehaviour:
   icon: {fileID: -1540068819, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 1126697647, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
   itemType: 0
-  Description: 
+  Description: 'Several, silver chips that are typically handed out to members of
+    alcoholics anonymous groups to celebrate the period of time in which they have
+    remained sober for. '
   flavorText: 

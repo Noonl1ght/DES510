@@ -17,5 +17,10 @@ MonoBehaviour:
   icon: {fileID: 40586870, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 199501273, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 1
-  Description: 
+  Description: "A woman sists with hear head hanging down while a young boy cowers
+    in the corner of a dining room. A creature with the body of a man and the head
+    of a bull clutches a broken bottle in its hand. A bright, red bandana is tied
+    around its neck. The text reads: \u2018The woman turned away, as if her ignorance
+    would save the boy from the Beast\u2019s wrath. Yet his small hands held tightly
+    to the softness of her dress, desperate to savor the strange feeling.\u2019"
   flavorText: 
