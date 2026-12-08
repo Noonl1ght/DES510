@@ -11,6 +11,7 @@ public class Inventory : MonoBehaviour
     public static Inventory current;
     public event Action OnInventoryChangedEvent;
 
+
     private void Awake()
     {
         current = this;
