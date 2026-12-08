@@ -22,7 +22,6 @@ public class ItemSlot : MonoBehaviour
 
     public void OnItemPress()
     {
-        Debug.Log(itemObject.name);
         FMODUnity.RuntimeManager.PlayOneShot("event:/UI/MenuSelect");
         InventoryDescription.SetActive(true);
         ItemDescription.GetComponent < TMP_Text >().text = itemObject.Description;
