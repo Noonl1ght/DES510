@@ -5431,7 +5431,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EndingSequenceManager
   screenTransition: {fileID: 884322963}
-  endSceneIndex: 0
+  endSceneIndex: 6
   fadeTime: 1.5
   transitionTime: 3
 --- !u!224 &875994273 stripped
