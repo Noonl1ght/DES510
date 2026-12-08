@@ -91,6 +91,7 @@ public class Movement : MonoBehaviour
             {
                 Time.timeScale = 1;
                 UI_Inventory.SetActive(!UI_Inventory.activeSelf);
+                DescriptionUI.SetActive(false);
                 FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Close");
 
             }
