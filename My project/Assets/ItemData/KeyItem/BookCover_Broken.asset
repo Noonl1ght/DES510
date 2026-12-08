@@ -17,7 +17,8 @@ MonoBehaviour:
   icon: {fileID: 1882339784, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -689405392, guid: 2f2afb9b9632cb549990f0b6235e1e71, type: 3}
   itemType: 1
-  Description: '*Cover of a children''s picture book*\n  ''The Boy and the Beast''\n 
-    It seems there is a small note at the bottom.\n   ''Seek the truth within the
-    missing pages.'' '
+  Description: 'The hardcover of a children''s picture book. The title reads, ''The
+    Boy and the Beast.'' On the cover is a young boy with dair hair and eyes. Behind
+    him, is the figure of a large man with a bull''s head wearing a red bandana around
+    its neck. Text at the bottom reads: ''Seek the truth within the missing pages.''         '
   flavorText: 

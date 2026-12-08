@@ -17,5 +17,12 @@ MonoBehaviour:
   icon: {fileID: -1090258213, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 180261203, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
   itemType: 1
-  Description: 
+  Description: "A man with dark hair lays inside of a bathtub with a half-filled,
+    beer bottle in his hand. Several empty bottles are littered across the tiles.
+    A red cloth appears to be tied around the man's neck.       The text reads: 'The
+    man choked from the tightness around his throat, but try as he might, he could
+    not loosen the phantom grasp of the Beast. An ugly reminder\u2014one that marked
+    him different from the rest, their judgement branded as a collar around his neck.
+    It was easier to stumble into bottle after bottle until his body was as numb
+    as his heart.'"
   flavorText: 

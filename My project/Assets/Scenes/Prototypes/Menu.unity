@@ -697,6 +697,7 @@ GameObject:
   - component: {fileID: 263350622}
   - component: {fileID: 263350626}
   - component: {fileID: 263350625}
+  - component: {fileID: 263350627}
   m_Layer: 5
   m_Name: Setting
   m_TagString: Untagged
@@ -785,6 +786,18 @@ MonoBehaviour:
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 263350627}
+        m_TargetAssemblyTypeName: MenuClick, Assembly-CSharp
+        m_MethodName: PlayClickSFX
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -890,6 +903,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HighlightButton
   highlight: {fileID: 643959561}
   pointer: {fileID: 1373210224}
+--- !u!114 &263350627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 263350620}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76451250a69ca7246ab7ee53c5e05880, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuClick
 --- !u!1 &335374846
 GameObject:
   m_ObjectHideFlags: 0
@@ -942,6 +967,7 @@ GameObject:
   - component: {fileID: 342014692}
   - component: {fileID: 342014694}
   - component: {fileID: 342014693}
+  - component: {fileID: 342014695}
   m_Layer: 5
   m_Name: Quit
   m_TagString: Untagged
@@ -1017,6 +1043,30 @@ MonoBehaviour:
       - m_Target: {fileID: 342014692}
         m_TargetAssemblyTypeName: QuitButton, Assembly-CSharp
         m_MethodName: Quit
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: QuitButton, Assembly-CSharp
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 342014695}
+        m_TargetAssemblyTypeName: MenuClick, Assembly-CSharp
+        m_MethodName: PlayClickSFX
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1135,6 +1185,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HighlightButton
   highlight: {fileID: 1473512201}
   pointer: {fileID: 1410430982}
+--- !u!114 &342014695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 342014687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76451250a69ca7246ab7ee53c5e05880, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuClick
 --- !u!1 &349236087
 GameObject:
   m_ObjectHideFlags: 0
@@ -1225,6 +1287,7 @@ GameObject:
   - component: {fileID: 393506754}
   - component: {fileID: 393506753}
   - component: {fileID: 393506755}
+  - component: {fileID: 393506756}
   m_Layer: 5
   m_Name: NewGame
   m_TagString: Untagged
@@ -1300,6 +1363,18 @@ MonoBehaviour:
       - m_Target: {fileID: 393506755}
         m_TargetAssemblyTypeName: LoadGameScene, Assembly-CSharp
         m_MethodName: LoadScene
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 393506756}
+        m_TargetAssemblyTypeName: MenuClick, Assembly-CSharp
+        m_MethodName: PlayClickSFX
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1419,6 +1494,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LoadGameScene
   sceneIndex: 1
+--- !u!114 &393506756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 393506748}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76451250a69ca7246ab7ee53c5e05880, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuClick
 --- !u!1 &433307262
 GameObject:
   m_ObjectHideFlags: 0
@@ -1506,6 +1593,7 @@ GameObject:
   - component: {fileID: 503117505}
   - component: {fileID: 503117504}
   - component: {fileID: 503117503}
+  - component: {fileID: 503117506}
   m_Layer: 5
   m_Name: Backbutton
   m_TagString: Untagged
@@ -1600,6 +1688,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
+      - m_Target: {fileID: 503117506}
+        m_TargetAssemblyTypeName: MenuClick, Assembly-CSharp
+        m_MethodName: PlayClickSFX
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!114 &503117504
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1638,6 +1738,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 503117501}
   m_CullTransparentMesh: 1
+--- !u!114 &503117506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 503117501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76451250a69ca7246ab7ee53c5e05880, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuClick
 --- !u!1 &555799766
 GameObject:
   m_ObjectHideFlags: 0
@@ -2153,6 +2265,7 @@ GameObject:
   - component: {fileID: 794806986}
   - component: {fileID: 794806985}
   - component: {fileID: 794806984}
+  - component: {fileID: 794806987}
   m_Layer: 5
   m_Name: Backbutton
   m_TagString: Untagged
@@ -2247,6 +2360,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
+      - m_Target: {fileID: 794806987}
+        m_TargetAssemblyTypeName: MenuClick, Assembly-CSharp
+        m_MethodName: PlayClickSFX
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
 --- !u!114 &794806985
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2285,6 +2410,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 794806982}
   m_CullTransparentMesh: 1
+--- !u!114 &794806987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 794806982}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76451250a69ca7246ab7ee53c5e05880, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuClick
 --- !u!1 &802614379
 GameObject:
   m_ObjectHideFlags: 0
@@ -4533,6 +4670,7 @@ GameObject:
   - component: {fileID: 2004362081}
   - component: {fileID: 2004362085}
   - component: {fileID: 2004362084}
+  - component: {fileID: 2004362086}
   m_Layer: 5
   m_Name: About
   m_TagString: Untagged
@@ -4621,6 +4759,18 @@ MonoBehaviour:
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 2004362086}
+        m_TargetAssemblyTypeName: MenuClick, Assembly-CSharp
+        m_MethodName: PlayClickSFX
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -4726,6 +4876,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HighlightButton
   highlight: {fileID: 248975076}
   pointer: {fileID: 433307262}
+--- !u!114 &2004362086
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2004362079}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76451250a69ca7246ab7ee53c5e05880, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MenuClick
 --- !u!1 &2099775843
 GameObject:
   m_ObjectHideFlags: 0

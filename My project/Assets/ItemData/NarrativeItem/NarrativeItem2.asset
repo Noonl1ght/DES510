@@ -17,5 +17,11 @@ MonoBehaviour:
   icon: {fileID: -1097111068, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -1080031988, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 0
-  Description: 
+  Description: "A letter with what appears to be several water stains that distort
+    some of the text. The letter reads: 'My Dearest Son, I don\u2019t know where
+    you are and that breaks my heart. I can\u2019t say I blame you for leaving the
+    way you did but I can\u2019t find it in me to forgive you. Lord knows I\u2019ve
+    prayed for the strength to, it\u2019s just not right. What kind of son leaves
+    his own mother? I hope that one day you\u2019ll find it in your heart to forgive
+    me too. All my love, Ellen Reeves'"
   flavorText: 

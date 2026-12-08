@@ -17,5 +17,15 @@ MonoBehaviour:
   icon: {fileID: 176241651, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -1514179758, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 0
-  Description: 
+  Description: "An old newspaper with a highlighted column containing the obituary
+    of Morgan Reeves. It reads: 'Morgan Reeves' '08/13/1942-06/08/2010 Morgan Reeves,
+    aged 68, passed peacefully in his home on June 8th. Mr Reeves was born August
+    13th to Waylon and Grace Reeves. The Reeves family have been prominent members
+    of the Davenport community as local butchers. Morgan Reeves' business savvy led
+    him to expand his father\u2019s butchery to the highly successful Reeves\u2019
+    Slaughterhouse. Reeves was not only a lauded businessman but a philanthropist
+    whose donations to foundations such as Children First and Education Initiative
+    paved the way to a better life for many children in Davenport. In 1969, he married
+    Ellen Adams. The couple welcomed their son, Heath, August 13th, 1973. The service
+    will be held 12:00pm on June 10th at the Southpark Christian Church.'  "
   flavorText: 

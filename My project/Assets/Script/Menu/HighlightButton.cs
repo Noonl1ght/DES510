@@ -1,4 +1,5 @@
 using UnityEngine;
+using FMODUnity;
 
 public class HighlightButton : MonoBehaviour
 {
@@ -7,6 +8,7 @@ public class HighlightButton : MonoBehaviour
 
     public void ShowHighlight()
     {
+        FMODUnity.RuntimeManager.PlayOneShot("event:/UI/MenuSelect");
         highlight.SetActive(true);
         pointer.SetActive(true);
     }
