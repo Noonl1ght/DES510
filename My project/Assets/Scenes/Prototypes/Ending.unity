@@ -791,7 +791,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Size.x
-      value: 1.0205765
+      value: 1.326889
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Size.y
@@ -799,7 +799,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Offset.x
-      value: 106.43414
+      value: 112.407295
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Offset.y
@@ -811,7 +811,7 @@ PrefabInstance:
       objectReference: {fileID: 1083777140}
     - target: {fileID: 7487145213574013258, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: timeBetweenDialogue
-      value: 3
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -999,7 +999,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Size.x
-      value: 1.6830139
+      value: 1.2454262
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Size.y
@@ -1007,7 +1007,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Offset.x
-      value: 37.12017
+      value: 42.50257
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Offset.y
@@ -1019,7 +1019,7 @@ PrefabInstance:
       objectReference: {fileID: 1576428485}
     - target: {fileID: 7487145213574013258, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: timeBetweenDialogue
-      value: 3
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -3968,7 +3968,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Size.x
-      value: 1.1453629
+      value: 1.1016006
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Size.y
@@ -3976,7 +3976,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Offset.x
-      value: 83.46605
+      value: 89.57048
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Offset.y
@@ -3988,7 +3988,7 @@ PrefabInstance:
       objectReference: {fileID: 1336298787}
     - target: {fileID: 7487145213574013258, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: timeBetweenDialogue
-      value: 3
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -6466,7 +6466,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Size.x
-      value: 0.9126549
+      value: 0.8688946
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Size.y
@@ -6474,7 +6474,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Offset.x
-      value: 18.489317
+      value: 20.04277
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Offset.y
@@ -6486,7 +6486,7 @@ PrefabInstance:
       objectReference: {fileID: 2055182236}
     - target: {fileID: 7487145213574013258, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: timeBetweenDialogue
-      value: 3
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -9542,7 +9542,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Size.x
-      value: 1.4882812
+      value: 1.3132629
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Size.y
@@ -9550,7 +9550,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Offset.x
-      value: 60.375954
+      value: 65.933395
       objectReference: {fileID: 0}
     - target: {fileID: 5420810872871623181, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Offset.y
@@ -9562,7 +9562,7 @@ PrefabInstance:
       objectReference: {fileID: 2143571565}
     - target: {fileID: 7487145213574013258, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: timeBetweenDialogue
-      value: 3
+      value: 5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -9611,7 +9611,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7090355223842490515, guid: 3467e08599c1ebd4cb3e5ba14b77971f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.13786316
+      value: -0.13975906
       objectReference: {fileID: 0}
     - target: {fileID: 7090355223842490515, guid: 3467e08599c1ebd4cb3e5ba14b77971f, type: 3}
       propertyPath: m_LocalPosition.y
@@ -20982,7 +20982,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7487145213574013258, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: timeBetweenDialogue
-      value: 3
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8153933076831405155, guid: 3984472474c3866459a90c882a7295b9, type: 3}
       propertyPath: m_Enabled

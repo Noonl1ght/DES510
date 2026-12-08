@@ -12,6 +12,11 @@ public class TransitionArea : MonoBehaviour
     [SerializeField] int sceneIndex;
     [SerializeField] float sceneTransitionTime = 1.5f;
 
+    private void Awake()
+    {
+        screenTransition = FindAnyObjectByType<ScreenTransition>();
+    }
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Player"))
