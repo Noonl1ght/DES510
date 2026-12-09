@@ -1,13 +1,6 @@
-using System;
-using System.IO;
-using Unity.Collections.LowLevel.Unsafe;
-using Unity.VisualScripting;
+
 using UnityEngine;
 using UnityEngine.InputSystem;
-using TMPro;
-using UnityEngine.UIElements;
-using FMODUnity;
-using UnityEditor.Rendering;
 
 public class Movement : MonoBehaviour
 {

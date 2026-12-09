@@ -1,8 +1,4 @@
-using FMODUnity;
-using NUnit.Framework;
-using System.Collections.Generic;
-using TMPro;
-using UnityEditorInternal.Profiling.Memory.Experimental;
+
 using UnityEngine;
 
 public class UIManager : MonoBehaviour

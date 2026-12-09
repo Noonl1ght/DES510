@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c860c0e37178e0949b50d9b4d1574584, type: 3}
   m_Name: Question mark
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
-  id: 
-  itemName: 
+  id: Unknown
+  itemName: Unknown
   icon: {fileID: -25459924, guid: f641573dd1c3b4e4f8066a1ae99656cf, type: 3}
   fullImage: {fileID: -25459924, guid: f641573dd1c3b4e4f8066a1ae99656cf, type: 3}
   itemType: 1

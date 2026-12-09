@@ -4,10 +4,12 @@ public class InventoryPanelController : MonoBehaviour
 {
     [SerializeField] Animator animator;
     [SerializeField] InventoryState currentState = InventoryState.Storybook;
+    [SerializeField] GameObject itemName;
 
     private void OnEnable()
     {
         currentState = InventoryState.Storybook;
+        itemName.SetActive(false);
     }
     public void SwitchInventoryPanel(InventoryState newState)
     {

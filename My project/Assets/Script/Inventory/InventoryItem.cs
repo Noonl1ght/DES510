@@ -1,6 +1,3 @@
-using System;
-using UnityEditor.Rendering;
-using UnityEngine;
 
 [System.Serializable]
 public class InventoryItem
