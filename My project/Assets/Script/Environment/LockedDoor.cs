@@ -1,6 +1,7 @@
+using FMODUnity;
 using System.Collections;
 using UnityEngine;
-using FMODUnity;
+using UnityEngine.Playables;
 
 public class LockedDoor : MonoBehaviour,IInteractable
 {
@@ -96,6 +97,9 @@ public class LockedDoor : MonoBehaviour,IInteractable
     private void ShowUnlockedDialogue()
     {
         playerMovement.DialogueScript.ShowDialogue(UnlockedDialogueObject);
+
+        ItemNotification itemNotification = FindAnyObjectByType<ItemNotification>();
+        itemNotification.CallNotification(newItem.itemName, false);
     }
 
     IEnumerator PlayDisappearAnimation()
