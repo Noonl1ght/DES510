@@ -12,6 +12,8 @@ public class ItemSlot : MonoBehaviour
     [SerializeField] private GameObject ItemDescription;
     [SerializeField] private GameObject ItemImage;
 
+    [SerializeField] private GameObject ItemNameObject;
+
     public void Set(InventoryItem item)
     {
         itemObject = item.data;
@@ -28,5 +30,17 @@ public class ItemSlot : MonoBehaviour
         ItemImage.GetComponent<Image>().SetNativeSize();
     }
 
+    public void OnPointerEnter()
+    {
+        ItemNameObject.SetActive(true);
+        ItemNameObject.GetComponent<TMP_Text>().text = itemObject.itemName;
+    }
+
+    public void OnPointerExit()
+    {
+        ItemNameObject.SetActive(false);
+        ItemNameObject.GetComponent<TMP_Text>().text = "";
+
+    }
 
 }
