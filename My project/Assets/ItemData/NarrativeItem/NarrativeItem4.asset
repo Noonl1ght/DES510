@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: NarrativeItem4
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: NarrativeItem4
-  itemName: NarrativeItem4
+  itemName: AA chips
   icon: {fileID: -1540068819, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 1126697647, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
   itemType: 0
-  Description: 'AA chips - several one-to-two month sobriety chips \n\n\nSilver chips
-    that are typically handed out to members of alcoholics anonymous groups to celebrate
-    the period of time in which they have remained sober for. '
+  Description: 'Several one-to-two month sobriety chips \n\n\nSilver chips that are
+    typically handed out to members of alcoholics anonymous groups to celebrate the
+    period of time in which they have remained sober for. '
   flavorText: 

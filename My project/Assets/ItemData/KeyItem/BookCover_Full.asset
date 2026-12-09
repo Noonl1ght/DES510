@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: BookCover_Full
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: BookCover_Full
-  itemName: BookCover_Full
+  itemName: "\u201CThe Boy and the Beast\u201D"
   icon: {fileID: 1309652746, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -140845947, guid: 2f2afb9b9632cb549990f0b6235e1e71, type: 3}
   itemType: 1

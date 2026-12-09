@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: NarrativeItem7
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: NarrativeItem7
-  itemName: NarrativeItem7
+  itemName: Letter from Morgan Reeves
   icon: {fileID: 135493447, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -1802074255, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
   itemType: 0

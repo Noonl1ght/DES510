@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: DriverLicense
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: DriverLicense
-  itemName: DriverLicense
+  itemName: Driver License
   icon: {fileID: 1115937571, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 613464281, guid: 2f2afb9b9632cb549990f0b6235e1e71, type: 3}
   itemType: 0

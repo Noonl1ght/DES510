@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: NarrativeItem7_Muddled
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: NarrativeItem7_Muddled
-  itemName: NarrativeItem7_Muddled
+  itemName: Unknown Letter
   icon: {fileID: -1097111068, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -1097111068, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   itemType: 0

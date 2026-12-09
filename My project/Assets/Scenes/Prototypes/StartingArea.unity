@@ -52477,6 +52477,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemWorld
   referenceItem: {fileID: 11400000, guid: 2fcd2158d3ecad84bb276180123c1b12, type: 2}
+  overrideWaitForDialogue: 0
 --- !u!1001 &1573823596
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -56173,7 +56174,7 @@ PrefabInstance:
     - target: {fileID: 4893911795987935091, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: DB
       value: 
-      objectReference: {fileID: 97215482}
+      objectReference: {fileID: 235898263}
     - target: {fileID: 4893911795987935091, guid: ed48fc9dbc7dfcb4f94d710988ebad35, type: 3}
       propertyPath: Inventory
       value: 

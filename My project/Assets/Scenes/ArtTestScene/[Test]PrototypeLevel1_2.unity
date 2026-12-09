@@ -6315,6 +6315,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemWorld
   referenceItem: {fileID: 11400000, guid: 0f675a82fe891da448714756fc7a1cc8, type: 2}
+  overrideWaitForDialogue: 0
 --- !u!1001 &363318083
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -31641,6 +31642,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemWorld
   referenceItem: {fileID: 11400000, guid: e97ac1c1bb795c047b5840eac9764801, type: 2}
+  overrideWaitForDialogue: 0
 --- !u!1001 &850310776
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -33496,6 +33498,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemWorld
   referenceItem: {fileID: 11400000, guid: 3efbc982a7575cc46a659ba01b02237f, type: 2}
+  overrideWaitForDialogue: 0
 --- !u!1001 &947308268
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -54882,7 +54885,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &1403865304
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54890,7 +54893,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1403865303}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 62cd087fdd3177148ad9756326fba912, type: 3}
   m_Name: 
@@ -59587,6 +59590,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemWorld
   referenceItem: {fileID: 11400000, guid: 58809a4fc1b375845b15d76bddda6deb, type: 2}
+  overrideWaitForDialogue: 0
 --- !u!4 &1512645870 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1958048266936419007, guid: 54b380bd3134c554584ae0879b5d13be, type: 3}
@@ -61711,13 +61715,17 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3927439523376629642, guid: 2b09b6855e840974097255abd34cdd5a, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4294967295
+      objectReference: {fileID: 0}
     - target: {fileID: 5587807703769609221, guid: 2b09b6855e840974097255abd34cdd5a, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6399657145898069703, guid: 2b09b6855e840974097255abd34cdd5a, type: 3}
       propertyPath: cooldown
-      value: 0
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -66600,7 +66608,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemDestruction
   itemWorld: {fileID: 1879835028}
-  dialogueObject: {fileID: 11400000, guid: 1b3717d1264c89d45b7121182e43a849, type: 2}
+  dialogueObject: {fileID: 11400000, guid: d035e5d004291c041977032ff7a00b45, type: 2}
   buttonText: {fileID: 1741432410}
 --- !u!58 &1879835021
 CircleCollider2D:
@@ -66754,6 +66762,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemWorld
   referenceItem: {fileID: 11400000, guid: dd9e545d9c9aafd498185e74eae85bde, type: 2}
+  overrideWaitForDialogue: 1
 --- !u!1001 &1882235082
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -70461,6 +70470,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemWorld
   referenceItem: {fileID: 11400000, guid: 32407bddbfea18c49a51b5f3bfdf1ff5, type: 2}
+  overrideWaitForDialogue: 0
 --- !u!1001 &2082041008
 PrefabInstance:
   m_ObjectHideFlags: 0

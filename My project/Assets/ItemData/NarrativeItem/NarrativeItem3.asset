@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: NarrativeItem3
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: NarrativeItem3
-  itemName: NarrativeItem3
+  itemName: Bottle of pills
   icon: {fileID: -363200260, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 939088238, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 0

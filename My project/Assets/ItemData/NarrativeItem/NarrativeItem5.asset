@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: NarrativeItem5
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: NarrativeItem5
-  itemName: NarrativeItem5
+  itemName: Final Will and Testament
   icon: {fileID: -1268476021, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 125978562, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 0

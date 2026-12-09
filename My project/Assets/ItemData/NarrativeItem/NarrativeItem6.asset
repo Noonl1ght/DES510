@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: NarrativeItem6
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: NarrativeItem6
-  itemName: NarrativeItem6
+  itemName: Obituary for Morgan Reeves
   icon: {fileID: 176241651, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -1514179758, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 0
