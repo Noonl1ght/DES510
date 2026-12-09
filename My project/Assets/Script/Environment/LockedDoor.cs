@@ -17,6 +17,8 @@ public class LockedDoor : MonoBehaviour,IInteractable
 
     bool hasKey = false;
     Movement playerMovement;
+    public ItemObject referenceItem;
+    public ItemObject newItem;
 
     private void OnEnable()
     {
@@ -81,6 +83,8 @@ public class LockedDoor : MonoBehaviour,IInteractable
         if(dialogueObject == hasKeyDialogueObject)
         {
             buttonText.SetActive(false);
+            Inventory.current.Remove(referenceItem);
+            Inventory.current.AddItem(newItem);
             StartCoroutine(PlayDisappearAnimation());
         }
         if(dialogueObject == UnlockedDialogueObject)

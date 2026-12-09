@@ -30,7 +30,6 @@ public class InteractionSound : MonoBehaviour
 
             if (DB.activeSelf && IsPlayerTouchingItem())///replace with interacting sign
             {
-                Debug.Log("Now playing interaction sound");
                 InteractSound.Play();
                 Soundtrack.Play();
                 HasPlayed = true;

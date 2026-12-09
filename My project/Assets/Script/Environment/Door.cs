@@ -23,7 +23,6 @@ public class Door : MonoBehaviour, IInteractable
     
     bool HasPlayed;
     private InputAction _IAPickup;
-
     //private bool InRange;
 
     void Awake()
