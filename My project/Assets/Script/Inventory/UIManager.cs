@@ -14,13 +14,11 @@ public class UIManager : MonoBehaviour
     {
         if (dialogueData.spritePrefab == null)
         {
-            Debug.Log("do nothing return");
             return;
         }
 
         if (currentSpritePrefab != null)
         {
-            Debug.Log("sprite destroy");
             Destroy(currentSpritePrefab);
             currentSpritePrefab = null;
         }
