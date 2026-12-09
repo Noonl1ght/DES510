@@ -33,5 +33,6 @@ public class InventoryPanelController : MonoBehaviour
 public enum InventoryState
 {
     Storybook,
-    Inventory
+    Inventory,
+    ItemDescription,
 }

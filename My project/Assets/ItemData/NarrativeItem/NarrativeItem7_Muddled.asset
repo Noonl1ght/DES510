@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c860c0e37178e0949b50d9b4d1574584, type: 3}
+  m_Name: NarrativeItem7_Muddled
+  m_EditorClassIdentifier: Assembly-CSharp::ItemObject
+  id: NarrativeItem7_Muddled
+  itemName: NarrativeItem7_Muddled
+  icon: {fileID: -1097111068, guid: dd826573b80daca43b42bc9bed952500, type: 3}
+  fullImage: {fileID: -1097111068, guid: dd826573b80daca43b42bc9bed952500, type: 3}
+  itemType: 0
+  Description: "A letter that has most of its contents scribbled over. \\n\\n\\n'Heath. 
+    \u2014night you walked out the door.  \u2014don't think mine was either.  \u2014nothing
+    like me. Mo \u2014' "
+  flavorText: 

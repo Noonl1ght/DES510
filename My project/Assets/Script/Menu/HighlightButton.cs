@@ -9,13 +9,25 @@ public class HighlightButton : MonoBehaviour
     public void ShowHighlight()
     {
         FMODUnity.RuntimeManager.PlayOneShot("event:/UI/MenuSelect");
-        highlight.SetActive(true);
-        pointer.SetActive(true);
+        if(highlight != null)
+        {
+            highlight.SetActive(true);
+        }
+        if(pointer != null)
+        {
+            pointer.SetActive(true);
+        }
     }
 
     public void DisableHighlight()
     {
-        highlight.SetActive(false);
-        pointer.SetActive(false);
+        if (highlight != null)
+        {
+            highlight.SetActive(false);
+        }
+        if (pointer != null)
+        {
+            pointer.SetActive(false);
+        }
     }
 }

@@ -18,9 +18,9 @@ MonoBehaviour:
   fullImage: {fileID: -1415130665, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 1
   Description: "The page shows a young man with a large backpack heading into a starless
-    night. A red bandana is tied around its strap. The text reads: \u2018Those in
-    town called the Beast a \u2018man\u2019 and the boy knew he would find no courage
-    but his own to face it. But its teeth were too sharp, its claws as long as knives
-    and its voice as savage as a scream. What was he to do but steal away into the
-    dark and leave it all behind.\u2019 "
+    night. A red bandana is tied around its strap.\\n\\n\\n\u2018Those in town called
+    the Beast a \u2018man\u2019 and the boy knew he would find no courage but his
+    own to face it. But its teeth were too sharp, its claws as long as knives and
+    its voice as savage as a scream. What was he to do but steal away into the dark
+    and leave it all behind.\u2019 "
   flavorText: 

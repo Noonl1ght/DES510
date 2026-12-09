@@ -18,7 +18,7 @@ MonoBehaviour:
   fullImage: {fileID: -1514179758, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 0
   Description: "An old newspaper with a highlighted column containing the obituary
-    of Morgan Reeves. It reads: 'Morgan Reeves' '08/13/1942-06/08/2010 Morgan Reeves,
+    of Morgan Reeves.\\n\\n'Morgan Reeves' '08/13/1942-06/08/2010 Morgan Reeves,
     aged 68, passed peacefully in his home on June 8th. Mr Reeves was born August
     13th to Waylon and Grace Reeves. The Reeves family have been prominent members
     of the Davenport community as local butchers. Morgan Reeves' business savvy led
