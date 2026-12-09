@@ -514,10 +514,10 @@ TextureImporter:
       name: InventoryMenu_17
       rect:
         serializedVersion: 2
-        x: 211
-        y: 258
-        width: 47
-        height: 47
+        x: 300
+        y: 243
+        width: 463
+        height: 74
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -528,6 +528,94 @@ TextureImporter:
       bones: []
       spriteID: c29f533b58c26644299c62d8008b6d8b
       internalID: -2105725301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_12
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 700
+        width: 471
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25b4943513f90b54b8efc9f8bc26fc40
+      internalID: -39431905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_14
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 700
+        width: 472
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a62a4e58fefb1e4eb4a4e1805ccec79
+      internalID: -292281370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_18
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 132
+        width: 481
+        height: 75
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62a7bd9d5120cef4ca66115508987b3d
+      internalID: 1591489911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_19
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 15
+        width: 604
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9389e7a235177b94a93f87516b03192f
+      internalID: -1966899614
       vertices: []
       indices: 
       edges: []
@@ -546,7 +634,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":2,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       InventoryMenu_0: 970800258
       InventoryMenu_1: 610801451
@@ -558,6 +646,8 @@ TextureImporter:
       InventoryMenu_15: 1191199967
       InventoryMenu_16: 1009428624
       InventoryMenu_17: -2105725301
+      InventoryMenu_18: 1591489911
+      InventoryMenu_19: -1966899614
       InventoryMenu_2: -1857675991
       InventoryMenu_3: 1519136455
       InventoryMenu_4: 1949346562
