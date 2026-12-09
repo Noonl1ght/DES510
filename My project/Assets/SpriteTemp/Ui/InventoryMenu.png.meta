@@ -298,8 +298,8 @@ TextureImporter:
         y: 812
         width: 481
         height: 75
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.4992827, y: 0.38039225}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -467,28 +467,6 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: InventoryMenu_13
-      rect:
-        serializedVersion: 2
-        x: 13
-        y: 417
-        width: 632
-        height: 83
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: f5e5760716414e542bc2d84f21754252
-      internalID: -1403486262
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: InventoryMenu_16
       rect:
         serializedVersion: 2
@@ -562,8 +540,8 @@ TextureImporter:
         y: 700
         width: 472
         height: 75
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.50832564, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -584,8 +562,8 @@ TextureImporter:
         y: 132
         width: 481
         height: 75
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 9
+      pivot: {x: 0.47788432, y: 0.46639892}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -620,6 +598,72 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_15
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 375
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c48ba8a4ee8ccf4b90d4b5f7b8a4218
+      internalID: 1191199967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_20
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 376
+        width: 116
+        height: 114
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a58d45d3ba97774a91f3a5c4f6ecb6e
+      internalID: 1185296272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_21
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 258
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd9fb17f7876843419ac825fc15589df
+      internalID: 1339074125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -649,6 +693,8 @@ TextureImporter:
       InventoryMenu_18: 1591489911
       InventoryMenu_19: -1966899614
       InventoryMenu_2: -1857675991
+      InventoryMenu_20: 1185296272
+      InventoryMenu_21: 1339074125
       InventoryMenu_3: 1519136455
       InventoryMenu_4: 1949346562
       InventoryMenu_5: 35638860

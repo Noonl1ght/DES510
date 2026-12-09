@@ -8,12 +8,9 @@ public class ItemSlot : MonoBehaviour
 {
     [SerializeField] private Image m_icon;
     public ItemObject itemObject;
-    [SerializeField] private GameObject InventoryDescription;
-    [SerializeField] private GameObject ItemDescription;
-    [SerializeField] private GameObject ItemImage;
+    [SerializeField] private GameObject ItemHoverName;
 
-    [SerializeField] private GameObject ItemNameObject;
-
+    [SerializeField] InventoryPanelController inventoryPanelController;
     public void Set(InventoryItem item)
     {
         itemObject = item.data;
@@ -24,22 +21,19 @@ public class ItemSlot : MonoBehaviour
     public void OnItemPress()
     {
         FMODUnity.RuntimeManager.PlayOneShot("event:/UI/MenuSelect");
-        InventoryDescription.SetActive(true);
-        ItemDescription.GetComponent < TMP_Text >().text = itemObject.Description;
-        ItemImage.GetComponent<Image>().sprite = itemObject.fullImage;
-        ItemImage.GetComponent<Image>().SetNativeSize();
+        inventoryPanelController.ShowItemDescription(itemObject);
     }
 
     public void OnPointerEnter()
     {
-        ItemNameObject.SetActive(true);
-        ItemNameObject.GetComponent<TMP_Text>().text = itemObject.itemName;
+        ItemHoverName.SetActive(true);
+        ItemHoverName.GetComponent<TMP_Text>().text = itemObject.itemName;
     }
 
     public void OnPointerExit()
     {
-        ItemNameObject.SetActive(false);
-        ItemNameObject.GetComponent<TMP_Text>().text = "";
+        ItemHoverName.SetActive(false);
+        ItemHoverName.GetComponent<TMP_Text>().text = "";
 
     }
 

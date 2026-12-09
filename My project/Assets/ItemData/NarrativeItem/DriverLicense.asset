@@ -13,9 +13,10 @@ MonoBehaviour:
   m_Name: DriverLicense
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: DriverLicense
-  itemName: DriverLicense
+  itemName: Driver License
   icon: {fileID: 1115937571, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 613464281, guid: 2f2afb9b9632cb549990f0b6235e1e71, type: 3}
   itemType: 0
-  Description: 
+  Description: "A driver license. \\n\\n\u2018Kentucky \\nReeves, Heath \\n374 N
+    Walnut Dr, KY 37809 \\nDOB: 08/13/1973  \\nISS: 03/22/2010 "
   flavorText: 

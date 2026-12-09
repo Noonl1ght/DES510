@@ -17,10 +17,10 @@ MonoBehaviour:
   icon: {fileID: 115656461, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -129856915, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 1
-  Description: 
-  flavorText: "A boy stands in a slaughterhouse with rows of skinned carcasses hanging
+  Description: "A boy stands in a slaughterhouse with rows of skinned carcasses hanging
     from hooks on the ceiling. He stares at a butchered copy of himself hanging from
-    one of the hooks. The text reads: \u2018It became easier with time. The boy knew
-    he had no choice. As he grew older, he came to understand that the Beast saw
-    him no different than the creatures sent to slaughter. Soon he could no longer
-    tell the difference between himself and the animals as well.\u2019  "
+    one of the hooks. \\n\\n\u2018It became easier with time. The boy knew he had
+    no choice. As he grew older, he came to understand that the Beast saw him no
+    different than the creatures sent to slaughter. Soon he could no longer tell
+    the difference between himself and the animals as well.\u2019 "
+  flavorText: 
