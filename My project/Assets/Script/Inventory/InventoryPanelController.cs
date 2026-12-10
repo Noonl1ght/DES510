@@ -6,7 +6,7 @@ using UnityEngine.UI;
 public class InventoryPanelController : MonoBehaviour
 {
     [SerializeField] Animator animator;
-    [SerializeField] InventoryState currentState = InventoryState.Storybook;
+    public InventoryState currentState = InventoryState.Storybook;
     InventoryState previousState;
     [SerializeField]Movement playerMovement;
 
