@@ -391,10 +391,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639322606492436448
+  lastModified: 639325076881240204
   FileSizes:
   - Name: Desktop
-    Value: 8170112
+    Value: 8178144
   Exists: 1
 --- !u!114 &-5606723473088345188
 MonoBehaviour:
@@ -699,10 +699,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639322606492471769
+  lastModified: 639325076881315442
   FileSizes:
   - Name: Desktop
-    Value: 3764
+    Value: 3862
   Exists: 1
 --- !u!114 &-2228166804850487513
 MonoBehaviour:
@@ -962,6 +962,8 @@ MonoBehaviour:
   - {fileID: 7411912521412866871}
   - {fileID: 1113817930591611236}
   - {fileID: 4185480147437750980}
+  - {fileID: 5800510821383545687}
+  - {fileID: 7972337233409553301}
   EditorParameters:
   - {fileID: 507849394409745411}
   - {fileID: 4089020948863804457}
@@ -972,7 +974,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639322606492471769
+  cacheTime: 639325076881315442
   SerializableEventsDict:
   - key: event:/NO_Emitter
     index: 0
@@ -1503,6 +1505,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 349
+--- !u!114 &4164797179398161561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Ambience2DMagnet/OnAndOff
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: OnAndOff
+  StudioPath: 
+  Min: 0
+  Max: 2
+  Default: 0
+  ID:
+    data1: 1778560078
+    data2: 1000328780
+  Type: 2
+  IsGlobal: 0
+  Labels:
+  - One
+  - Two
+  - Three
+  Exists: 1
 --- !u!114 &4185480147437750980
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1635,6 +1664,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &5800510821383545687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/InvHover
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/UI/InvHover
+  Guid:
+    Data1: -1685593545
+    Data2: 1143560027
+    Data3: -186773344
+    Data4: 1774447280
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 691
 --- !u!114 &6033367783303661668
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1824,6 +1880,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &7972337233409553301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ambience2DMagnet
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Ambience2DMagnet
+  Guid:
+    Data1: 1842317012
+    Data2: 1322998009
+    Data3: -62684502
+    Data4: 1836487137
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 4164797179398161561}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 50000
 --- !u!114 &8584874433451827783
 MonoBehaviour:
   m_ObjectHideFlags: 0

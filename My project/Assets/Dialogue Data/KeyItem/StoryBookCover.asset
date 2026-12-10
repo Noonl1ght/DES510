@@ -19,7 +19,7 @@ MonoBehaviour:
   - dialogue: "'The Boy and the Beast'\n "
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: ' It seems there is a small note at the bottom. '
+  - dialogue: '*It seems there is a small note at the bottom.* '
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: ' ''The answers you seek lie within the story.'' '
@@ -28,6 +28,3 @@ MonoBehaviour:
   - dialogue: '*Opening the book, the pages appear to have been torn out* '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  id: 
-  icon: {fileID: 0}
-  prefab: {fileID: 0}

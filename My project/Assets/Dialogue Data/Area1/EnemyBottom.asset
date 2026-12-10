@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: EnemyBottom
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   data:
-  - dialogue: What is that?
+  - dialogue: Is that blood?
     spritePrefab: {fileID: 0}
     spriteAction: 0
