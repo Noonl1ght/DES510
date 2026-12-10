@@ -32,7 +32,7 @@ public class Movement : MonoBehaviour
     [SerializeField] float movSpeed;
     [SerializeField] Direction startingDirection = Direction.Down;
     Vector2 velocity = Vector2.zero;
-    
+    InventoryPanelController panelController;
 
     private void Awake()
     {
@@ -55,6 +55,7 @@ public class Movement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         dialogueScript = FindAnyObjectByType<DialogueScript>();
+
         //animator.SetFloat("velocityY", -5);
 
         //Input system actions.
@@ -85,13 +86,13 @@ public class Movement : MonoBehaviour
 
     public void OpenInventory()
     {
-        if (Time.timeScale == 1 && DB.activeSelf == false && PauseMenu.activeSelf == false)
+        if (Time.timeScale == 1 && DB.activeSelf == false && PauseMenu.activeSelf == false)//During normal gameplay doesn not open inventory on top of pause
         {
             Time.timeScale = 0;
             UI_Inventory.SetActive(!UI_Inventory.activeSelf);
             FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Open");
         }
-        else if (Time.timeScale == 0 && PauseMenu.activeSelf == false)
+        else if (Time.timeScale == 0 && PauseMenu.activeSelf == false)// Close inventory checks for if pause menu is open on top of inventory
         {
             Time.timeScale = 1;
             UI_Inventory.SetActive(!UI_Inventory.activeSelf);
@@ -101,24 +102,30 @@ public class Movement : MonoBehaviour
     }
     private void OpenPauseMenu()
     {
-        
-
-        if (Time.timeScale == 1)
+        if (Time.timeScale == 1)// In normal gameplay mode
         {
             Time.timeScale = 0;
             PauseMenu.SetActive(!PauseMenu.activeSelf);
         }
-        else if (Time.timeScale == 0 && UI_Inventory.activeSelf == false)
+        else if (Time.timeScale == 0 && UI_Inventory.activeSelf == false)// If volume control window is open
         {
             Time.timeScale = 1;
             SettingsMenu.SetActive(false);
             PauseMenu.SetActive(!PauseMenu.activeSelf);
         }
-        else if (Time.timeScale == 0 && UI_Inventory.activeSelf == true)
+        else if (Time.timeScale == 0 && UI_Inventory.activeSelf == true)// when invenotry is open
         {
-            Time.timeScale = 0;
-            SettingsMenu.SetActive(false);
-            PauseMenu.SetActive(!PauseMenu.activeSelf);
+            panelController = FindAnyObjectByType<InventoryPanelController>();
+            if (panelController.currentState == InventoryState.ItemDescription)
+            {
+                panelController.BackButton();
+                return;
+            }
+
+            Time.timeScale = 1;
+            UI_Inventory.SetActive(!UI_Inventory.activeSelf);
+            DescriptionUI.SetActive(false);
+            FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Close");
         }
       
     }

@@ -54885,7 +54885,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &1403865304
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -54893,7 +54893,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1403865303}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 62cd087fdd3177148ad9756326fba912, type: 3}
   m_Name: 
@@ -54913,7 +54913,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 32407bddbfea18c49a51b5f3bfdf1ff5, type: 2}
   - {fileID: 11400000, guid: b7e82ab657700d244a1680232c132f2a, type: 2}
   - {fileID: 11400000, guid: faed57da95e30eb45a0b6cd2362c0436, type: 2}
-  - {fileID: 11400000, guid: 2fb69b37901ca1347b4ab4a241a08a65, type: 2}
+  - {fileID: 11400000, guid: 58c6f453ad54b0143a4ca5f5cbb9f98d, type: 2}
 --- !u!4 &1403865305
 Transform:
   m_ObjectHideFlags: 0
@@ -61706,6 +61706,10 @@ PrefabInstance:
     - target: {fileID: 1518046282487576005, guid: 2b09b6855e840974097255abd34cdd5a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2104722431085712585, guid: 2b09b6855e840974097255abd34cdd5a, type: 3}
+      propertyPath: m_UpdateMode
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 2227491850590901371, guid: 2b09b6855e840974097255abd34cdd5a, type: 3}
       propertyPath: m_Name

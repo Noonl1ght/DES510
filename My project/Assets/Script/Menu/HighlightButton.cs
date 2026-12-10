@@ -6,6 +6,10 @@ public class HighlightButton : MonoBehaviour
     [SerializeField] GameObject highlight;
     [SerializeField] GameObject pointer;
 
+    private void OnEnable()
+    {
+        DisableHighlight();
+    }
     public void ShowHighlight()
     {
         FMODUnity.RuntimeManager.PlayOneShot("event:/UI/MenuSelect");
