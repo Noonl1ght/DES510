@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using FMODUnity;
 
 public class BackButton : MonoBehaviour
 {
@@ -15,7 +16,7 @@ public class BackButton : MonoBehaviour
     public void OnItemPress()
     {
         itemDescription.text = "";
-        FMODUnity.RuntimeManager.PlayOneShot("event:/ItemSelect");
+        FMODUnity.RuntimeManager.PlayOneShot("event:/UI/menuClick");
         inventoryPanelController.BackButton();
     }
 }
