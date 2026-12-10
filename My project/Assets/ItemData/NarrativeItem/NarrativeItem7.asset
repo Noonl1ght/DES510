@@ -13,14 +13,14 @@ MonoBehaviour:
   m_Name: NarrativeItem7
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: NarrativeItem7
-  itemName: Letter from Morgan Reeves
+  itemName: Letter to Heath
   icon: {fileID: 135493447, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -1802074255, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
   itemType: 0
-  Description: "A letter from Morgan Reeves to Heath Reeves. \\n\\nHeath, \\n   
-    They said you were supposed to be a gift to me but you took the one thing I truly
-    loved the most in this world that night you walked out the door. Your mama didn\u2019t
-    last too long after that, her heart was never the same. I don\u2019t think mine
-    was either. They say dying changes a man but I think it's the regret that does
-    all the changing. I pray you ended up nothing like me.\\n\\t\\t\\tMorgan Reeves"
+  Description: "A letter from Mo- to Heath. \\n\\nHeath, \\n    They said you were
+    supposed to be a gift to me but you took the one thing I truly loved the most
+    in this world that night you walked out the door. Your mama didn\u2019t last
+    too long after that, her heart was never the same. I don\u2019t think mine was
+    either. They say dying changes a man but I think it's the regret that does all
+    the changing. I pray you ended up nothing like me.\\n\\t\\t\\tMorgan Reeves"
   flavorText: 

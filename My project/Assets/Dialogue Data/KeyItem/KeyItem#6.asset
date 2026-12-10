@@ -16,15 +16,15 @@ MonoBehaviour:
   - dialogue: '*A page from a picture book* '
     spritePrefab: {fileID: 1845878885661585848, guid: 51bfda3be062c2d42b8f5032441e4b0a, type: 3}
     spriteAction: 0
-  - dialogue: '''It became easier with time. The boy knew he had no choice.'
+  - dialogue: '''It became easier with time. The boy knew he had no choice.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: 'As he grew older, he came to understand that the Beast saw him no
-      different than the creatures sent to slaughter. '
+  - dialogue: '''As he grew older, he came to understand that the Beast saw him no
+      different than the creatures sent to slaughter.'' '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: 'Soon, he could no longer tell the difference between himself and the
-      animals as well.'' '
+  - dialogue: '''Soon, he could no longer tell the difference between himself and
+      the animals as well.'' '
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: I lost myself.
@@ -33,9 +33,9 @@ MonoBehaviour:
   - dialogue: '*Picking up the page has drawn the creatures attention*'
     spritePrefab: {fileID: 0}
     spriteAction: 0
+  - dialogue: Shit!
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
   - dialogue: I have to run!
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  id: 
-  icon: {fileID: 0}
-  prefab: {fileID: 0}

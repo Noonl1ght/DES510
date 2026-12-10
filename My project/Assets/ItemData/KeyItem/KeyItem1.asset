@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: KeyItem1
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: KeyItem1
-  itemName: KeyItem1
+  itemName: '"A Man Drowned"'
   icon: {fileID: -1090258213, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 180261203, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
   itemType: 1

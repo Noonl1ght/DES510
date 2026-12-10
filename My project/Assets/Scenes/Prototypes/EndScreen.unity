@@ -336,9 +336,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'END SCREEN AND STUFF HERE
-
-    Yeeting you to menu in 3 sec'
+  m_text: Thank you for playing.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2d2bec277622b0e4693f053c39354a48, type: 2}
   m_sharedMaterial: {fileID: 7980854721743514530, guid: 2d2bec277622b0e4693f053c39354a48, type: 2}

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: KeyItem6
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: KeyItem6
-  itemName: KeyItem6
+  itemName: '"Reflection"'
   icon: {fileID: 115656461, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -129856915, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 1

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: KeyItem3
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: KeyItem3
-  itemName: KeyItem3
+  itemName: '"Greener Pastures"'
   icon: {fileID: -887453109, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -1415130665, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 1

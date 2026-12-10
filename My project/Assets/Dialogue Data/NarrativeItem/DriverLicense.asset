@@ -16,19 +16,16 @@ MonoBehaviour:
   - dialogue: '*A driver license*'
     spritePrefab: {fileID: 1965744156472289383, guid: 3ff1c288212f1a445b7bd00174848e4b, type: 3}
     spriteAction: 0
-  - dialogue: 'Kentucky
+  - dialogue: '''Kentucky
 
       Reeves, Heath
 
-      374 N Walnut Dr, KY 37809'
+      374 N Walnut Dr, KY 37809'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: "DOB: 08/13/1973 \r\nISS: 03/22/2010"
+  - dialogue: "'DOB: 08/13/1973 \r\nISS: 03/22/2010'"
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: 'Heath. Maybe he''s inside. '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  id: 
-  icon: {fileID: 0}
-  prefab: {fileID: 0}

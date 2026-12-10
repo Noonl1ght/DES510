@@ -16,12 +16,12 @@ MonoBehaviour:
   - dialogue: '*A bottle of pills*'
     spritePrefab: {fileID: 3172272327088519303, guid: 10161029f1244a848a449b5b20696de3, type: 3}
     spriteAction: 0
-  - dialogue: '''Amitriptyline: Heath Reeves 100mg twice a day. '
+  - dialogue: '''Amitriptyline: Heath Reeves 100mg twice a day.'' '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: Avoid alcoholic drinks WARNING MAY CAUSE DROWSINESS '
+  - dialogue: '''Avoid alcoholic drinks.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  id: 
-  icon: {fileID: 0}
-  prefab: {fileID: 0}
+  - dialogue: '''WARNING MAY CAUSE DROWSINESS.'''
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
