@@ -19,6 +19,7 @@ public class FinaleMachine : MonoBehaviour,IInteractable
     [SerializeField ]private GameObject BrokenGate;
     [SerializeField] GameObject door;
     public ItemObject referenceItem;
+    public ItemObject newItem;
 
 
     private bool HasOpened = false;
@@ -121,7 +122,10 @@ public class FinaleMachine : MonoBehaviour,IInteractable
         if (HasOpened && HasCollectedAllPages())//If door has been opened and player enters with all pages, show the scale dialogue completed
         {
             Inventory.current.Remove(referenceItem);
+            Inventory.current.AddItem(newItem);
             movement.DialogueScript.ShowDialogue(finalDialogue);
+            ItemNotification itemNotification = FindAnyObjectByType<ItemNotification>();
+            itemNotification.CallNotification(newItem.itemName, false);
         }
     }
 

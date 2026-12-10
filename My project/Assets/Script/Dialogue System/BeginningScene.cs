@@ -21,5 +21,7 @@ public class BeginningScene : MonoBehaviour
         Inventory.current.AddItem(Letter);
         hasTriggered = true;
         dialogueScript.ShowDialogue(dialogueObject);
+        ItemNotification itemNotification = FindAnyObjectByType<ItemNotification>();
+        itemNotification.CallNotification(Letter.itemName, false);
     }
 }

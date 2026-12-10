@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class Inventory: MonoBehaviour
 {
-    private Dictionary<ItemObject, InventoryItem> m_itemDictionary = new Dictionary<ItemObject, InventoryItem>();
+    public Dictionary<ItemObject, InventoryItem> m_itemDictionary = new Dictionary<ItemObject, InventoryItem>();
     public List<InventoryItem> keyInventory = new List<InventoryItem>();
     public List<InventoryItem> narrativeInventory = new List<InventoryItem>();
 
@@ -24,6 +24,7 @@ public class Inventory: MonoBehaviour
 
         keyInventory = current.keyInventory;
         narrativeInventory = current.narrativeInventory;
+        m_itemDictionary = current.m_itemDictionary;
 
         Destroy(current.gameObject);
         current = this;
@@ -53,6 +54,7 @@ public class Inventory: MonoBehaviour
                 narrativeInventory.Add(newItem);
             }
             m_itemDictionary.Add(referenceData, newItem);
+            Debug.Log("Added " + referenceData.name + " to the dictionary");
         }
         OnInventoryChangedEvent?.Invoke();
     }
@@ -76,6 +78,10 @@ public class Inventory: MonoBehaviour
                 m_itemDictionary.Remove(referenceData);
             }
             OnInventoryChangedEvent?.Invoke();
+        }
+        else
+        {
+            Debug.Log(referenceData.name + " not found in dictionary");
         }
     }
 
