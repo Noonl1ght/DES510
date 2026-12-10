@@ -664,6 +664,94 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_13
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 26
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad0152b4e0650884480d66af164bedaf
+      internalID: -1403486262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_22
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 25
+        width: 84
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cc7998ed3f107948b8483bf85b51750
+      internalID: 1498295430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_23
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 24
+        width: 86
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7307793a98793b94da8b6a68b70887c6
+      internalID: 859279088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: InventoryMenu_24
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 25
+        width: 153
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a0d215feedec4548b0433874d9bc354
+      internalID: 1295077185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -695,6 +783,9 @@ TextureImporter:
       InventoryMenu_2: -1857675991
       InventoryMenu_20: 1185296272
       InventoryMenu_21: 1339074125
+      InventoryMenu_22: 1498295430
+      InventoryMenu_23: 859279088
+      InventoryMenu_24: 1295077185
       InventoryMenu_3: 1519136455
       InventoryMenu_4: 1949346562
       InventoryMenu_5: 35638860
