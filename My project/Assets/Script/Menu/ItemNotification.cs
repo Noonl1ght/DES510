@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using FMODUnity;
 
 public class ItemNotification : MonoBehaviour
 {
@@ -40,6 +41,7 @@ public class ItemNotification : MonoBehaviour
     }
     private void SendNotification()
     {
+        FMODUnity.RuntimeManager.PlayOneShot("event:/UI/loadingSound");
         notificationText.text = itemName;
         animator.SetTrigger("SendNotification");
     }
