@@ -2130,7 +2130,7 @@ PrefabInstance:
       objectReference: {fileID: 5163002087724362861}
     - target: {fileID: 1015276845015004926, guid: 506e89331b6487347bdab508eb2edf6f, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1741851994683991760, guid: 506e89331b6487347bdab508eb2edf6f, type: 3}
       propertyPath: inventoryPanelController
@@ -2139,7 +2139,7 @@ PrefabInstance:
     - target: {fileID: 2395075480760497971, guid: 506e89331b6487347bdab508eb2edf6f, type: 3}
       propertyPath: itemName
       value: 
-      objectReference: {fileID: 1512870212801475297}
+      objectReference: {fileID: 1225935313415814157}
     - target: {fileID: 2395075480760497971, guid: 506e89331b6487347bdab508eb2edf6f, type: 3}
       propertyPath: ItemImage
       value: 
@@ -2156,6 +2156,10 @@ PrefabInstance:
       propertyPath: InventoryDescription
       value: 
       objectReference: {fileID: 7533769662926908832}
+    - target: {fileID: 2447953307217988152, guid: 506e89331b6487347bdab508eb2edf6f, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 484.1
+      objectReference: {fileID: 0}
     - target: {fileID: 3103066999408029531, guid: 506e89331b6487347bdab508eb2edf6f, type: 3}
       propertyPath: m_Name
       value: Inventory Back
@@ -2288,6 +2292,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8617860892753831763, guid: 506e89331b6487347bdab508eb2edf6f, type: 3}
+      propertyPath: m_VerticalAlignment
+      value: 1024
+      objectReference: {fileID: 0}
     - target: {fileID: 8934175235914022297, guid: 506e89331b6487347bdab508eb2edf6f, type: 3}
       propertyPath: inventoryPanelController
       value: 
@@ -2316,12 +2324,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
---- !u!114 &1512870212801475297 stripped
+--- !u!114 &1225935313415814157 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 8243104712398612927, guid: 506e89331b6487347bdab508eb2edf6f, type: 3}
+  m_CorrespondingSourceObject: {fileID: 8617860892753831763, guid: 506e89331b6487347bdab508eb2edf6f, type: 3}
   m_PrefabInstance: {fileID: 7393696171334769502}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8803914907099454259}
+  m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
