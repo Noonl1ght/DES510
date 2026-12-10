@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Level2Intro
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   data:
-  - dialogue: 'I''ve got to find a way out of here. '
+  - dialogue: There must be a way out.
     spritePrefab: {fileID: 0}
     spriteAction: 0

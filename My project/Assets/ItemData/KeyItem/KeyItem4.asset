@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: KeyItem4
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: KeyItem4
-  itemName: KeyItem4
+  itemName: '"A Blind Eye"'
   icon: {fileID: 40586870, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 199501273, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 1

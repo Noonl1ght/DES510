@@ -22,27 +22,31 @@ MonoBehaviour:
   - dialogue: 'I can read it now. '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: 'Heath, '
+  - dialogue: '''Heath,'' '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: 'They said you were supposed to be a gift to me but you took the one
-      thing I truly loved the most in this world that night you walked out the door. '
+  - dialogue: '''They said you were supposed to be a gift to me but you took the
+      one thing I truly loved the most in this world that night you walked out the
+      door.'' '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: Your mama didn't last too long after that, her heart was never the
-      same.
+  - dialogue: '''Your mama didn''t last too long after that, her heart was never
+      the same.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: I don't think mine was either.
+  - dialogue: '''I don''t think mine was either.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: They say dying changes a man but I think it's the regret that does
-      all the changing.
+  - dialogue: '''They say dying changes a man but I think it''s the regret that does
+      all the changing.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: I pray you ended up nothing like me.'
+  - dialogue: '''I pray you ended up nothing like me.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: Morgan Reeves.
+  - dialogue: '''Morgan Reeves.'''
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: Father...
     spritePrefab: {fileID: 0}
     spriteAction: 0

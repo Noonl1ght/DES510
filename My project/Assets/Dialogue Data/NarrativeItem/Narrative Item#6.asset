@@ -16,18 +16,18 @@ MonoBehaviour:
   - dialogue: '*A lengthy clipping from an old newspaper*'
     spritePrefab: {fileID: 4906219303379796059, guid: 09ab4d04ba06a6241ad371bdb4590af1, type: 3}
     spriteAction: 0
-  - dialogue: '''Obituary for Morgan Reeves. 08/13/1942-06/08/2010'
+  - dialogue: '''Obituary for Morgan Reeves. 08/13/1942-06/08/2010'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: Morgan Reeves, aged 68, passed peacefully in his home on June 8th.
+  - dialogue: '''Morgan Reeves, aged 68, passed peacefully in his home on June 8th.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: Reeve's business savvy led him to expand the family butchery to the
-      highly successful Reeve's slaughterhouse.
+  - dialogue: '''Reeve''s business savvy led him to expand the family butchery to
+      the highly successful Reeve''s slaughterhouse.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: In 1969, he married Ellen Adams. The couple welcomed their son, Heath,
-      August 13th, 1973.'
+  - dialogue: '''In 1969, he married Ellen Adams. The couple welcomed their son,
+      Heath, August 13th, 1973.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: It's a little long.

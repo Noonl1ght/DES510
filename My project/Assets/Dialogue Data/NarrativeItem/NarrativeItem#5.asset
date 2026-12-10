@@ -16,12 +16,9 @@ MonoBehaviour:
   - dialogue: '*Last Will and Testament of Morgan Reeves*'
     spritePrefab: {fileID: 6318079689610387021, guid: 5836520e4e3c897479386c5260116239, type: 3}
     spriteAction: 0
-  - dialogue: '''I devise and bequeath my property as follows: '
+  - dialogue: '''I devise and bequeath my property as follows:'' '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: 'Beneficiary Heath Reeves'' '
+  - dialogue: '''Beneficiary Heath Reeves'' '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  id: 
-  icon: {fileID: 0}
-  prefab: {fileID: 0}
