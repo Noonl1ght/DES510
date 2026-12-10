@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{b4ababbf-e1f1-4dfc-be08-c4c0bb11fea6}">
+		<property name="assetPath">
+			<value>Haunting Past-3-2.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>70.716583333333332</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{87ecd992-22d3-49d6-afb0-8fb1fefb57b3}</destination>
+		</relationship>
+	</object>
+</objects>
