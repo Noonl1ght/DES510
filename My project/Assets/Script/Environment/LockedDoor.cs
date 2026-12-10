@@ -83,7 +83,10 @@ public class LockedDoor : MonoBehaviour,IInteractable
     {
         if(dialogueObject == hasKeyDialogueObject)
         {
+            FindAnyObjectByType<Movement>().Interactable = null;
             buttonText.SetActive(false);
+            GetComponent<Collider2D>().enabled = false;
+
             Inventory.current.Remove(referenceItem);
             Inventory.current.AddItem(newItem);
             StartCoroutine(PlayDisappearAnimation());
@@ -91,6 +94,7 @@ public class LockedDoor : MonoBehaviour,IInteractable
         if(dialogueObject == UnlockedDialogueObject)
         {
             this.enabled = false;
+            
         }
     }
 
