@@ -6722,7 +6722,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7770778286023602817, guid: b1e93762699607d44b2b9998436c46a6, type: 3}
       propertyPath: m_text
-      value: "I don\u2019t want to be like you anymore. "
+      value: Or is it too late for me?
       objectReference: {fileID: 0}
     - target: {fileID: 8415583663175765698, guid: b1e93762699607d44b2b9998436c46a6, type: 3}
       propertyPath: m_Name
@@ -7915,7 +7915,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7090355223842490515, guid: 3467e08599c1ebd4cb3e5ba14b77971f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.13785553
+      value: -0.13975525
       objectReference: {fileID: 0}
     - target: {fileID: 7090355223842490515, guid: 3467e08599c1ebd4cb3e5ba14b77971f, type: 3}
       propertyPath: m_LocalPosition.y

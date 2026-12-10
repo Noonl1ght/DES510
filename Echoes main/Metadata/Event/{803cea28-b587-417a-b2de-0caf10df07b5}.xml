@@ -72,6 +72,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{5bf335cb-5b34-430e-b476-bd433dfad019}">
+		<property name="volume">
+			<value>-4</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{f4da6b24-324b-4d3d-94af-d1419217f83b}</destination>
 		</relationship>
@@ -101,7 +104,7 @@
 	</object>
 	<object class="EventMixerGroup" id="{4cfd2a72-0b75-4638-b38c-3a56324e01df}">
 		<property name="volume">
-			<value>-2.5</value>
+			<value>-2</value>
 		</property>
 		<property name="name">
 			<value>Audio 1</value>
@@ -119,6 +122,7 @@
 	<object class="MixerBusEffectChain" id="{f4da6b24-324b-4d3d-94af-d1419217f83b}">
 		<relationship name="effects">
 			<destination>{07412513-3ff8-4a47-b068-18ffb72b69a8}</destination>
+			<destination>{2ee9ce05-d4f3-486c-a55f-1ff06125158b}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{47b8e0a0-c350-4e84-bf66-e0302bbbafff}" />
@@ -138,5 +142,6 @@
 	</object>
 	<object class="MixerBusPanner" id="{d3fa39be-4e01-4842-8feb-6e7aab5b97b1}" />
 	<object class="MixerBusFader" id="{07412513-3ff8-4a47-b068-18ffb72b69a8}" />
+	<object class="TremoloEffect" id="{2ee9ce05-d4f3-486c-a55f-1ff06125158b}" />
 	<object class="MixerBusFader" id="{bb9c17fe-267a-415c-8890-96ab15309bc7}" />
 </objects>

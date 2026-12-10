@@ -26,6 +26,7 @@ public class ItemSlot : MonoBehaviour
 
     public void OnPointerEnter()
     {
+        FMODUnity.RuntimeManager.PlayOneShot("event:/UI/InvHover");
         ItemHoverName.SetActive(true);
         ItemHoverName.GetComponent<TMP_Text>().text = itemObject.itemName;
     }

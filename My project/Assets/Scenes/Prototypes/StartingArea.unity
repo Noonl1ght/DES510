@@ -49621,8 +49621,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   dialogueObject: {fileID: 11400000, guid: 6abf0bef7782c204895dd7ff1352fc2e, type: 2}
-  dialogueScript: {fileID: 0}
-  Letter: {fileID: 11400000, guid: 2fb69b37901ca1347b4ab4a241a08a65, type: 2}
+  dialogueScript: {fileID: 97215461}
+  Letter: {fileID: 11400000, guid: 58c6f453ad54b0143a4ca5f5cbb9f98d, type: 2}
 --- !u!1001 &1158144390
 PrefabInstance:
   m_ObjectHideFlags: 0

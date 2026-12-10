@@ -1,4 +1,5 @@
 using UnityEngine;
+using FMODUnity;
 
 public class InventorySwitch : MonoBehaviour
 {
@@ -12,5 +13,6 @@ public class InventorySwitch : MonoBehaviour
     public void SwitchPanel()
     {
         inventoryPanelController.SwitchInventoryPanel(switchToPanel);
+        FMODUnity.RuntimeManager.PlayOneShot("event:/UI/menuClick");
     }
 }

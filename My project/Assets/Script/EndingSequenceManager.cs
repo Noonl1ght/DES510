@@ -2,6 +2,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
 using UnityEngine.UI;
+using FMODUnity;
 
 public class EndingTransitionTrigger : MonoBehaviour
 {
@@ -32,6 +33,7 @@ public class EndingTransitionTrigger : MonoBehaviour
     {
         if (!HasPlayed)
         {
+            FMODUnity.RuntimeManager.PlayOneShot("event:/EndingSound");
             HasPlayed = true;
             StartCoroutine(PlayFadeOut(0, 1, fadeTime));
         }

@@ -57,6 +57,7 @@ public class ChaseTrigger : MonoBehaviour
         //cameraMovement.target = enemy.transform;/////////////////////////////
         previousCamera = camerasManager.activeCamera;
         camerasManager.SwitchCamera(killCam);//switch to using cinemachine
+        enemy.GetComponent<EnemyResetPlayer>().enabled = false;
 
         yield return new WaitForSecondsRealtime(0.5f);
 
@@ -92,6 +93,7 @@ public class ChaseTrigger : MonoBehaviour
         //cameraMovement.target = player.transform;////////////////////////////
         camerasManager.SwitchCamera(previousCamera);//switch to using cinemachine
         previousCamera = null;
+        enemy.GetComponent<EnemyResetPlayer>().enabled = true;
 
         Time.timeScale = originalTimeScale;// recover
         HasTriggered = true;
