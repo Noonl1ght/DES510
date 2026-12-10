@@ -391,10 +391,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639325076881240204
+  lastModified: 639325143194260519
   FileSizes:
   - Name: Desktop
-    Value: 8178144
+    Value: 8322016
   Exists: 1
 --- !u!114 &-5606723473088345188
 MonoBehaviour:
@@ -699,10 +699,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639325076881315442
+  lastModified: 639325143194300798
   FileSizes:
   - Name: Desktop
-    Value: 3862
+    Value: 3912
   Exists: 1
 --- !u!114 &-2228166804850487513
 MonoBehaviour:
@@ -758,6 +758,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-1776717643147547483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/EndingSound
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/EndingSound
+  Guid:
+    Data1: 217977589
+    Data2: 1320846647
+    Data3: -813795944
+    Data4: -2026565696
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 12114
 --- !u!114 &-1504302188037434389
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -964,6 +991,7 @@ MonoBehaviour:
   - {fileID: 4185480147437750980}
   - {fileID: 5800510821383545687}
   - {fileID: 7972337233409553301}
+  - {fileID: -1776717643147547483}
   EditorParameters:
   - {fileID: 507849394409745411}
   - {fileID: 4089020948863804457}
@@ -974,7 +1002,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639325076881315442
+  cacheTime: 639325143194300798
   SerializableEventsDict:
   - key: event:/NO_Emitter
     index: 0
@@ -1078,6 +1106,12 @@ MonoBehaviour:
     index: 49
   - key: event:/openingSound
     index: 50
+  - key: event:/UI/InvHover
+    index: 51
+  - key: event:/Ambience2DMagnet
+    index: 52
+  - key: event:/EndingSound
+    index: 53
 --- !u!114 &48482488093527960
 MonoBehaviour:
   m_ObjectHideFlags: 0

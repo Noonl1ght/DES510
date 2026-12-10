@@ -2,6 +2,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using FMODUnity;
 
 public class InventoryPanelController : MonoBehaviour
 {
@@ -58,6 +59,7 @@ public class InventoryPanelController : MonoBehaviour
         //Close item description
         if (currentState == InventoryState.ItemDescription)
         {
+            FMODUnity.RuntimeManager.PlayOneShot("event:/UI/menuClick");
             CloseItemDescription();
             return;
         }
