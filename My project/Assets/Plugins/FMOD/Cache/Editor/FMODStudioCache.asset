@@ -391,10 +391,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639325143194260519
+  lastModified: 639325184391950322
   FileSizes:
   - Name: Desktop
-    Value: 8322016
+    Value: 8409376
   Exists: 1
 --- !u!114 &-5606723473088345188
 MonoBehaviour:
@@ -699,10 +699,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639325143194300798
+  lastModified: 639325184391995538
   FileSizes:
   - Name: Desktop
-    Value: 3912
+    Value: 3956
   Exists: 1
 --- !u!114 &-2228166804850487513
 MonoBehaviour:
@@ -992,6 +992,7 @@ MonoBehaviour:
   - {fileID: 5800510821383545687}
   - {fileID: 7972337233409553301}
   - {fileID: -1776717643147547483}
+  - {fileID: 9130072469430049882}
   EditorParameters:
   - {fileID: 507849394409745411}
   - {fileID: 4089020948863804457}
@@ -1002,7 +1003,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639325143194300798
+  cacheTime: 639325184391995538
   SerializableEventsDict:
   - key: event:/NO_Emitter
     index: 0
@@ -1112,6 +1113,8 @@ MonoBehaviour:
     index: 52
   - key: event:/EndingSound
     index: 53
+  - key: event:/UI/loadingSound
+    index: 54
 --- !u!114 &48482488093527960
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1997,3 +2000,30 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 71775
+--- !u!114 &9130072469430049882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/UI/loadingSound
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/UI/loadingSound
+  Guid:
+    Data1: -623798238
+    Data2: 1159981871
+    Data3: 1900342401
+    Data4: -458904399
+  Banks:
+  - {fileID: -5856015754189144188}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 7339
