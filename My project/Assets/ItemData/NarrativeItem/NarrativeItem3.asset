@@ -13,11 +13,11 @@ MonoBehaviour:
   m_Name: NarrativeItem3
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: NarrativeItem3
-  itemName: NarrativeItem3
+  itemName: Bottle of pills
   icon: {fileID: -363200260, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: 939088238, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 0
-  Description: 'An orange pill bottle containing an antidepressant. The label says:
-    ''Amitriptyline'' ''Prescribed to Heath Reeves 100mg twice a day -  Avoid alcoholic
-    drinks WARNING MAY CAUSE DROWSINESS'' '
+  Description: 'An orange pill bottle containing an antidepressant. \n\n\n''Amitriptyline''
+    \n''Prescribed to Heath Reeves 100mg twice a day -  Avoid alcoholic drinks \n\nWARNING
+    MAY CAUSE DROWSINESS'' '
   flavorText: 

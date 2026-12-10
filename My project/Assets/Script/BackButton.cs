@@ -5,12 +5,17 @@ public class BackButton : MonoBehaviour
 {
     public TMP_Text itemDescription;
     public GameObject activeItem;
-    private GameObject currentSpritePrefab;
+    [SerializeField]InventoryPanelController inventoryPanelController;
+
+    private void Awake()
+    {
+        inventoryPanelController = FindAnyObjectByType<InventoryPanelController>();
+    }
 
     public void OnItemPress()
     {
         itemDescription.text = "";
         FMODUnity.RuntimeManager.PlayOneShot("event:/ItemSelect");
-        activeItem.SetActive(false);
+        inventoryPanelController.BackButton();
     }
 }

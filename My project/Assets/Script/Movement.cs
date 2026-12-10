@@ -1,13 +1,6 @@
-using System;
-using System.IO;
-using Unity.Collections.LowLevel.Unsafe;
-using Unity.VisualScripting;
+
 using UnityEngine;
 using UnityEngine.InputSystem;
-using TMPro;
-using UnityEngine.UIElements;
-using FMODUnity;
-using UnityEditor.Rendering;
 
 public class Movement : MonoBehaviour
 {
@@ -73,56 +66,61 @@ public class Movement : MonoBehaviour
 
     private void Update()
     {
-        OpenInventory();
-        OpenPauseMenu();
-    }
-
-    private void OpenInventory()
-    {
         if (_IAPMenu.WasPressedThisFrame())
         {
-            if (Time.timeScale == 1 && DB.activeSelf == false && PauseMenu.activeSelf == false)
-            {
-                Time.timeScale = 0;
-                UI_Inventory.SetActive(!UI_Inventory.activeSelf);
-                FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Open");
-            }
-            else if (Time.timeScale == 0 && PauseMenu.activeSelf == false)
-            {
-                Time.timeScale = 1;
-                UI_Inventory.SetActive(!UI_Inventory.activeSelf);
-                DescriptionUI.SetActive(false);
-                FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Close");
+            OpenInventory();
+        }
 
-            }
+        if (_IAPPause.WasPressedThisFrame())
+        {
+            OpenPauseMenu();
+        }
+        else if (PauseMenu.activeSelf == false && UI_Inventory.activeSelf == false)
+        {
+            Time.timeScale = 1;
+            return;
+        }
+
+    }
+
+    public void OpenInventory()
+    {
+        if (Time.timeScale == 1 && DB.activeSelf == false && PauseMenu.activeSelf == false)
+        {
+            Time.timeScale = 0;
+            UI_Inventory.SetActive(!UI_Inventory.activeSelf);
+            FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Open");
+        }
+        else if (Time.timeScale == 0 && PauseMenu.activeSelf == false)
+        {
+            Time.timeScale = 1;
+            UI_Inventory.SetActive(!UI_Inventory.activeSelf);
+            DescriptionUI.SetActive(false);
+            FMODUnity.RuntimeManager.PlayOneShot("event:/UI/UI_Close");
         }
     }
     private void OpenPauseMenu()
     {
-        if (_IAPPause.WasPressedThisFrame())
+        
+
+        if (Time.timeScale == 1)
         {
-            if (Time.timeScale == 1)
-            {
-                Time.timeScale = 0;
-                PauseMenu.SetActive(!PauseMenu.activeSelf);
-            }
-            else if (Time.timeScale == 0 && UI_Inventory.activeSelf == false)
-            {
-                Time.timeScale = 1;
-                SettingsMenu.SetActive(false);
-                PauseMenu.SetActive(!PauseMenu.activeSelf);
-            }
-            else if (Time.timeScale == 0 && UI_Inventory.activeSelf == true)
-            {
-                Time.timeScale = 0;
-                SettingsMenu.SetActive(false);
-                PauseMenu.SetActive(!PauseMenu.activeSelf);
-            }
+            Time.timeScale = 0;
+            PauseMenu.SetActive(!PauseMenu.activeSelf);
         }
-        else if(PauseMenu.activeSelf == false && UI_Inventory.activeSelf == false)
+        else if (Time.timeScale == 0 && UI_Inventory.activeSelf == false)
         {
             Time.timeScale = 1;
+            SettingsMenu.SetActive(false);
+            PauseMenu.SetActive(!PauseMenu.activeSelf);
         }
+        else if (Time.timeScale == 0 && UI_Inventory.activeSelf == true)
+        {
+            Time.timeScale = 0;
+            SettingsMenu.SetActive(false);
+            PauseMenu.SetActive(!PauseMenu.activeSelf);
+        }
+      
     }
 
     private void FixedUpdate()
