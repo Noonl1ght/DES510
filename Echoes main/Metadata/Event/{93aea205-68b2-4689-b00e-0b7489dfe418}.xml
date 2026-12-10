@@ -84,7 +84,7 @@
 	</object>
 	<object class="MultiSound" id="{c199bb33-770e-4ee6-9a55-7cada2f0e7b9}">
 		<relationship name="sounds">
-			<destination>{d6b08758-470a-4542-87a8-3f9f4b2f67bf}</destination>
+			<destination>{1a1c6c0d-86e9-4143-930d-8031a692c0a0}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{ed4c0ad8-c212-43a9-88ed-0ae92e3c8683}">
@@ -99,22 +99,11 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{feae1305-6d55-462a-9ec1-8f5bf71a6d33}" />
-	<object class="SingleSound" id="{d6b08758-470a-4542-87a8-3f9f4b2f67bf}">
-		<relationship name="modulators">
-			<destination>{5093de0a-2845-40b3-bd8b-f4fdaaf5bc61}</destination>
-		</relationship>
+	<object class="SingleSound" id="{1a1c6c0d-86e9-4143-930d-8031a692c0a0}">
 		<relationship name="audioFile">
 			<destination>{dcc0bb8c-d5ad-43ce-9357-00f4f9d0cf70}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{e3b92133-79c8-4ae2-82ce-3327a2ad5ed6}" />
 	<object class="MixerBusFader" id="{c8f0a645-7b31-4f8f-ad98-a47eefc7fdf5}" />
-	<object class="RandomizerModulator" id="{5093de0a-2845-40b3-bd8b-f4fdaaf5bc61}">
-		<property name="nameOfPropertyBeingModulated">
-			<value>pitch</value>
-		</property>
-		<property name="amount">
-			<value>1.5</value>
-		</property>
-	</object>
 </objects>

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: KeyItem2
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: KeyItem2
-  itemName: KeyItem2
+  itemName: '"A Man in the Making"'
   icon: {fileID: 564022164, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -827612987, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
   itemType: 1

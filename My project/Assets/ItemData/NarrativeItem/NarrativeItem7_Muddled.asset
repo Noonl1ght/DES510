@@ -15,7 +15,7 @@ MonoBehaviour:
   id: NarrativeItem7_Muddled
   itemName: Unknown Letter
   icon: {fileID: -1097111068, guid: dd826573b80daca43b42bc9bed952500, type: 3}
-  fullImage: {fileID: -1097111068, guid: dd826573b80daca43b42bc9bed952500, type: 3}
+  fullImage: {fileID: -1080031988, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 0
   Description: "A letter that has most of its contents scribbled over. \\n\\n\\n'Heath. 
     \u2014night you walked out the door.  \u2014don't think mine was either.  \u2014nothing

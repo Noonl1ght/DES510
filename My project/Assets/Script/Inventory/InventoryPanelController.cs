@@ -2,11 +2,12 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.UI;
+using FMODUnity;
 
 public class InventoryPanelController : MonoBehaviour
 {
     [SerializeField] Animator animator;
-    [SerializeField] InventoryState currentState = InventoryState.Storybook;
+    public InventoryState currentState = InventoryState.Storybook;
     InventoryState previousState;
     [SerializeField]Movement playerMovement;
 
@@ -58,6 +59,7 @@ public class InventoryPanelController : MonoBehaviour
         //Close item description
         if (currentState == InventoryState.ItemDescription)
         {
+            FMODUnity.RuntimeManager.PlayOneShot("event:/UI/menuClick");
             CloseItemDescription();
             return;
         }

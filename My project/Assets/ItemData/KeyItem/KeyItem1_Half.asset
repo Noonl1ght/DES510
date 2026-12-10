@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: KeyItem1_Half
   m_EditorClassIdentifier: Assembly-CSharp::ItemObject
   id: KeyItem1_Half
-  itemName: KeyItem1_Half
+  itemName: '"Half of a Torn Page"'
   icon: {fileID: -863573982, guid: dd826573b80daca43b42bc9bed952500, type: 3}
   fullImage: {fileID: -1576223942, guid: 70427a4fa1060de4684ce5ab320f6cb3, type: 3}
   itemType: 1

@@ -22,18 +22,15 @@ MonoBehaviour:
   - dialogue: '*There is a plaque at the base of the statue*'
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: '''Pain weighs heavy upon the soul when borne alone.'
+  - dialogue: '''Pain weighs heavy upon the soul when borne alone.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: Find solace in my loving arms.
+  - dialogue: '''Find solace in my loving arms.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: Unburden your anguish to find the answers you seek.'
+  - dialogue: '''Unburden your anguish to find the answers you seek.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: '*A door has opened*'
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  id: 
-  icon: {fileID: 0}
-  prefab: {fileID: 0}

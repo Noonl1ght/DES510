@@ -17,19 +17,16 @@ MonoBehaviour:
     spritePrefab: {fileID: 7637598595115764642, guid: 8fccdebdc8e0bfb4490a84e3354dc456, type: 3}
     spriteAction: 0
   - dialogue: "\u2018Those in town called the Beast a \u2018man\u2019 and the boy
-      knew he would find no courage but his own to face it."
+      knew he would find no courage but his own to face it.'"
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: 'But its fangs were too sharp, its claws as long as knives and its
-      howl as savage as a scream. '
+  - dialogue: '''But its fangs were too sharp, its claws as long as knives and its
+      howl as savage as a scream.'' '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: "What was he to do but steal away into the dark and leave it all behind.\u2019"
+  - dialogue: "'What was he to do but steal away into the dark and leave it all behind.\u2019"
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: 'He had to save himself. '
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  id: 
-  icon: {fileID: 0}
-  prefab: {fileID: 0}

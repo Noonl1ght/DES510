@@ -19,6 +19,15 @@ MonoBehaviour:
   - dialogue: '*You feel as though a tightness in your chest has been released*'
     spritePrefab: {fileID: 0}
     spriteAction: 0
-  - dialogue: Maybe I can finally get out of this nightmare.
+  - dialogue: '*The plaque on the scale now reads.*'
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: '''Your heart has been weighed and found wanting.'''
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: '''Yet a glimmer of hope still lights the way.'''
+    spritePrefab: {fileID: 0}
+    spriteAction: 0
+  - dialogue: '''An ending that is written in smoke may still be changed.'''
     spritePrefab: {fileID: 0}
     spriteAction: 0
