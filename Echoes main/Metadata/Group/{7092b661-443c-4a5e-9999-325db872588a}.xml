@@ -91,6 +91,9 @@
 		<property name="value">
 			<value>-80</value>
 		</property>
+		<property name="curveShape">
+			<value>-0.446385235</value>
+		</property>
 	</object>
 	<object class="Automator" id="{f239d233-64b9-4dc2-be6f-36b493471012}">
 		<property name="nameOfPropertyBeingAutomated">
