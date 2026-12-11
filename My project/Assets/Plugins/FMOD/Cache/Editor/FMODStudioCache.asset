@@ -391,10 +391,10 @@ MonoBehaviour:
   Path: ../Echoes main/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639325184391950322
+  lastModified: 639325799038854523
   FileSizes:
   - Name: Desktop
-    Value: 8409376
+    Value: 8390944
   Exists: 1
 --- !u!114 &-5606723473088345188
 MonoBehaviour:
@@ -555,7 +555,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 70928
+  Length: 70716
 --- !u!114 &-3622037078764621522
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1003,7 +1003,7 @@ MonoBehaviour:
   StringsBanks:
   - {fileID: -2606950455288125528}
   cacheVersion: 131861
-  cacheTime: 639325184391995538
+  cacheTime: 639325799038854523
   SerializableEventsDict:
   - key: event:/NO_Emitter
     index: 0

@@ -536,6 +536,17 @@
                 },
                 {
                     "name": "",
+                    "id": "bf1f1eda-fbd3-4c55-9f1e-6ee8c198bef2",
+                    "path": "<Keyboard>/tab",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Menu",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "5a72bfe6-236b-43c9-8d1a-1acfe49064c2",
                     "path": "<Keyboard>/escape",
                     "interactions": "",
