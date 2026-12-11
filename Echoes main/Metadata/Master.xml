@@ -105,6 +105,9 @@
 		<property name="value">
 			<value>-80</value>
 		</property>
+		<property name="curveShape">
+			<value>-0.4720622</value>
+		</property>
 	</object>
 	<object class="AutomationPoint" id="{2294922b-f3d8-4e51-ada0-2c935719a309}">
 		<property name="position">
