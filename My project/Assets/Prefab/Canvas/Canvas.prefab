@@ -550,9 +550,9 @@ GameObject:
   - component: {fileID: 7232652508964883768}
   - component: {fileID: 6832576795909590271}
   - component: {fileID: 3195893131396224544}
-  - component: {fileID: 2010230248042791221}
   - component: {fileID: 8632858868810830121}
   - component: {fileID: 5400608492553121549}
+  - component: {fileID: 4737131641522374344}
   m_Layer: 5
   m_Name: Quit
   m_TagString: Untagged
@@ -662,9 +662,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 2010230248042791221}
-        m_TargetAssemblyTypeName: QuitButton, Assembly-CSharp
-        m_MethodName: Quit
+      - m_Target: {fileID: 4737131641522374344}
+        m_TargetAssemblyTypeName: ReturnToMenu, Assembly-CSharp
+        m_MethodName: Return
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -674,18 +674,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!114 &2010230248042791221
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1969806852520156652}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 830adb876820bdf479506e2838787bc6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::QuitButton
 --- !u!114 &8632858868810830121
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -745,6 +733,19 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 2
+--- !u!114 &4737131641522374344
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1969806852520156652}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85dd3f33fd3832241a442ec7e9d1dc5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReturnToMenu
+  menuSceneIndex: 0
 --- !u!1 &2004809286901784755
 GameObject:
   m_ObjectHideFlags: 0
