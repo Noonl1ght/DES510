@@ -18,6 +18,6 @@ MonoBehaviour:
   fullImage: {fileID: 125978562, guid: d8bfe35c255df1b4c8c55a681f46f150, type: 3}
   itemType: 0
   Description: "A formal document that is mostly illegible due to a large, rust-colored
-    stain. \\n\\n\\n'Final Will and Testament of Morgan Ree\u2013 Property goes to
-    Heath R\u2013'"
+    stain. \\n\\n\\n'Final Will and Testament of Morgan Ree\u2013  'I devise and
+    bequeath my property as follows: Beneficiary Heath Reeves'"
   flavorText: 
