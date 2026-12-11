@@ -5,6 +5,7 @@ public class BeginningScene : MonoBehaviour
     [SerializeField] private DialogueObject dialogueObject;
 
     [SerializeField] private DialogueScript dialogueScript;
+    [SerializeField] private GameObject tutorial;
     public ItemObject Letter;
 
     private bool hasTriggered = false;
@@ -20,6 +21,7 @@ public class BeginningScene : MonoBehaviour
 
         Inventory.current.AddItem(Letter);
         hasTriggered = true;
+        tutorial.SetActive(false);
         dialogueScript.ShowDialogue(dialogueObject);
         ItemNotification itemNotification = FindAnyObjectByType<ItemNotification>();
         itemNotification.CallNotification(Letter.itemName, false);
