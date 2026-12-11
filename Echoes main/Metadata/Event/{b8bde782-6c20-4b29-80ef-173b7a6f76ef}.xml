@@ -165,7 +165,7 @@
 			<value>2</value>
 		</property>
 		<property name="startOffset">
-			<value>81.5</value>
+			<value>76.5</value>
 		</property>
 		<relationship name="fadeInCurve">
 			<destination>{3fbaa6d2-d573-45b7-b256-5250c01b7cc4}</destination>
