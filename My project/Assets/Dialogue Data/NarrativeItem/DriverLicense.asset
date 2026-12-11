@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: DriverLicense
   m_EditorClassIdentifier: Assembly-CSharp::DialogueObject
   data:
-  - dialogue: '*A driver license*'
+  - dialogue: '*A driver''s license*'
     spritePrefab: {fileID: 1965744156472289383, guid: 3ff1c288212f1a445b7bd00174848e4b, type: 3}
     spriteAction: 0
   - dialogue: '''Kentucky
