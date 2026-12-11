@@ -63,7 +63,6 @@ public class EnemyResetPlayer : MonoBehaviour
                 PlayerMovement.enabled = true;
                 transition.TransitionIn();
                 OnPlayerRespawned?.Invoke(this);
-                Debug.Log("OnPlayerRespawned sent. the enemy is" + (this));
             }
         }
 
