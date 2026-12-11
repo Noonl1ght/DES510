@@ -7,29 +7,48 @@ public class VolumeSlider : MonoBehaviour
 {
     public enum Mode { Master, SFX, Music }// mode of current slider
     public Mode mode = Mode.Master;
-    [SerializeField] private UnityEngine.UI.Slider slider;
+
+    private string masterVolume = "MasterVolume";
+    private string musicVolume = "MusicVomune";
+    private string sfxVolume = "SfxVolume";
+    private Slider slider;
+
     private void Awake()
     {
-        if (slider == null)
-            slider = GetComponent<Slider>();
+        slider = GetComponent<Slider>();
     }
-    private void OnEnable()
+    private void Start()
     {
-        if (slider != null)
+        
+        if (PlayerPrefs.HasKey(masterVolume))
         {
-            slider.onValueChanged.AddListener(OnSliderChanged);
-            OnSliderChanged(slider.value);
+            LoadVolume();
         }
-
+        else
+        {
+            SetVolume();
+        }
+        if (PlayerPrefs.HasKey(musicVolume))
+        {
+            LoadVolume();
+        }
+        else
+        {
+            SetVolume();
+        }
+        if (PlayerPrefs.HasKey(sfxVolume))
+        {
+            LoadVolume();
+        }
+        else
+        {
+            SetVolume();
+        }
     }
-    private void OnDisable()
-    {
-        if (slider != null)
-            slider.onValueChanged.RemoveListener(OnSliderChanged);
-    }
 
-    public void OnSliderChanged(float value)
+    public void SetVolume()
     {
+        float value = slider.value;
         string parameterName = "";
 
         // Find the corresponding parameter name based on the selected mode
@@ -37,12 +56,15 @@ public class VolumeSlider : MonoBehaviour
         {
             case Mode.Master:
                 parameterName = "MasterVolume";
+                PlayerPrefs.SetFloat(masterVolume, value);
                 break;
             case Mode.SFX:
                 parameterName = "SFXVolume";
+                PlayerPrefs.SetFloat(sfxVolume, value);
                 break;
             case Mode.Music:
                 parameterName = "MusicVolume";
+                PlayerPrefs.SetFloat(musicVolume, value);
                 break;
         }
 
@@ -50,6 +72,22 @@ public class VolumeSlider : MonoBehaviour
         if (!string.IsNullOrEmpty(parameterName))
         {
             RuntimeManager.StudioSystem.setParameterByName(parameterName, value);
+        }
+    }
+
+    private void LoadVolume()
+    {
+       switch (mode)
+        {
+            case (Mode.Master):
+                slider.value = PlayerPrefs.GetFloat(masterVolume);
+                break;
+            case (Mode.Music):
+                slider.value = PlayerPrefs.GetFloat(musicVolume);
+                break;
+            case (Mode.SFX):
+                slider.value = PlayerPrefs.GetFloat(sfxVolume);
+                break;
         }
     }
 }
