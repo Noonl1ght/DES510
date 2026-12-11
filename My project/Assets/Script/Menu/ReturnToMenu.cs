@@ -8,5 +8,6 @@ public class ReturnToMenu : MonoBehaviour
     public void Return()
     {
         SceneManager.LoadScene(menuSceneIndex);
+        Time.timeScale = 1;
     }
 }
