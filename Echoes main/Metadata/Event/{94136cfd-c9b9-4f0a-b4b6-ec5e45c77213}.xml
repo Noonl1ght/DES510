@@ -121,6 +121,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{3cb0ac4b-8745-4651-8468-821d74296b40}">
+		<relationship name="modulators">
+			<destination>{c71b7daf-d4de-4f88-bf1d-d601e133bb6e}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{04db06f6-c8fb-4016-9a6e-e66af9aab575}</destination>
 		</relationship>
@@ -178,7 +181,6 @@
 		<property name="length">
 			<value>26.5</value>
 		</property>
-		<property name="name" />
 		<relationship name="fadeInCurve">
 			<destination>{feef5271-2030-4ff7-ae6f-b0c889479d9f}</destination>
 		</relationship>
@@ -385,6 +387,20 @@
 		<relationship name="markerTrack">
 			<destination>{ac573705-75b8-4172-8e86-21cce0269d22}</destination>
 		</relationship>
+	</object>
+	<object class="ADSRModulator" id="{c71b7daf-d4de-4f88-bf1d-d601e133bb6e}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="initialValue">
+			<value>-80</value>
+		</property>
+		<property name="releaseTime">
+			<value>12000</value>
+		</property>
+		<property name="finalValue">
+			<value>-76.1481476</value>
+		</property>
 	</object>
 	<object class="MixerBusEffectChain" id="{04db06f6-c8fb-4016-9a6e-e66af9aab575}">
 		<relationship name="effects">

@@ -21,7 +21,7 @@ MonoBehaviour:
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: '''But its fangs were too sharp, its claws as long as knives and its
-      howl as savage as a scream.'' '
+      voice as savage as a scream.'' '
     spritePrefab: {fileID: 0}
     spriteAction: 0
   - dialogue: "'What was he to do but steal away into the dark and leave it all behind.\u2019"
