@@ -19,6 +19,7 @@ public class DialogueScript : MonoBehaviour
     float cooldownTimer;
 
     private GameObject currentSpritePrefab;
+    [SerializeField] GameObject itemSpritePivot;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created.
     void Start()
@@ -92,7 +93,7 @@ public class DialogueScript : MonoBehaviour
         }
 
         //spawn new sprite
-        currentSpritePrefab = Instantiate(dialogueData.spritePrefab, this.transform);
+        currentSpritePrefab = Instantiate(dialogueData.spritePrefab, itemSpritePivot.transform);
     }
 
     //Closes Dialogue Box.
