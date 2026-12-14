@@ -29,7 +29,7 @@
 		<relationship name="effects">
 			<destination>{02b47b56-0ea7-4efa-96ac-4bd9e9fbd1af}</destination>
 			<destination>{ac04f39f-5baf-4ecb-aa04-b66d83080335}</destination>
-			<destination>{20021f42-1ace-46c9-bf5c-0ff74b12bbbb}</destination>
+			<destination>{1a9e8e57-9c34-44dd-857b-6cc6de9fc960}</destination>
 			<destination>{8010d2e9-20d2-413e-9c24-58f8fe4202d7}</destination>
 		</relationship>
 	</object>
@@ -50,13 +50,16 @@
 	<object class="MixerBusFader" id="{02b47b56-0ea7-4efa-96ac-4bd9e9fbd1af}" />
 	<object class="MultibandDynamicsEffect" id="{ac04f39f-5baf-4ecb-aa04-b66d83080335}">
 		<property name="lowerFrequency">
-			<value>130</value>
+			<value>90</value>
 		</property>
 		<property name="upperFrequency">
 			<value>4760.33203</value>
 		</property>
+		<property name="gainA">
+			<value>1</value>
+		</property>
 		<property name="thresholdA">
-			<value>-7.33905983</value>
+			<value>-2.5</value>
 		</property>
 		<property name="thresholdB">
 			<value>-4.07725334</value>
@@ -91,10 +94,13 @@
 		<property name="releaseC">
 			<value>78</value>
 		</property>
+		<property name="gainMakeUpC">
+			<value>1.5</value>
+		</property>
 	</object>
-	<object class="DistortionEffect" id="{20021f42-1ace-46c9-bf5c-0ff74b12bbbb}">
-		<property name="level">
-			<value>0.0599999987</value>
+	<object class="LimiterEffect" id="{1a9e8e57-9c34-44dd-857b-6cc6de9fc960}">
+		<property name="boost">
+			<value>0.5</value>
 		</property>
 	</object>
 	<object class="LoudnessMeter" id="{8010d2e9-20d2-413e-9c24-58f8fe4202d7}" />
