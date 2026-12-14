@@ -8,6 +8,7 @@ public class EndScreen : MonoBehaviour
     void Start()
     {
         screenTransition = FindAnyObjectByType<ScreenTransition>();
+        Time.timeScale = 1;
     }
     public void OnClickQuit()
     {
